@@ -1,235 +1,215 @@
 
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mia Lingerie | Luxury Boutique</title>
-<style>
-:root{--dark:#171512;--gold:#b69a68;--cream:#f8f5ef;--white:#fff}
-*{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;color:var(--dark);background:var(--cream)}
-header{background:var(--dark);color:white;padding:22px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}
-.logo{font-family:Georgia,serif;font-size:25px;letter-spacing:3px}
-nav{display:flex;gap:20px;align-items:center}
-nav a{color:white;text-decoration:none;font-size:13px;letter-spacing:1px}
-button,select,input{font:inherit}
-.lang{background:transparent;color:white;border:1px solid #9c8968;padding:8px}
-.hero{padding:75px 7%;background:linear-gradient(110deg,#28231e,#786956);color:white;min-height:350px;display:flex;align-items:center}
-.hero-content{max-width:540px}
-.eyebrow{color:#e0c99e;letter-spacing:4px;font-size:11px}
-h1{font-family:Georgia,serif;font-size:clamp(38px,6vw,65px);font-weight:normal;margin:18px 0}
-.hero p{line-height:1.8;color:#eee}
-.gold-btn{display:inline-block;background:var(--gold);color:#171512;padding:14px 24px;border:0;text-decoration:none;cursor:pointer;letter-spacing:1px;margin-top:15px}
-section{padding:55px 6%}
-.section-title{text-align:center;font-family:Georgia,serif;font-size:32px;font-weight:normal}
-.subtitle{text-align:center;color:#777;font-size:13px;margin-bottom:35px}
-.categories{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:25px 0}
-.category{border:1px solid #c8b99f;background:transparent;padding:10px 18px;cursor:pointer}
-.category.active{background:var(--dark);color:white}
-.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:22px}
-.product{background:white;padding-bottom:18px}
-.product-art{height:245px;background:linear-gradient(145deg,#e8dfd3,#b8a38e);display:flex;align-items:center;justify-content:center;color:#fff;font-family:Georgia,serif;font-size:22px;letter-spacing:2px}
-.product:nth-child(2) .product-art{background:linear-gradient(145deg,#ded4d0,#98817c)}
-.product:nth-child(3) .product-art{background:linear-gradient(145deg,#ded6c5,#aa9472)}
-.product:nth-child(4) .product-art{background:linear-gradient(145deg,#d6d0ca,#8b7771)}
-.product-info{padding:15px}
-.product-info h3{font-family:Georgia,serif;font-weight:normal;margin:0 0 8px}
-.price{color:#967a4d;font-weight:bold}
-.product-info select{width:100%;padding:10px;margin:12px 0;border:1px solid #ddd;background:white}
-.add{width:100%;padding:12px;background:var(--dark);color:white;border:0;cursor:pointer}
-.add:hover,.gold-btn:hover{opacity:.85}
-.cart-box{background:white;padding:25px;max-width:760px;margin:auto}
-.cart-line{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid #eee;align-items:center}
-.cart-line button{border:0;background:none;color:#9b674e;cursor:pointer}
-.total{text-align:right;font-size:20px;margin:20px 0}
-.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.form-grid input,.form-grid textarea{width:100%;padding:13px;border:1px solid #ddd;background:white}
-.form-grid textarea{grid-column:1/-1;min-height:75px}
-.checkout-btn{width:100%;padding:16px;background:#218c55;color:white;border:0;cursor:pointer;font-weight:bold}
-footer{background:var(--dark);color:#ddd;text-align:center;padding:35px 15px;font-size:13px;line-height:2}
-@media(max-width:600px){header{padding:18px 5%}nav{gap:12px}nav a{font-size:11px}.hero{padding:55px 7%;min-height:330px}.form-grid{grid-template-columns:1fr}.form-grid textarea{grid-column:auto}}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maison Luxe | Premium Lingerie</title>
+  <meta name="description" content="Discover exclusive high-end lingerie. Timeless elegance, exceptional quality.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #faf9f7;
+      --text: #1a1a1a;
+      --accent: #8b7355;
+      --gold: #c9a96e;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    h1, h2, h3 { font-family: 'Cormorant Garamond', serif; font-weight: 400; }
+    
+    /* 顶部导航 */
+    header {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      background: rgba(250,249,247,0.95);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(0,0,0,0.05);
+    }
+    nav {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 1.2rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.6rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+    }
+    .nav-links {
+      display: flex;
+      gap: 2.5rem;
+      list-style: none;
+    }
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text);
+      font-size: 0.85rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-weight: 400;
+      transition: color 0.3s;
+    }
+    .nav-links a:hover { color: var(--accent); }
+
+    /* Hero 区域 */
+    .hero {
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)),
+                  url('https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=1600') center/cover no-repeat;
+      color: white;
+      padding: 0 2rem;
+    }
+    .hero-content h1 {
+      font-size: clamp(2.8rem, 6vw, 4.5rem);
+      letter-spacing: 0.1em;
+      margin-bottom: 1rem;
+      font-weight: 300;
+    }
+    .hero-content p {
+      font-size: 1.1rem;
+      letter-spacing: 0.15em;
+      margin-bottom: 2.5rem;
+      opacity: 0.9;
+      font-weight: 300;
+    }
+    .btn {
+      display: inline-block;
+      padding: 1rem 2.5rem;
+      border: 1px solid white;
+      color: white;
+      text-decoration: none;
+      letter-spacing: 0.15em;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      transition: all 0.3s;
+    }
+    .btn:hover {
+      background: white;
+      color: #1a1a1a;
+    }
+
+    /* 分类区域 */
+    .collections {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 6rem 2rem;
+    }
+    .section-title {
+      text-align: center;
+      font-size: 2.2rem;
+      letter-spacing: 0.1em;
+      margin-bottom: 3.5rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+    }
+    .card {
+      position: relative;
+      overflow: hidden;
+      aspect-ratio: 3/4;
+      cursor: pointer;
+    }
+    .card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s ease;
+    }
+    .card:hover img { transform: scale(1.05); }
+    .card-overlay {
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      padding: 2rem;
+      background: linear-gradient(transparent, rgba(0,0,0,0.7));
+      color: white;
+      text-align: center;
+    }
+    .card-overlay h3 {
+      font-size: 1.6rem;
+      letter-spacing: 0.08em;
+    }
+
+    /* 页脚 */
+    footer {
+      background: #1a1a1a;
+      color: #ccc;
+      padding: 4rem 2rem;
+      text-align: center;
+      font-size: 0.85rem;
+      letter-spacing: 0.05em;
+    }
+    footer a { color: #ccc; text-decoration: none; }
+  </style>
 </head>
 <body>
-<header>
-  <div class="logo">MIA LINGERIE</div>
-  <nav>
-    <a href="#home" data-en="HOME" data-ms="UTAMA">HOME</a>
-    <a href="#shop" data-en="SHOP" data-ms="KEDAI">SHOP</a>
-    <a href="#cart" data-en="CART" data-ms="TROLI">CART</a>
-    <select class="lang" id="language" onchange="setLanguage(this.value)">
-      <option value="en">EN</option>
-      <option value="ms">BM</option>
-    </select>
-  </nav>
-</header>
+  <header>
+    <nav>
+      <div class="logo">Maison Luxe</div>
+      <ul class="nav-links">
+        <li><a href="#collections">Collections</a></li>
+        <li><a href="#">New Arrivals</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
 
-<div class="hero" id="home">
-  <div class="hero-content">
-    <div class="eyebrow" data-en="THE ART OF FEMININE ELEGANCE" data-ms="SENI KEANGGUNAN WANITA">THE ART OF FEMININE ELEGANCE</div>
-    <h1 data-en="Beauty in Every Detail." data-ms="Keindahan Dalam Setiap Perincian.">Beauty in Every Detail.</h1>
-    <p data-en="Discover beautiful lingerie designed for comfort, confidence and timeless elegance." data-ms="Temui pakaian dalam yang direka untuk keselesaan, keyakinan dan keanggunan abadi.">Discover beautiful lingerie designed for comfort, confidence and timeless elegance.</p>
-    <a class="gold-btn" href="#shop" data-en="EXPLORE COLLECTION" data-ms="LIHAT KOLEKSI">EXPLORE COLLECTION</a>
-  </div>
-</div>
-
-<section id="shop">
-  <h2 class="section-title" data-en="Our Collection" data-ms="Koleksi Kami">Our Collection</h2>
-  <p class="subtitle" data-en="Thoughtfully selected for you" data-ms="Pilihan istimewa untuk anda">Thoughtfully selected for you</p>
-  <div class="categories">
-    <button class="category active" onclick="filterProducts('all',this)" data-en="ALL" data-ms="SEMUA">ALL</button>
-    <button class="category" onclick="filterProducts('sets',this)" data-en="LINGERIE SETS" data-ms="SET PAKAIAN DALAM">LINGERIE SETS</button>
-    <button class="category" onclick="filterProducts('bras',this)" data-en="BRAS" data-ms="BRA">BRAS</button>
-    <button class="category" onclick="filterProducts('sleep',this)" data-en="SLEEPWEAR" data-ms="PAKAIAN TIDUR">SLEEPWEAR</button>
-  </div>
-  <div class="products" id="products"></div>
-</section>
-
-<section id="cart">
-  <h2 class="section-title" data-en="Your Shopping Bag" data-ms="Troli Anda">Your Shopping Bag</h2>
-  <p class="subtitle" data-en="Review your selected items" data-ms="Semak pilihan anda">Review your selected items</p>
-  <div class="cart-box">
-    <div id="cartItems"></div>
-    <div class="total"><span data-en="Total: " data-ms="Jumlah: ">Total: </span><span id="total">RM 0.00</span></div>
-    <h3 data-en="Delivery Details" data-ms="Maklumat Penghantaran">Delivery Details</h3>
-    <div class="form-grid">
-      <input id="customer" placeholder="Full name / Nama penuh" required>
-      <input id="phone" placeholder="WhatsApp number" required>
-      <input id="country" placeholder="Country / Negara" required>
-      <input id="address" placeholder="Delivery address / Alamat" required>
-      <textarea id="notes" placeholder="Notes / Catatan"></textarea>
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Timeless Elegance</h1>
+      <p>Premium lingerie crafted for the modern woman</p>
+      <a href="#collections" class="btn">Explore Collection</a>
     </div>
-    <button class="checkout-btn" onclick="checkout()" style="margin-top:18px" data-en="PLACE ORDER VIA WHATSAPP" data-ms="BUAT PESANAN MELALUI WHATSAPP">PLACE ORDER VIA WHATSAPP</button>
-    <p style="font-size:12px;color:#777" data-en="We will confirm availability, shipping and payment with you on WhatsApp." data-ms="Kami akan mengesahkan stok, penghantaran dan pembayaran melalui WhatsApp.">We will confirm availability, shipping and payment with you on WhatsApp.</p>
-  </div>
-</section>
+  </section>
 
-<footer>
-  <div class="logo">MIA LINGERIE</div>
-  <p data-en="Elegance. Comfort. Confidence." data-ms="Keanggunan. Keselesaan. Keyakinan.">Elegance. Comfort. Confidence.</p>
-  <p>© 2026 Mia Lingerie. All rights reserved.</p>
-</footer>
+  <section class="collections" id="collections">
+    <h2 class="section-title">Featured Collections</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1566174053879-31528523f8ae?w=800" alt="Silk Collection">
+        <div class="card-overlay">
+          <h3>Silk Essentials</h3>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1571513722275-4b41940f54b8?w=800" alt="Lace Collection">
+        <div class="card-overlay">
+          <h3>Delicate Lace</h3>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=800" alt="Evening Collection">
+        <div class="card-overlay">
+          <h3>Evening Wear</h3>
+        </div>
+      </div>
+    </div>
+  </section>
 
-<script>
-// IMPORTANT: Replace this with your WhatsApp Business number.
-// Use country code and digits only, without +, spaces or dashes.
-const WHATSAPP_NUMBER = "601XXXXXXXX";
-
-const products = [
- {id:1,name:"Classic Lace Set",ms:"Set Renda Klasik",price:89,category:"sets",sizes:["S","M","L","XL"]},
- {id:2,name:"Everyday Comfort Bra",ms:"Bra Selesa Harian",price:59,category:"bras",sizes:["32B","34B","36B","38B"]},
- {id:3,name:"Elegant Satin Set",ms:"Set Satin Elegan",price:109,category:"sets",sizes:["S","M","L","XL"]},
- {id:4,name:"Soft Sleepwear",ms:"Pakaian Tidur Lembut",price:79,category:"sleep",sizes:["S","M","L","XL"]}
-];
-let cart=[];
-let language="en";
-let currentFilter="all";
-
-function setLanguage(lang){
- language=lang;
- document.documentElement.lang=lang;
- document.querySelectorAll("[data-en]").forEach(el=>{
-   el.textContent=el.dataset[lang];
- });
- renderProducts();
- renderCart();
-}
-function filterProducts(category,button){
- currentFilter=category;
- document.querySelectorAll(".category").forEach(b=>b.classList.remove("active"));
- button.classList.add("active");
- renderProducts();
-}
-function renderProducts(){
- const list=document.getElementById("products");
- list.innerHTML="";
- products.filter(p=>currentFilter==="all"||p.category===currentFilter).forEach(p=>{
-  const name=language==="en"?p.name:p.ms;
-  const card=document.createElement("div");
-  card.className="product";
-  const art=document.createElement("div");
-  art.className="product-art";
-  art.textContent="MIA";
-  const info=document.createElement("div");
-  info.className="product-info";
-  const title=document.createElement("h3");
-  title.textContent=name;
-  const price=document.createElement("div");
-  price.className="price";
-  price.textContent="RM "+p.price.toFixed(2);
-  const size=document.createElement("select");
-  size.setAttribute("aria-label","Choose size");
-  p.sizes.forEach(s=>{
-    const option=document.createElement("option");
-    option.value=s;option.textContent="Size: "+s;size.appendChild(option);
-  });
-  const add=document.createElement("button");
-  add.className="add";
-  add.textContent=language==="en"?"ADD TO BAG":"TAMBAH KE TROLI";
-  add.onclick=()=>addToCart(p.id,size.value);
-  info.append(title,price,size,add);
-  card.append(art,info);
-  list.appendChild(card);
- });
-}
-function addToCart(id,size){
- const product=products.find(p=>p.id===id);
- const existing=cart.find(i=>i.id===id&&i.size===size);
- if(existing)existing.qty++;
- else cart.push({id,size,qty:1});
- renderCart();
- alert(language==="en"?"Added to your bag":"Ditambah ke troli");
-}
-function renderCart(){
- const box=document.getElementById("cartItems");
- box.innerHTML="";
- let total=0;
- if(cart.length===0){
-  box.textContent=language==="en"?"Your bag is empty.":"Troli anda kosong.";
- }
- cart.forEach((item,index)=>{
-  const p=products.find(x=>x.id===item.id);
-  total+=p.price*item.qty;
-  const line=document.createElement("div");
-  line.className="cart-line";
-  const desc=document.createElement("span");
-  desc.textContent=(language==="en"?p.name:p.ms)+" / "+item.size+" × "+item.qty;
-  const amount=document.createElement("strong");
-  amount.textContent="RM "+(p.price*item.qty).toFixed(2);
-  const remove=document.createElement("button");
-  remove.textContent="Remove";
-  remove.onclick=()=>{cart.splice(index,1);renderCart();};
-  line.append(desc,amount,remove);
-  box.appendChild(line);
- });
- document.getElementById("total").textContent="RM "+total.toFixed(2);
-}
-function checkout(){
- if(!cart.length){alert("Please add products first.");return;}
- const fields=["customer","phone","country","address"];
- const values=fields.map(id=>document.getElementById(id).value.trim());
- if(values.some(v=>!v)){alert("Please complete all delivery details.");return;}
- if(WHATSAPP_NUMBER.includes("X")){
-  alert("Please add your WhatsApp Business number in the website code first.");
-  return;
- }
- let message="Hello Mia Lingerie! I would like to place an order.\n\n";
- message+="Name: "+values[0]+"\nCustomer WhatsApp: "+values[1]+"\nCountry: "+values[2]+"\nAddress: "+values[3]+"\n";
- message+="\nORDER DETAILS:\n";
- let total=0;
- cart.forEach(item=>{
-  const p=products.find(x=>x.id===item.id);
-  total+=p.price*item.qty;
-  message+=p.name+" | Size: "+item.size+" | Qty: "+item.qty+" | RM "+(p.price*item.qty).toFixed(2)+"\n";
- });
- message+="\nTotal: RM "+total.toFixed(2);
- message+="\nNotes: "+document.getElementById("notes").value;
- window.open("https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(message),"_blank");
-}
-renderProducts();
-renderCart();
-</script>
+  <footer>
+    <p>© 2025 Maison Luxe. All rights reserved.</p>
+    <p style="margin-top: 0.8rem;">
+      <a href="#">Instagram</a> · <a href="#">Pinterest</a> · <a href="#">Contact</a>
+    </p>
+  </footer>
 </body>
 </html>
