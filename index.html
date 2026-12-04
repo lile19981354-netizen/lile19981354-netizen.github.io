@@ -17,11 +17,7 @@
       --border: #e8e4de;
     }
 
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
 
     body {
       font-family: 'Jost', sans-serif;
@@ -36,17 +32,11 @@
       font-weight: 400;
     }
 
-    a {
-      text-decoration: none;
-      color: inherit;
-    }
+    a { text-decoration: none; color: inherit; }
 
-    /* Header */
     header {
       position: fixed;
-      top: 0;
-      left: 0;
-      right: 0;
+      top: 0; left: 0; right: 0;
       z-index: 100;
       background: rgba(248, 246, 243, 0.92);
       backdrop-filter: blur(12px);
@@ -80,30 +70,26 @@
       font-size: 0.8rem;
       letter-spacing: 0.12em;
       text-transform: uppercase;
-      color: var(--text);
       transition: color 0.3s;
     }
 
-    .nav-links a:hover {
-      color: var(--accent);
-    }
+    .nav-links a:hover { color: var(--accent); }
 
-    /* Hero */
     .hero {
-      height: 100vh;
-      min-height: 680px;
+      height: 85vh;
+      min-height: 600px;
       display: flex;
       align-items: center;
       justify-content: center;
       text-align: center;
       color: white;
-      background: linear-gradient(rgba(0,0,0,0.25), rgba(0,0,0,0.25)),
-                  url('https://images.unsplash.com/photo-1617957795936-0c2b8c0a0f0d?auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
+      background: linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.35)),
+                  url('images/083-01.jpg') center/cover no-repeat;
       padding: 0 1.5rem;
     }
 
     .hero-content h1 {
-      font-size: clamp(2.8rem, 7vw, 4.8rem);
+      font-size: clamp(2.8rem, 7vw, 4.5rem);
       letter-spacing: 0.08em;
       margin-bottom: 1.2rem;
       font-weight: 300;
@@ -112,9 +98,8 @@
     .hero-content p {
       font-size: 1.05rem;
       letter-spacing: 0.18em;
-      margin-bottom: 2.8rem;
+      margin-bottom: 2.5rem;
       opacity: 0.92;
-      font-weight: 300;
     }
 
     .btn {
@@ -133,83 +118,31 @@
       color: #1c1c1c;
     }
 
-    /* Section common */
     .section {
       max-width: 1400px;
       margin: 0 auto;
-      padding: 7rem 2rem;
+      padding: 6rem 2rem;
     }
 
     .section-header {
       text-align: center;
-      margin-bottom: 4rem;
+      margin-bottom: 3.5rem;
     }
 
     .section-header h2 {
-      font-size: 2.4rem;
+      font-size: 2.3rem;
       letter-spacing: 0.08em;
-      margin-bottom: 0.8rem;
+      margin-bottom: 0.6rem;
     }
 
     .section-header p {
       color: var(--muted);
       font-size: 0.95rem;
-      letter-spacing: 0.04em;
     }
 
-    /* Collections */
-    .collections-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 1.8rem;
-    }
-
-    .collection-card {
-      position: relative;
-      overflow: hidden;
-      aspect-ratio: 3/4;
-      cursor: pointer;
-    }
-
-    .collection-card img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      transition: transform 0.7s ease;
-    }
-
-    .collection-card:hover img {
-      transform: scale(1.06);
-    }
-
-    .collection-info {
-      position: absolute;
-      bottom: 0;
-      left: 0;
-      right: 0;
-      padding: 2.2rem 1.5rem;
-      background: linear-gradient(to top, rgba(0,0,0,0.72), transparent);
-      color: white;
-      text-align: center;
-    }
-
-    .collection-info h3 {
-      font-size: 1.7rem;
-      letter-spacing: 0.06em;
-      margin-bottom: 0.3rem;
-    }
-
-    .collection-info span {
-      font-size: 0.75rem;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      opacity: 0.85;
-    }
-
-    /* Featured Products */
     .products-grid {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
       gap: 2rem;
     }
 
@@ -218,10 +151,9 @@
     }
 
     .product-image {
-      position: relative;
       overflow: hidden;
       aspect-ratio: 3/4;
-      margin-bottom: 1.3rem;
+      margin-bottom: 1.2rem;
       background: #ece9e4;
     }
 
@@ -237,56 +169,62 @@
     }
 
     .product-card h4 {
-      font-size: 1.25rem;
-      margin-bottom: 0.35rem;
-      letter-spacing: 0.03em;
+      font-size: 1.2rem;
+      margin-bottom: 0.3rem;
     }
 
     .product-card .price {
-      font-size: 0.9rem;
+      font-size: 0.95rem;
       color: var(--muted);
-      letter-spacing: 0.04em;
+      margin-bottom: 1rem;
     }
 
-    /* CTA Banner */
+    .add-btn {
+      display: inline-block;
+      padding: 0.6rem 1.5rem;
+      border: 1px solid #1c1c1c;
+      font-size: 0.75rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      transition: all 0.3s;
+    }
+
+    .add-btn:hover {
+      background: #1c1c1c;
+      color: white;
+    }
+
     .cta {
       background: #1c1c1c;
       color: white;
       text-align: center;
-      padding: 6rem 2rem;
+      padding: 5rem 2rem;
     }
 
     .cta h2 {
-      font-size: 2.6rem;
+      font-size: 2.3rem;
       letter-spacing: 0.08em;
       margin-bottom: 1.2rem;
     }
 
     .cta p {
-      max-width: 520px;
-      margin: 0 auto 2.5rem;
-      opacity: 0.8;
-      font-size: 1rem;
-      letter-spacing: 0.03em;
+      max-width: 500px;
+      margin: 0 auto 1.5rem;
+      opacity: 0.85;
+      line-height: 1.8;
     }
 
-    .btn-light {
-      border-color: rgba(255,255,255,0.7);
-    }
-
-    /* Footer */
     footer {
       background: #111;
       color: #aaa;
-      padding: 4rem 2rem;
+      padding: 3.5rem 2rem;
       text-align: center;
       font-size: 0.85rem;
-      letter-spacing: 0.04em;
     }
 
     footer .logo {
       color: white;
-      margin-bottom: 1.5rem;
+      margin-bottom: 1.2rem;
       display: inline-block;
     }
 
@@ -294,7 +232,7 @@
       display: flex;
       justify-content: center;
       gap: 2rem;
-      margin: 1.5rem 0 2rem;
+      margin: 1.2rem 0 1.5rem;
     }
 
     .footer-links a {
@@ -302,44 +240,22 @@
       transition: color 0.3s;
     }
 
-    .footer-links a:hover {
-      color: white;
-    }
-
-    /* Responsive */
-    @media (max-width: 1024px) {
-      .collections-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-      .products-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-    }
+    .footer-links a:hover { color: white; }
 
     @media (max-width: 640px) {
-      .nav-links {
-        display: none;
-      }
-      .collections-grid,
-      .products-grid {
-        grid-template-columns: 1fr;
-      }
-      .section {
-        padding: 5rem 1.5rem;
-      }
+      .nav-links { display: none; }
+      .section { padding: 4rem 1.5rem; }
     }
   </style>
 </head>
 <body>
 
-  <!-- Header -->
   <header>
     <nav>
       <div class="logo">Mia</div>
       <ul class="nav-links">
-        <li><a href="#collections">Collections</a></li>
         <li><a href="#products">Shop</a></li>
-        <li><a href="#about">About</a></li>
+        <li><a href="#shipping">Shipping</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
@@ -349,85 +265,80 @@
   <section class="hero">
     <div class="hero-content">
       <h1>Quiet Luxury</h1>
-      <p>Premium lingerie crafted for timeless elegance</p>
-      <a href="#collections" class="btn">Explore Collections</a>
+      <p>Premium lingerie sets for everyday elegance</p>
+      <a href="#products" class="btn">Shop Now</a>
     </div>
   </section>
 
-  <!-- Collections -->
-  <section class="section" id="collections">
+  <!-- Products -->
+  <section class="section" id="products">
     <div class="section-header">
-      <h2>Collections</h2>
-      <p>Carefully curated pieces for every moment</p>
+      <h2>Our Sets</h2>
+      <p>Comfortable · Elegant · Affordable</p>
     </div>
-    <div class="collections-grid">
-      <div class="collection-card">
-        <img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=800&q=80" alt="Silk Collection">
-        <div class="collection-info">
-          <h3>Silk Essence</h3>
-          <span>Discover</span>
-        </div>
-      </div>
-      <div class="collection-card">
-        <img src="https://images.unsplash.com/photo-1571513722275-4b41940f54b8?auto=format&fit=crop&w=800&q=80" alt="Lace Collection">
-        <div class="collection-info">
-          <h3>Delicate Lace</h3>
-          <span>Discover</span>
-        </div>
-      </div>
-      <div class="collection-card">
-        <img src="https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=800&q=80" alt="Evening Collection">
-        <div class="collection-info">
-          <h3>Evening</h3>
-          <span>Discover</span>
-        </div>
-      </div>
-    </div>
-  </section>
 
-  <!-- Featured Products -->
-  <section class="section" id="products" style="padding-top: 0;">
-    <div class="section-header">
-      <h2>Featured Pieces</h2>
-      <p>Selected for exceptional quality and design</p>
-    </div>
     <div class="products-grid">
+      <!-- Product 1 -->
       <div class="product-card">
         <div class="product-image">
-          <img src="https://images.unsplash.com/photo-1585914923379-435b58851069?auto=format&fit=crop&w=600&q=80" alt="Soft Lace Bralette">
+          <img src="images/083-01.jpg" alt="Lingerie Set 01">
         </div>
-        <h4>Soft Lace Bralette</h4>
-        <div class="price">$68</div>
+        <h4>Lingerie Set 01</h4>
+        <div class="price">$12.32</div>
+        <a href="#" class="add-btn">View Details</a>
       </div>
+
+      <!-- Product 2 -->
       <div class="product-card">
         <div class="product-image">
-          <img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=600&q=80" alt="Silk Camisole Set">
+          <img src="images/083-02.jpg" alt="Lingerie Set 02">
         </div>
-        <h4>Silk Camisole Set</h4>
-        <div class="price">$92</div>
+        <h4>Lingerie Set 02</h4>
+        <div class="price">$12.32</div>
+        <a href="#" class="add-btn">View Details</a>
       </div>
+
+      <!-- Product 3 -->
       <div class="product-card">
         <div class="product-image">
-          <img src="https://images.unsplash.com/photo-1571513722275-4b41940f54b8?auto=format&fit=crop&w=600&q=80" alt="Everyday Comfort Bra">
+          <img src="images/083-03.jpg" alt="Lingerie Set 03">
         </div>
-        <h4>Everyday Comfort Bra</h4>
-        <div class="price">$54</div>
+        <h4>Lingerie Set 03</h4>
+        <div class="price">$12.32</div>
+        <a href="#" class="add-btn">View Details</a>
       </div>
+
+      <!-- Product 4 -->
       <div class="product-card">
         <div class="product-image">
-          <img src="https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=600&q=80" alt="Lace High-Waist Brief">
+          <img src="images/083-04.jpg" alt="Lingerie Set 04">
         </div>
-        <h4>Lace High-Waist Brief</h4>
-        <div class="price">$42</div>
+        <h4>Lingerie Set 04</h4>
+        <div class="price">$12.32</div>
+        <a href="#" class="add-btn">View Details</a>
+      </div>
+
+      <!-- Product 5 -->
+      <div class="product-card">
+        <div class="product-image">
+          <img src="images/083-05.jpg" alt="Lingerie Set 05">
+        </div>
+        <h4>Lingerie Set 05</h4>
+        <div class="price">$12.32</div>
+        <a href="#" class="add-btn">View Details</a>
       </div>
     </div>
   </section>
 
-  <!-- CTA -->
-  <section class="cta" id="about">
-    <h2>Designed for Her</h2>
-    <p>Mia Lingerie focuses on refined materials, thoughtful construction, and understated elegance — made for women who appreciate quiet luxury.</p>
-    <a href="#contact" class="btn btn-light">Get in Touch</a>
+  <!-- Shipping Info -->
+  <section class="cta" id="shipping">
+    <h2>Shipping Information</h2>
+    <p>
+      Delivery within 3-7 working days<br>
+      Worldwide shipping available<br>
+      Easy exchange within 7 days
+    </p>
+    <a href="#contact" class="btn" style="border-color: rgba(255,255,255,0.7);">Contact Us</a>
   </section>
 
   <!-- Footer -->
@@ -435,8 +346,8 @@
     <div class="logo">Mia</div>
     <div class="footer-links">
       <a href="#">Instagram</a>
-      <a href="#">Pinterest</a>
-      <a href="mailto:hello@mia-lingerie.com">Contact</a>
+      <a href="#">WhatsApp</a>
+      <a href="mailto:hello@mia-lingerie.com">Email</a>
     </div>
     <p>© 2025 Mia Lingerie. All rights reserved.</p>
   </footer>
