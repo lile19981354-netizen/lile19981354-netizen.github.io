@@ -65,11 +65,15 @@
         }
       ],
       "retailPriceUSD": 28.48,
-      "image": null,
-      "imageStatus": "needs-image-mapping",
+      "image": "images/01_HOT_SELLERS/WJM777_set_01.jpg",
+      "imageStatus": "matched-by-sku-prefix",
       "sourcePage": 100,
       "availability": "confirm-with-supplier",
-      "notes": "Price and attributes transcribed from the 2026 catalogue. Confirm availability and order band before quotation."
+      "notes": "Price and attributes transcribed from the 2026 catalogue. Confirm availability and order band before quotation.",
+      "gallery": [
+        "images/01_HOT_SELLERS/WJM777_set_01.jpg",
+        "images/01_HOT_SELLERS/WJM777_set_02.jpg"
+      ]
     },
     {
       "id": "WLV285",
