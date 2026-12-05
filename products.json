@@ -9,54 +9,125 @@
     "to": "USD",
     "rate": 0.14991,
     "asOf": "2026-12-04",
-    "source": "https://fxpeek.com/en/cny-to-usd/history",
-    "note": "Indicative mid-market reference only. Refresh before quoting; bank/payment-provider rates may differ."
+    "note": "Indicative reference rate only; confirm current rate before quoting."
+  },
+  "retailPricing": {
+    "method": "first-wholesale-tier-multiplier",
+    "markupMultiplier": 2.5,
+    "formula": "retailPriceUSD = firstTier.priceCNY * CNYtoUSD * 2.5"
   },
   "products": [
     {
       "id": "WJM777",
       "sku": "WJM777",
-      "name": {"en": "Best Seller Lingerie Set", "ms": "Set Pakaian Dalam Terlaris"},
+      "name": {
+        "en": "WJM777 Lingerie Set",
+        "ms": "Set Pakaian Dalam WJM777"
+      },
       "collection": "Best Sellers",
       "unit": "set",
-      "colors": ["Black", "Coffee"],
-      "sizes": ["S", "M", "L", "XL"],
-      "wholesaleTiersCNY": [
-        {"label": "Up to 60 units", "priceCNY": 76},
-        {"label": "Over 120 units", "priceCNY": 74},
-        {"label": "Over 300 units", "priceCNY": 72}
+      "colors": [
+        "Black",
+        "Coffee"
       ],
-      "retailPriceUSD": null,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "wholesaleTiersCNY": [
+        {
+          "label": "Up to 60 units",
+          "priceCNY": 76
+        },
+        {
+          "label": "Over 120 units",
+          "priceCNY": 74
+        },
+        {
+          "label": "Over 300 units",
+          "priceCNY": 72
+        }
+      ],
+      "wholesaleTiersUSD": [
+        {
+          "label": "Up to 60 units",
+          "priceUSD": 11.39
+        },
+        {
+          "label": "Over 120 units",
+          "priceUSD": 11.09
+        },
+        {
+          "label": "Over 300 units",
+          "priceUSD": 10.79
+        }
+      ],
+      "retailPriceUSD": 28.48,
       "image": null,
       "imageStatus": "needs-image-mapping",
+      "sourcePage": 100,
       "availability": "confirm-with-supplier",
-      "notes": "Catalog source price; confirm current availability and exact quantity band before quotation."
+      "notes": "Price and attributes transcribed from the 2026 catalogue. Confirm availability and order band before quotation."
     },
     {
       "id": "WLV285",
       "sku": "WLV285",
-      "name": {"en": "Three-Piece Lingerie Set", "ms": "Set Pakaian Dalam Tiga Helai"},
+      "name": {
+        "en": "WLV285 Three-Piece Set",
+        "ms": "Set Tiga Helai WLV285"
+      },
       "collection": "Collection 2024",
       "unit": "set",
-      "colors": ["Black"],
-      "sizes": ["S", "M", "L"],
-      "wholesaleTiersCNY": [
-        {"label": "Up to 60 units", "priceCNY": 106},
-        {"label": "Over 120 units", "priceCNY": 104},
-        {"label": "Over 300 units", "priceCNY": 102}
+      "colors": [
+        "Black"
       ],
-      "retailPriceUSD": null,
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "wholesaleTiersCNY": [
+        {
+          "label": "Up to 60 units",
+          "priceCNY": 106
+        },
+        {
+          "label": "Over 120 units",
+          "priceCNY": 104
+        },
+        {
+          "label": "Over 300 units",
+          "priceCNY": 102
+        }
+      ],
+      "wholesaleTiersUSD": [
+        {
+          "label": "Up to 60 units",
+          "priceUSD": 15.89
+        },
+        {
+          "label": "Over 120 units",
+          "priceUSD": 15.59
+        },
+        {
+          "label": "Over 300 units",
+          "priceUSD": 15.29
+        }
+      ],
+      "retailPriceUSD": 39.73,
       "image": null,
       "imageStatus": "needs-image-mapping",
+      "sourcePage": 44,
       "availability": "confirm-with-supplier",
-      "notes": "Catalog source price; confirm current availability and exact quantity band before quotation."
+      "notes": "Price and attributes transcribed from the 2026 catalogue. Confirm availability and order band before quotation."
     }
   ],
   "dataCompleteness": {
-    "catalogStylesClaimedOnCover": 649,
-    "sampleStylesLoaded": 2,
-    "remainingStylesToImport": 647,
-    "imagesMapped": 0,
-    "retailPricesConfigured": 0
+    "catalogStylesOnCover": 649,
+    "verifiedProductsLoaded": 2,
+    "remainingProductsToImport": 647,
+    "imagesMapped": 0
   }
 }
