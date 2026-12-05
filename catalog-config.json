@@ -1,0 +1,43 @@
+{
+  "storeName": "Mia Lingerie Wholesale",
+  "displayCurrency": "USD",
+  "sourceCurrency": "CNY",
+  "cnyToUsdRate": 0.14996776,
+  "exchangeRateAsOf": "2026-12-05",
+  "retailPricing": {
+    "method": "first-wholesale-tier-multiplier",
+    "markupMultiplier": 2.5,
+    "formula": "retail USD = first wholesale tier CNY × CNY/USD rate × 2.5",
+    "rounding": "2 decimals"
+  },
+  "wholesalePricing": {
+    "source": "Product Catalog 2026 - English Edition",
+    "sourceCurrency": "CNY",
+    "displayCurrency": "USD",
+    "tiers": [
+      "Up to 60 units",
+      "Over 120 units",
+      "Over 300 units"
+    ],
+    "rounding": "2 decimals",
+    "note": "Prices are indicative conversions. Packing, lead time and shipping are quoted separately."
+  },
+  "shipping": {
+    "mode": "manual-quotation",
+    "checkoutMessage": "Shipping fee will be confirmed by WhatsApp after the order is submitted.",
+    "paymentMode": "WhatsApp confirmation; no online payment gateway enabled"
+  },
+  "languages": [
+    "en",
+    "ms"
+  ],
+  "catalogManager": {
+    "storage": "browser-local",
+    "exportFormats": [
+      "JSON",
+      "CSV"
+    ],
+    "note": "Changes in the browser are local until exported and uploaded to the GitHub repository."
+  },
+  "exchangeRateNote": "Indicative mid-market reference rate; refresh before customer quotations."
+}
