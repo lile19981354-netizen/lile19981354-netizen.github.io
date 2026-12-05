@@ -5,15 +5,22 @@
   "cnyToUsdRate": 0.14991,
   "exchangeRateAsOf": "2026-12-04",
   "retailPricing": {
-    "method": "manual-per-product",
-    "markupMultiplier": null,
-    "note": "Retail prices remain unpublished until the owner confirms a margin or enters each retail price."
+    "method": "first-wholesale-tier-multiplier",
+    "markupMultiplier": 2.5,
+    "formula": "retail USD = first wholesale tier CNY × CNY/USD rate × 2.5",
+    "rounding": "2 decimals"
   },
   "wholesalePricing": {
-    "source": "2026 English product catalogue",
-    "convertFromCNY": true,
-    "rounding": "2-decimal USD",
-    "displayNote": "Indicative converted wholesale prices; final quotation must be confirmed."
+    "source": "Product Catalog 2026 - English Edition",
+    "sourceCurrency": "CNY",
+    "displayCurrency": "USD",
+    "tiers": [
+      "Up to 60 units",
+      "Over 120 units",
+      "Over 300 units"
+    ],
+    "rounding": "2 decimals",
+    "note": "Prices are indicative conversions. Packing, lead time and shipping are quoted separately."
   },
   "shipping": {
     "mode": "manual-quotation",
@@ -24,6 +31,12 @@
     "en",
     "ms"
   ],
-  "exchangeRateSource": "https://fxpeek.com/en/cny-to-usd/history",
-  "exchangeRateNote": "Reference mid-market rate only; confirm current bank or payment-provider rate before quoting."
+  "catalogManager": {
+    "storage": "browser-local",
+    "exportFormats": [
+      "JSON",
+      "CSV"
+    ],
+    "note": "Changes in the browser are local until exported and uploaded to the GitHub repository."
+  }
 }
