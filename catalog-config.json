@@ -2,8 +2,8 @@
   "storeName": "Mia Lingerie Wholesale",
   "displayCurrency": "USD",
   "sourceCurrency": "CNY",
-  "cnyToUsdRate": 0.14996776,
-  "exchangeRateAsOf": "2026-12-05",
+  "cnyToUsdRate": 0.14991,
+  "exchangeRateAsOf": "2026-12-04",
   "retailPricing": {
     "method": "manual-per-product",
     "markupMultiplier": null,
@@ -23,5 +23,7 @@
   "languages": [
     "en",
     "ms"
-  ]
+  ],
+  "exchangeRateSource": "https://fxpeek.com/en/cny-to-usd/history",
+  "exchangeRateNote": "Reference mid-market rate only; confirm current bank or payment-provider rate before quoting."
 }
