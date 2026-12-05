@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "store": "Mia Lingerie Wholesale",
+  "sourceCatalog": "Product Catalog 2026 - English Edition",
+  "sourcePriceCurrency": "CNY",
+  "displayCurrency": "USD",
+  "exchangeRate": {
+    "from": "CNY",
+    "to": "USD",
+    "rate": 0.14996776,
+    "asOf": "2026-12-05",
+    "source": "https://moneyexchangerates.org/cny/usd",
+    "note": "Indicative mid-market reference only. Refresh before quoting; payment provider/bank rates may differ."
+  },
+  "products": [
+    {
+      "id": "WJM777",
+      "sku": "WJM777",
+      "name": {
+        "en": "Best Seller Lingerie Set",
+        "ms": "Set Pakaian Dalam Terlaris"
+      },
+      "collection": "Best Sellers",
+      "unit": "set",
+      "colors": [
+        "Black",
+        "Coffee"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "wholesaleTiersCNY": [
+        {
+          "label": "Up to 60 units",
+          "price": 76
+        },
+        {
+          "label": "Over 120 units",
+          "price": 74
+        },
+        {
+          "label": "Over 300 units",
+          "price": 72
+        }
+      ],
+      "retailPriceUSD": null,
+      "image": null,
+      "imageStatus": "needs-image-mapping",
+      "availability": "confirm-with-supplier",
+      "notes": "Catalog source price; confirm current availability and exact quantity band before quotation."
+    },
+    {
+      "id": "WLV285",
+      "sku": "WLV285",
+      "name": {
+        "en": "Three-Piece Lingerie Set",
+        "ms": "Set Pakaian Dalam Tiga Helai"
+      },
+      "collection": "Collection 2024",
+      "unit": "set",
+      "colors": [
+        "Black"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "wholesaleTiersCNY": [
+        {
+          "label": "Up to 60 units",
+          "price": 106
+        },
+        {
+          "label": "Over 120 units",
+          "price": 104
+        },
+        {
+          "label": "Over 300 units",
+          "price": 102
+        }
+      ],
+      "retailPriceUSD": null,
+      "image": null,
+      "imageStatus": "needs-image-mapping",
+      "availability": "confirm-with-supplier",
+      "notes": "Catalog source price; confirm current availability and exact quantity band before quotation."
+    }
+  ],
+  "dataCompleteness": {
+    "catalogStyles": 649,
+    "stylesLoaded": 2,
+    "remainingStyles": 647,
+    "imagesMapped": 0,
+    "retailPricesConfigured": 0
+  }
+}
