@@ -7,44 +7,24 @@
   "exchangeRate": {
     "from": "CNY",
     "to": "USD",
-    "rate": 0.14996776,
-    "asOf": "2026-12-05",
-    "source": "https://moneyexchangerates.org/cny/usd",
-    "note": "Indicative mid-market reference only. Refresh before quoting; payment provider/bank rates may differ."
+    "rate": 0.14991,
+    "asOf": "2026-12-04",
+    "source": "https://fxpeek.com/en/cny-to-usd/history",
+    "note": "Indicative mid-market reference only. Refresh before quoting; bank/payment-provider rates may differ."
   },
   "products": [
     {
       "id": "WJM777",
       "sku": "WJM777",
-      "name": {
-        "en": "Best Seller Lingerie Set",
-        "ms": "Set Pakaian Dalam Terlaris"
-      },
+      "name": {"en": "Best Seller Lingerie Set", "ms": "Set Pakaian Dalam Terlaris"},
       "collection": "Best Sellers",
       "unit": "set",
-      "colors": [
-        "Black",
-        "Coffee"
-      ],
-      "sizes": [
-        "S",
-        "M",
-        "L",
-        "XL"
-      ],
+      "colors": ["Black", "Coffee"],
+      "sizes": ["S", "M", "L", "XL"],
       "wholesaleTiersCNY": [
-        {
-          "label": "Up to 60 units",
-          "price": 76
-        },
-        {
-          "label": "Over 120 units",
-          "price": 74
-        },
-        {
-          "label": "Over 300 units",
-          "price": 72
-        }
+        {"label": "Up to 60 units", "priceCNY": 76},
+        {"label": "Over 120 units", "priceCNY": 74},
+        {"label": "Over 300 units", "priceCNY": 72}
       ],
       "retailPriceUSD": null,
       "image": null,
@@ -55,33 +35,15 @@
     {
       "id": "WLV285",
       "sku": "WLV285",
-      "name": {
-        "en": "Three-Piece Lingerie Set",
-        "ms": "Set Pakaian Dalam Tiga Helai"
-      },
+      "name": {"en": "Three-Piece Lingerie Set", "ms": "Set Pakaian Dalam Tiga Helai"},
       "collection": "Collection 2024",
       "unit": "set",
-      "colors": [
-        "Black"
-      ],
-      "sizes": [
-        "S",
-        "M",
-        "L"
-      ],
+      "colors": ["Black"],
+      "sizes": ["S", "M", "L"],
       "wholesaleTiersCNY": [
-        {
-          "label": "Up to 60 units",
-          "price": 106
-        },
-        {
-          "label": "Over 120 units",
-          "price": 104
-        },
-        {
-          "label": "Over 300 units",
-          "price": 102
-        }
+        {"label": "Up to 60 units", "priceCNY": 106},
+        {"label": "Over 120 units", "priceCNY": 104},
+        {"label": "Over 300 units", "priceCNY": 102}
       ],
       "retailPriceUSD": null,
       "image": null,
@@ -91,9 +53,9 @@
     }
   ],
   "dataCompleteness": {
-    "catalogStyles": 649,
-    "stylesLoaded": 2,
-    "remainingStyles": 647,
+    "catalogStylesClaimedOnCover": 649,
+    "sampleStylesLoaded": 2,
+    "remainingStylesToImport": 647,
     "imagesMapped": 0,
     "retailPricesConfigured": 0
   }
