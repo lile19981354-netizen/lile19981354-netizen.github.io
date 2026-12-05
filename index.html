@@ -1,351 +1,297 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mia Lingerie | Premium International Lingerie</title>
-  <meta name="description" content="Discover refined, high-end lingerie designed for modern elegance.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --bg: #f8f6f3;
-      --text: #1c1c1c;
-      --muted: #6b6b6b;
-      --accent: #9c7e5f;
-      --border: #e8e4de;
-    }
-
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-
-    body {
-      font-family: 'Jost', sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-      font-weight: 300;
-    }
-
-    h1, h2, h3, h4 {
-      font-family: 'Cormorant Garamond', serif;
-      font-weight: 400;
-    }
-
-    a { text-decoration: none; color: inherit; }
-
-    header {
-      position: fixed;
-      top: 0; left: 0; right: 0;
-      z-index: 100;
-      background: rgba(248, 246, 243, 0.92);
-      backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--border);
-    }
-
-    nav {
-      max-width: 1400px;
-      margin: 0 auto;
-      padding: 1.1rem 2rem;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-
-    .logo {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 1.7rem;
-      letter-spacing: 0.22em;
-      text-transform: uppercase;
-      font-weight: 500;
-    }
-
-    .nav-links {
-      display: flex;
-      gap: 2.8rem;
-      list-style: none;
-    }
-
-    .nav-links a {
-      font-size: 0.8rem;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      transition: color 0.3s;
-    }
-
-    .nav-links a:hover { color: var(--accent); }
-
-    .hero {
-      height: 85vh;
-      min-height: 600px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      color: white;
-      background: linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.35)),
-                  url('images/083_01.jpg') center/cover no-repeat;
-      padding: 0 1.5rem;
-    }
-
-    .hero-content h1 {
-      font-size: clamp(2.8rem, 7vw, 4.5rem);
-      letter-spacing: 0.08em;
-      margin-bottom: 1.2rem;
-      font-weight: 300;
-    }
-
-    .hero-content p {
-      font-size: 1.05rem;
-      letter-spacing: 0.18em;
-      margin-bottom: 2.5rem;
-      opacity: 0.92;
-    }
-
-    .btn {
-      display: inline-block;
-      padding: 1rem 2.8rem;
-      border: 1px solid rgba(255,255,255,0.85);
-      color: white;
-      font-size: 0.78rem;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-      transition: all 0.35s ease;
-    }
-
-    .btn:hover {
-      background: white;
-      color: #1c1c1c;
-    }
-
-    .section {
-      max-width: 1400px;
-      margin: 0 auto;
-      padding: 6rem 2rem;
-    }
-
-    .section-header {
-      text-align: center;
-      margin-bottom: 3.5rem;
-    }
-
-    .section-header h2 {
-      font-size: 2.3rem;
-      letter-spacing: 0.08em;
-      margin-bottom: 0.6rem;
-    }
-
-    .section-header p {
-      color: var(--muted);
-      font-size: 0.95rem;
-    }
-
-    .products-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 2rem;
-    }
-
-    .product-card {
-      text-align: center;
-    }
-
-    .product-image {
-      overflow: hidden;
-      aspect-ratio: 3/4;
-      margin-bottom: 1.2rem;
-      background: #ece9e4;
-    }
-
-    .product-image img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      transition: transform 0.6s ease;
-    }
-
-    .product-card:hover .product-image img {
-      transform: scale(1.05);
-    }
-
-    .product-card h4 {
-      font-size: 1.2rem;
-      margin-bottom: 0.3rem;
-    }
-
-    .product-card .price {
-      font-size: 0.95rem;
-      color: var(--muted);
-      margin-bottom: 1rem;
-    }
-
-    .add-btn {
-      display: inline-block;
-      padding: 0.6rem 1.5rem;
-      border: 1px solid #1c1c1c;
-      font-size: 0.75rem;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      transition: all 0.3s;
-    }
-
-    .add-btn:hover {
-      background: #1c1c1c;
-      color: white;
-    }
-
-    .cta {
-      background: #1c1c1c;
-      color: white;
-      text-align: center;
-      padding: 5rem 2rem;
-    }
-
-    .cta h2 {
-      font-size: 2.3rem;
-      letter-spacing: 0.08em;
-      margin-bottom: 1.2rem;
-    }
-
-    .cta p {
-      max-width: 500px;
-      margin: 0 auto 1.5rem;
-      opacity: 0.85;
-      line-height: 1.8;
-    }
-
-    footer {
-      background: #111;
-      color: #aaa;
-      padding: 3.5rem 2rem;
-      text-align: center;
-      font-size: 0.85rem;
-    }
-
-    footer .logo {
-      color: white;
-      margin-bottom: 1.2rem;
-      display: inline-block;
-    }
-
-    .footer-links {
-      display: flex;
-      justify-content: center;
-      gap: 2rem;
-      margin: 1.2rem 0 1.5rem;
-    }
-
-    .footer-links a {
-      color: #aaa;
-      transition: color 0.3s;
-    }
-
-    .footer-links a:hover { color: white; }
-
-    @media (max-width: 640px) {
-      .nav-links { display: none; }
-      .section { padding: 4rem 1.5rem; }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Mia Lingerie Wholesale - lingerie collections, wholesale and retail enquiries.">
+<title>Mia Lingerie Wholesale</title>
+<style>
+:root{--ink:#171512;--gold:#b49a70;--cream:#f5f1eb;--muted:#777}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font-family:Arial,sans-serif}
+button,input,select{font:inherit}
+a{color:inherit;text-decoration:none}
+.topbar{background:#171512;color:#eee;text-align:center;padding:9px;font-size:11px;letter-spacing:2px}
+header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid #e8e4de}
+.nav{max-width:1400px;margin:auto;padding:17px 4%;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font-family:Georgia,serif;font-size:23px;letter-spacing:3px}
+.logo small{display:block;text-align:center;font-family:Arial,sans-serif;font-size:9px;letter-spacing:4px;margin-top:4px}
+.links{display:flex;gap:24px;align-items:center;font-size:12px;letter-spacing:1px}
+.links a:hover{color:var(--gold)}
+.controls{display:flex;align-items:center;gap:12px}
+select{padding:8px;border:1px solid #ddd;background:white}
+.menu-btn{display:none;background:none;border:0;font-size:24px}
+.hero{position:relative;height:min(590px,68vw);min-height:350px;overflow:hidden;background:#ded5cc}
+.slide{position:absolute;inset:0;opacity:0;transition:opacity .9s}
+.slide.active{opacity:1}
+.slide img{width:100%;height:100%;object-fit:cover}
+.slide:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.42),transparent 75%)}
+.hero-copy{position:absolute;z-index:2;left:9%;top:50%;transform:translateY(-50%);max-width:470px;color:white}
+.eyebrow{font-size:11px;letter-spacing:4px;color:#ead7b4}
+.hero h1{font:normal clamp(38px,6vw,72px)/1.02 Georgia,serif;margin:18px 0}
+.hero p{line-height:1.7;max-width:390px;font-size:14px}
+.btn{display:inline-block;background:var(--gold);color:#171512;padding:14px 23px;border:0;cursor:pointer;font-size:11px;letter-spacing:1.5px;margin-top:12px}
+.arrow{position:absolute;z-index:3;top:50%;transform:translateY(-50%);border:0;background:#ffffffaa;padding:13px;cursor:pointer;font-size:20px}
+.prev{left:15px}.next{right:15px}
+.dots{position:absolute;z-index:3;bottom:18px;left:0;right:0;display:flex;justify-content:center;gap:9px}
+.dot{width:8px;height:8px;border-radius:50%;border:0;background:#ffffff88;padding:0;cursor:pointer}
+.dot.active{background:white}
+.features{background:#171512;color:white;display:grid;grid-template-columns:repeat(4,1fr);padding:25px 5%;gap:15px;text-align:center}
+.feature{border-right:1px solid #514b43;padding:8px}
+.feature:last-child{border:0}
+.feature b{display:block;font:19px Georgia,serif;color:#d2b98d;margin-bottom:7px}
+.feature span{font-size:11px;color:#ddd}
+section{max-width:1400px;margin:auto;padding:58px 5%}
+.section-head{text-align:center;margin-bottom:32px}
+.kicker{font-size:10px;letter-spacing:4px;color:var(--gold)}
+h2{font:normal clamp(29px,4vw,42px) Georgia,serif;margin:10px 0}
+.section-head p{font-size:13px;color:var(--muted)}
+.category-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
+.category{position:relative;overflow:hidden;background:#eee;min-height:210px}
+.category img{width:100%;height:100%;min-height:210px;object-fit:cover;transition:transform .5s}
+.category:hover img{transform:scale(1.05)}
+.category div{position:absolute;inset:auto 0 0;padding:35px 15px 17px;color:white;background:linear-gradient(transparent,#0009)}
+.category h3{font:normal 23px Georgia,serif;margin:0}
+.category p{font-size:10px;letter-spacing:2px;margin:6px 0 0}
+.product-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.product{border:1px solid #eee;background:white}
+.product img{width:100%;height:290px;object-fit:cover;background:#f3eee8}
+.product-info{padding:14px}
+.product-code{font-size:10px;color:#888;letter-spacing:1px}
+.product h3{font:normal 19px Georgia,serif;margin:8px 0}
+.product p{font-size:12px;color:#777}
+.product .btn{width:100%;text-align:center;margin-top:5px}
+.business{background:var(--cream);max-width:none;padding:55px 5%}
+.business-inner{max-width:1200px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
+.business img{width:100%;max-height:390px;object-fit:cover}
+.business h2{font-size:40px}
+.business p{font-size:14px;line-height:1.9;color:#555}
+.wholesale{background:#201d19;color:white;text-align:center;padding:60px 20px}
+.wholesale h2{color:#e2cba5}
+.wholesale p{color:#ddd;line-height:1.8;font-size:13px}
+.wholesale .btn{margin:8px}
+.contact{max-width:850px}
+.contact-form{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-form input,.contact-form textarea{width:100%;padding:14px;border:1px solid #ddd;background:#fff}
+.contact-form textarea{grid-column:1/-1;min-height:90px}
+.contact-form button{grid-column:1/-1}
+footer{background:#171512;color:#ddd;text-align:center;padding:35px 15px}
+footer .logo{color:white}
+footer p{font-size:11px;color:#aaa;line-height:1.8}
+.wa{position:fixed;right:20px;bottom:20px;z-index:30;background:#168b54;color:white;padding:14px 18px;border-radius:30px;font-size:12px;box-shadow:0 4px 16px #0003}
+@media(max-width:850px){
+ .links{gap:12px;font-size:10px}
+ .category-grid{grid-template-columns:repeat(2,1fr)}
+ .product-grid{grid-template-columns:repeat(2,1fr)}
+ .product img{height:250px}
+ .features{grid-template-columns:repeat(2,1fr)}
+ .feature:nth-child(2){border-right:0}
+ .business-inner{grid-template-columns:1fr}
+}
+@media(max-width:600px){
+ .nav{padding:13px 4%}
+ .logo{font-size:18px}
+ .menu-btn{display:block}
+ .links{display:none;position:absolute;top:100%;left:0;right:0;background:white;padding:20px;flex-direction:column;align-items:flex-start;border-bottom:1px solid #ddd}
+ .links.open{display:flex}
+ .hero{height:470px}
+ .hero-copy{left:7%;right:7%}
+ .hero h1{font-size:43px}
+ .category{min-height:170px}
+ .category img{min-height:170px}
+ .product img{height:210px}
+ .contact-form{grid-template-columns:1fr}
+ .contact-form textarea,.contact-form button{grid-column:auto}
+}
+</style>
 </head>
 <body>
+<div class="topbar" data-en="INTERNATIONAL WHOLESALE & RETAIL · WORLDWIDE ENQUIRIES" data-ms="BORONG & RUNCIT ANTARABANGSA · PERTANYAAN SELURUH DUNIA">INTERNATIONAL WHOLESALE & RETAIL · WORLDWIDE ENQUIRIES</div>
 
-  <header>
-    <nav>
-      <div class="logo">Mia</div>
-      <ul class="nav-links">
-        <li><a href="#products">Shop</a></li>
-        <li><a href="#shipping">Shipping</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
+<header>
+ <div class="nav">
+  <a class="logo" href="#home">MIA LINGERIE<small>WHOLESALE</small></a>
+  <nav class="links" id="navLinks">
+   <a href="#home" data-en="HOME" data-ms="UTAMA">HOME</a>
+   <a href="#categories" data-en="CATEGORIES" data-ms="KATEGORI">CATEGORIES</a>
+   <a href="#products" data-en="NEW ARRIVALS" data-ms="KETIBAAN BAHARU">NEW ARRIVALS</a>
+   <a href="#wholesale" data-en="WHOLESALE" data-ms="BORONG">WHOLESALE</a>
+   <a href="#contact" data-en="CONTACT" data-ms="HUBUNGI">CONTACT</a>
+  </nav>
+  <div class="controls">
+   <select id="language" aria-label="Language" onchange="setLanguage(this.value)">
+    <option value="en">EN</option><option value="ms">BM</option>
+   </select>
+   <button class="menu-btn" onclick="document.getElementById('navLinks').classList.toggle('open')" aria-label="Open menu">☰</button>
+  </div>
+ </div>
+</header>
 
-  <!-- Hero -->
-  <section class="hero">
-    <div class="hero-content">
-      <h1>Quiet Luxury</h1>
-      <p>Premium lingerie sets for everyday elegance</p>
-      <a href="#products" class="btn">Shop Now</a>
-    </div>
-  </section>
+<main id="home">
+ <div class="hero" id="hero">
+  <div class="slide active"><img src="images/083_01.jpg" alt="Lingerie collection banner"></div>
+  <div class="slide"><img src="images/088_01.jpg" alt="New lingerie collection"></div>
+  <div class="slide"><img src="images/089_01.jpg" alt="Lingerie wholesale collection"></div>
+  <div class="hero-copy">
+   <div class="eyebrow" data-en="MIA LINGERIE WHOLESALE" data-ms="MIA LINGERIE BORONG">MIA LINGERIE WHOLESALE</div>
+   <h1 data-en="Elegance in Every Detail" data-ms="Keanggunan Dalam Setiap Perincian">Elegance in Every Detail</h1>
+   <p data-en="Discover lingerie collections for wholesale partners and individual customers. Explore our styles and contact us for product details." data-ms="Temui koleksi pakaian dalam untuk pelanggan borong dan individu. Lihat pilihan kami dan hubungi kami untuk maklumat produk.">Discover lingerie collections for wholesale partners and individual customers. Explore our styles and contact us for product details.</p>
+   <a class="btn" href="#products" data-en="EXPLORE COLLECTION" data-ms="LIHAT KOLEKSI">EXPLORE COLLECTION</a>
+  </div>
+  <button class="arrow prev" onclick="moveSlide(-1)" aria-label="Previous banner">‹</button>
+  <button class="arrow next" onclick="moveSlide(1)" aria-label="Next banner">›</button>
+  <div class="dots"><button class="dot active" onclick="showSlide(0)"></button><button class="dot" onclick="showSlide(1)"></button><button class="dot" onclick="showSlide(2)"></button></div>
+ </div>
 
-  <!-- Products -->
-  <section class="section" id="products">
-    <div class="section-header">
-      <h2>Our Sets</h2>
-      <p>Comfortable · Elegant · Affordable</p>
-    </div>
+ <div class="features">
+  <div class="feature"><b>01</b><span data-en="Wholesale & Retail" data-ms="Borong & Runcit">Wholesale & Retail</span></div>
+  <div class="feature"><b>02</b><span data-en="Multiple Collections" data-ms="Pelbagai Koleksi">Multiple Collections</span></div>
+  <div class="feature"><b>03</b><span data-en="Product Enquiries" data-ms="Pertanyaan Produk">Product Enquiries</span></div>
+  <div class="feature"><b>04</b><span data-en="Worldwide Shipping Enquiries" data-ms="Pertanyaan Penghantaran Antarabangsa">Worldwide Shipping Enquiries</span></div>
+ </div>
 
-    <div class="products-grid">
-      <div class="product-card">
-        <div class="product-image">
-          <img src="images/083_01.jpg" alt="Lingerie Set 01">
-        </div>
-        <h4>Lingerie Set 01</h4>
-        <div class="price">$12.32</div>
-        <a href="#" class="add-btn">View Details</a>
-      </div>
+ <section id="categories">
+  <div class="section-head">
+   <div class="kicker" data-en="DISCOVER OUR RANGE" data-ms="TEROKAI PILIHAN KAMI">DISCOVER OUR RANGE</div>
+   <h2 data-en="Shop by Collection" data-ms="Beli Mengikut Koleksi">Shop by Collection</h2>
+   <p data-en="Explore styles for every preference." data-ms="Terokai gaya untuk setiap pilihan.">Explore styles for every preference.</p>
+  </div>
+  <div class="category-grid">
+   <a class="category" href="#products"><img src="images/0208_01.jpg" alt="Lingerie sets"><div><h3 data-en="Lingerie Sets" data-ms="Set Pakaian Dalam">Lingerie Sets</h3><p>EXPLORE COLLECTION</p></div></a>
+   <a class="category" href="#products"><img src="images/0252_01.jpg" alt="New collection"><div><h3 data-en="New Collection" data-ms="Koleksi Baharu">New Collection</h3><p>NEW ARRIVALS</p></div></a>
+   <a class="category" href="#products"><img src="images/088_02.jpg" alt="Underwear"><div><h3 data-en="Underwear" data-ms="Seluar Dalam">Underwear</h3><p>VIEW STYLES</p></div></a>
+   <a class="category" href="#products"><img src="images/089_02.jpg" alt="Bodysuits"><div><h3 data-en="Bodysuits" data-ms="Bodysuit">Bodysuits</h3><p>VIEW COLLECTION</p></div></a>
+  </div>
+ </section>
 
-      <div class="product-card">
-        <div class="product-image">
-          <img src="images/083_02.jpg" alt="Lingerie Set 02">
-        </div>
-        <h4>Lingerie Set 02</h4>
-        <div class="price">$12.32</div>
-        <a href="#" class="add-btn">View Details</a>
-      </div>
+ <section id="products">
+  <div class="section-head">
+   <div class="kicker" data-en="SELECTED FOR YOU" data-ms="PILIHAN UNTUK ANDA">SELECTED FOR YOU</div>
+   <h2 data-en="Featured Products" data-ms="Produk Pilihan">Featured Products</h2>
+   <p data-en="Contact us for current prices, available sizes, colours and minimum order quantities." data-ms="Hubungi kami untuk harga terkini, saiz, warna dan kuantiti pesanan minimum.">Contact us for current prices, available sizes, colours and minimum order quantities.</p>
+  </div>
+  <div class="product-grid">
+   <article class="product">
+    <img src="images/0208_01.jpg" alt="Lingerie product 0208">
+    <div class="product-info"><div class="product-code">PRODUCT NO. 0208</div><h3 data-en="Lingerie Collection" data-ms="Koleksi Pakaian Dalam">Lingerie Collection</h3><p data-en="Wholesale & retail enquiries" data-ms="Pertanyaan borong & runcit">Wholesale & retail enquiries</p><button class="btn" onclick="askProduct('0208')" data-en="ENQUIRE NOW" data-ms="TANYA SEKARANG">ENQUIRE NOW</button></div>
+   </article>
+   <article class="product">
+    <img src="images/0252_01.jpg" alt="Lingerie product 0252">
+    <div class="product-info"><div class="product-code">PRODUCT NO. 0252</div><h3 data-en="New Collection" data-ms="Koleksi Baharu">New Collection</h3><p data-en="Wholesale & retail enquiries" data-ms="Pertanyaan borong & runcit">Wholesale & retail enquiries</p><button class="btn" onclick="askProduct('0252')" data-en="ENQUIRE NOW" data-ms="TANYA SEKARANG">ENQUIRE NOW</button></div>
+   </article>
+   <article class="product">
+    <img src="images/083_02.jpg" alt="Lingerie product 083">
+    <div class="product-info"><div class="product-code">PRODUCT NO. 083</div><h3 data-en="Signature Collection" data-ms="Koleksi Istimewa">Signature Collection</h3><p data-en="Wholesale & retail enquiries" data-ms="Pertanyaan borong & runcit">Wholesale & retail enquiries</p><button class="btn" onclick="askProduct('083')" data-en="ENQUIRE NOW" data-ms="TANYA SEKARANG">ENQUIRE NOW</button></div>
+   </article>
+   <article class="product">
+    <img src="images/088_01.jpg" alt="Lingerie product 088">
+    <div class="product-info"><div class="product-code">PRODUCT NO. 088</div><h3 data-en="Lace Collection" data-ms="Koleksi Renda">Lace Collection</h3><p data-en="Wholesale & retail enquiries" data-ms="Pertanyaan borong & runcit">Wholesale & retail enquiries</p><button class="btn" onclick="askProduct('088')" data-en="ENQUIRE NOW" data-ms="TANYA SEKARANG">ENQUIRE NOW</button></div>
+   </article>
+  </div>
+ </section>
 
-      <div class="product-card">
-        <div class="product-image">
-          <img src="images/083_03.jpg" alt="Lingerie Set 03">
-        </div>
-        <h4>Lingerie Set 03</h4>
-        <div class="price">$12.32</div>
-        <a href="#" class="add-btn">View Details</a>
-      </div>
+ <div class="business">
+  <div class="business-inner">
+   <img src="images/089_01.jpg" alt="Mia Lingerie collection">
+   <div>
+    <div class="kicker" data-en="FOR BUSINESS PARTNERS" data-ms="UNTUK RAKAN PERNIAGAAN">FOR BUSINESS PARTNERS</div>
+    <h2 data-en="Wholesale Opportunities" data-ms="Peluang Borong">Wholesale Opportunities</h2>
+    <p data-en="Looking for lingerie products for your store or online business? Contact Mia Lingerie Wholesale to discuss product selections, quantities, pricing and shipping arrangements." data-ms="Mencari produk pakaian dalam untuk kedai atau perniagaan dalam talian anda? Hubungi Mia Lingerie Wholesale untuk berbincang tentang pilihan produk, kuantiti, harga dan penghantaran.">Looking for lingerie products for your store or online business? Contact Mia Lingerie Wholesale to discuss product selections, quantities, pricing and shipping arrangements.</p>
+    <a class="btn" href="#contact" data-en="REQUEST WHOLESALE DETAILS" data-ms="MINTA MAKLUMAT BORONG">REQUEST WHOLESALE DETAILS</a>
+   </div>
+  </div>
+ </div>
 
-      <div class="product-card">
-        <div class="product-image">
-          <img src="images/083_04.jpg" alt="Lingerie Set 04">
-        </div>
-        <h4>Lingerie Set 04</h4>
-        <div class="price">$12.32</div>
-        <a href="#" class="add-btn">View Details</a>
-      </div>
+ <div class="wholesale" id="wholesale">
+  <div class="kicker" data-en="LET'S WORK TOGETHER" data-ms="MARI BEKERJASAMA">LET'S WORK TOGETHER</div>
+  <h2 data-en="Wholesale or Retail — We're Here to Help" data-ms="Borong atau Runcit — Kami Sedia Membantu">Wholesale or Retail — We're Here to Help</h2>
+  <p data-en="Tell us what you need. Our team will help you check product details, pricing and delivery options." data-ms="Beritahu kami keperluan anda. Pasukan kami akan membantu menyemak produk, harga dan pilihan penghantaran.">Tell us what you need. Our team will help you check product details, pricing and delivery options.</p>
+  <a class="btn" href="#contact" data-en="SEND AN ENQUIRY" data-ms="HANTAR PERTANYAAN">SEND AN ENQUIRY</a>
+ </div>
 
-      <div class="product-card">
-        <div class="product-image">
-          <img src="images/083_05.jpg" alt="Lingerie Set 05">
-        </div>
-        <h4>Lingerie Set 05</h4>
-        <div class="price">$12.32</div>
-        <a href="#" class="add-btn">View Details</a>
-      </div>
-    </div>
-  </section>
+ <section class="contact" id="contact">
+  <div class="section-head">
+   <div class="kicker" data-en="GET IN TOUCH" data-ms="HUBUNGI KAMI">GET IN TOUCH</div>
+   <h2 data-en="Contact Mia Lingerie" data-ms="Hubungi Mia Lingerie">Contact Mia Lingerie</h2>
+   <p data-en="Send us your enquiry and continue the conversation on WhatsApp." data-ms="Hantar pertanyaan anda dan teruskan perbualan melalui WhatsApp.">Send us your enquiry and continue the conversation on WhatsApp.</p>
+  </div>
+  <div class="contact-form">
+   <input id="name" placeholder="Your name / Nama anda">
+   <input id="country" placeholder="Country / Negara">
+   <input id="contactWhatsApp" placeholder="Your WhatsApp number">
+   <input id="interest" placeholder="Product or product code / Produk">
+   <textarea id="message" placeholder="Your message / Mesej anda"></textarea>
+   <button class="btn" onclick="sendEnquiry()" data-en="SEND VIA WHATSAPP" data-ms="HANTAR MELALUI WHATSAPP">SEND VIA WHATSAPP</button>
+  </div>
+ </section>
+</main>
 
-  <!-- Shipping -->
-  <section class="cta" id="shipping">
-    <h2>Shipping Information</h2>
-    <p>
-      Delivery within 3-7 working days<br>
-      Worldwide shipping available<br>
-      Easy exchange within 7 days
-    </p>
-    <a href="#contact" class="btn" style="border-color: rgba(255,255,255,0.7);">Contact Us</a>
-  </section>
+<footer>
+ <div class="logo">MIA LINGERIE<small>WHOLESALE</small></div>
+ <p data-en="Wholesale & Retail Lingerie Enquiries" data-ms="Pertanyaan Borong & Runcit Pakaian Dalam">Wholesale & Retail Lingerie Enquiries</p>
+ <p>© <span id="year"></span> Mia Lingerie Wholesale. All rights reserved.</p>
+</footer>
 
-  <!-- Footer -->
-  <footer id="contact">
-    <div class="logo">Mia</div>
-    <div class="footer-links">
-      <a href="#">Instagram</a>
-      <a href="#">WhatsApp</a>
-      <a href="mailto:hello@mia-lingerie.com">Email</a>
-    </div>
-    <p>© 2025 Mia Lingerie. All rights reserved.</p>
-  </footer>
+<a class="wa" href="#contact">WhatsApp · Contact Us</a>
 
+<script>
+// IMPORTANT: Replace with your WhatsApp Business number.
+// Country code + number only. Example Malaysia: 60123456789
+const WHATSAPP_NUMBER = "601XXXXXXXX";
+let lang="en",slideIndex=0,timer;
+
+function setLanguage(value){
+ lang=value;
+ document.documentElement.lang=value;
+ document.querySelectorAll("[data-en]").forEach(el=>{
+  el.textContent=el.dataset[value];
+ });
+}
+function showSlide(n){
+ const slides=document.querySelectorAll(".slide");
+ const dots=document.querySelectorAll(".dot");
+ slideIndex=(n+slides.length)%slides.length;
+ slides.forEach((s,i)=>s.classList.toggle("active",i===slideIndex));
+ dots.forEach((d,i)=>d.classList.toggle("active",i===slideIndex));
+}
+function moveSlide(n){showSlide(slideIndex+n);restartTimer();}
+function restartTimer(){
+ clearInterval(timer);
+ timer=setInterval(()=>showSlide(slideIndex+1),5000);
+}
+document.querySelectorAll(".dot").forEach((d,i)=>d.addEventListener("click",()=>{showSlide(i);restartTimer();}));
+restartTimer();
+
+function openWhatsApp(message){
+ if(WHATSAPP_NUMBER.includes("X")){
+  alert("Please set your WhatsApp Business number in the website code first.");
+  return;
+ }
+ const url="https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(message);
+ window.open(url,"_blank","noopener");
+}
+function askProduct(code){
+ const message=lang==="en"
+ ? "Hello Mia Lingerie Wholesale, I am interested in product "+code+". Please send me product details, available sizes, colours, retail price and wholesale MOQ."
+ : "Hai Mia Lingerie Wholesale, saya berminat dengan produk "+code+". Sila hantarkan maklumat produk, saiz, warna, harga runcit dan MOQ borong.";
+ openWhatsApp(message);
+}
+function sendEnquiry(){
+ const name=document.getElementById("name").value.trim();
+ const country=document.getElementById("country").value.trim();
+ const phone=document.getElementById("contactWhatsApp").value.trim();
+ const interest=document.getElementById("interest").value.trim();
+ const message=document.getElementById("message").value.trim();
+ if(!name||!country||!interest){
+  alert(lang==="en"?"Please enter your name, country and product interest.":"Sila isi nama, negara dan produk yang diminati.");
+  return;
+ }
+ const text="Hello Mia Lingerie Wholesale!\nName: "+name+"\nCountry: "+country+"\nCustomer WhatsApp: "+phone+"\nProduct: "+interest+"\nMessage: "+message;
+ openWhatsApp(text);
+}
+document.getElementById("year").textContent=new Date().getFullYear();
+</script>
 </body>
 </html>
