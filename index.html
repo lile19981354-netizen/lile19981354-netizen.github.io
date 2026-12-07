@@ -1,328 +1,93 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Mia Lingerie Wholesale - Premium lingerie collections for wholesale and retail. Hot sellers available.">
-<title>Mia Lingerie Wholesale | Hot Sellers</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Mia Lingerie premium lingerie wholesale and retail product catalogue.">
+<title>MIA LINGERIE | Product Catalogue</title>
 <style>
-:root{--ink:#171512;--gold:#b49a70;--cream:#f5f1eb;--muted:#777}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:#fff;color:var(--ink);font-family:Arial,sans-serif}
-button,input,select{font:inherit}
-a{color:inherit;text-decoration:none}
-.topbar{background:#171512;color:#eee;text-align:center;padding:9px;font-size:11px;letter-spacing:2px}
-header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid #e8e4de}
-.nav{max-width:1400px;margin:auto;padding:17px 4%;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.logo{font-family:Georgia,serif;font-size:23px;letter-spacing:3px}
-.logo small{display:block;text-align:center;font-family:Arial,sans-serif;font-size:9px;letter-spacing:4px;margin-top:4px}
-.links{display:flex;gap:24px;align-items:center;font-size:12px;letter-spacing:1px}
-.links a:hover{color:var(--gold)}
-.controls{display:flex;align-items:center;gap:12px}
-select{padding:8px;border:1px solid #ddd;background:white}
-.menu-btn{display:none;background:none;border:0;font-size:24px}
-.hero{position:relative;height:min(590px,68vw);min-height:350px;overflow:hidden;background:#ded5cc}
-.slide{position:absolute;inset:0;opacity:0;transition:opacity .9s}
-.slide.active{opacity:1}
-.slide img{width:100%;height:100%;object-fit:contain;background:#f3eee8}
-.slide:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.42),transparent 75%)}
-.hero-copy{position:absolute;z-index:2;left:9%;top:50%;transform:translateY(-50%);max-width:470px;color:white}
-.eyebrow{font-size:11px;letter-spacing:4px;color:#ead7b4}
-.hero h1{font:normal clamp(38px,6vw,72px)/1.02 Georgia,serif;margin:18px 0}
-.hero p{line-height:1.7;max-width:390px;font-size:14px}
-.btn{display:inline-block;background:var(--gold);color:#171512;padding:14px 23px;border:0;cursor:pointer;font-size:11px;letter-spacing:1.5px;margin-top:12px}
-.arrow{position:absolute;z-index:3;top:50%;transform:translateY(-50%);border:0;background:#ffffffaa;padding:13px;cursor:pointer;font-size:20px}
-.prev{left:15px}.next{right:15px}
-.dots{position:absolute;z-index:3;bottom:18px;left:0;right:0;display:flex;justify-content:center;gap:9px}
-.dot{width:8px;height:8px;border-radius:50%;border:0;background:#ffffff88;padding:0;cursor:pointer}
-.dot.active{background:white}
-.features{background:#171512;color:white;display:grid;grid-template-columns:repeat(4,1fr);padding:25px 5%;gap:15px;text-align:center}
-.feature{border-right:1px solid #514b43;padding:8px}
-.feature:last-child{border:0}
-.feature b{display:block;font:19px Georgia,serif;color:#d2b98d;margin-bottom:7px}
-.feature span{font-size:11px;color:#ddd}
-section{max-width:1400px;margin:auto;padding:58px 5%}
-.section-head{text-align:center;margin-bottom:32px}
-.kicker{font-size:10px;letter-spacing:4px;color:var(--gold)}
-h2{font:normal clamp(29px,4vw,42px) Georgia,serif;margin:10px 0}
-.section-head p{font-size:13px;color:var(--muted)}
-.category-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
-.category{position:relative;overflow:hidden;background:#eee;min-height:210px}
-.category img{width:100%;height:100%;min-height:210px;object-fit:cover;transition:transform .5s}
-.category:hover img{transform:scale(1.05)}
-.category div{position:absolute;inset:auto 0 0;padding:35px 15px 17px;color:white;background:linear-gradient(transparent,#0009)}
-.category h3{font:normal 23px Georgia,serif;margin:0}
-.category p{font-size:10px;letter-spacing:2px;margin:6px 0 0}
-.product-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.product{border:1px solid #eee;background:white}
-.product img{width:100%;height:290px;object-fit:cover;background:#f3eee8}
-.product-info{padding:14px}
-.product-code{font-size:10px;color:#888;letter-spacing:1px}
-.product h3{font:normal 19px Georgia,serif;margin:8px 0}
-.product p{font-size:12px;color:#777}
-.product .btn{width:100%;text-align:center;margin-top:5px}
-.business{background:var(--cream);max-width:none;padding:55px 5%}
-.business-inner{max-width:1200px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
-.business img{width:100%;max-height:390px;object-fit:cover}
-.business h2{font-size:40px}
-.business p{font-size:14px;line-height:1.9;color:#555}
-.wholesale{background:#201d19;color:white;text-align:center;padding:60px 20px}
-.wholesale h2{color:#e2cba5}
-.wholesale p{color:#ddd;line-height:1.8;font-size:13px}
-.wholesale .btn{margin:8px}
-.contact{max-width:850px}
-.contact-form{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.contact-form input,.contact-form textarea{width:100%;padding:14px;border:1px solid #ddd;background:#fff}
-.contact-form textarea{grid-column:1/-1;min-height:90px}
-.contact-form button{grid-column:1/-1}
-footer{background:#171512;color:#ddd;text-align:center;padding:35px 15px}
-footer .logo{color:white}
-footer p{font-size:11px;color:#aaa;line-height:1.8}
-.wa{position:fixed;right:20px;bottom:20px;z-index:30;background:#168b54;color:white;padding:14px 18px;border-radius:30px;font-size:12px;box-shadow:0 4px 16px #0003}
-@media(max-width:850px){
- .links{gap:12px;font-size:10px}
- .category-grid{grid-template-columns:repeat(2,1fr)}
- .product-grid{grid-template-columns:repeat(2,1fr)}
- .product img{height:250px}
- .features{grid-template-columns:repeat(2,1fr)}
- .feature:nth-child(2){border-right:0}
- .business-inner{grid-template-columns:1fr}
-}
-@media(max-width:600px){
- .nav{padding:13px 4%}
- .logo{font-size:18px}
- .menu-btn{display:block}
- .links{display:none;position:absolute;top:100%;left:0;right:0;background:white;padding:20px;flex-direction:column;align-items:flex-start;border-bottom:1px solid #ddd}
- .links.open{display:flex}
- .hero{height:470px}
- .hero-copy{left:7%;right:7%}
- .hero h1{font-size:43px}
- .category{min-height:170px}
- .category img{min-height:170px}
- .product img{height:210px}
- .contact-form{grid-template-columns:1fr}
- .contact-form textarea,.contact-form button{grid-column:auto}
-}
+:root{--ink:#201b17;--gold:#b69a70;--paper:#f8f5f0;--line:#e8e0d6;--muted:#81786e}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);font:14px Arial,sans-serif;background:#fff}a{color:inherit;text-decoration:none}button,input,select{font:inherit}
+.top{background:#211d19;color:#e8d6b7;text-align:center;padding:10px;font-size:10px;letter-spacing:2px}
+header{position:sticky;top:0;background:#fff;z-index:10;border-bottom:1px solid var(--line)}
+.nav{max-width:1450px;margin:auto;padding:17px 4%;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.logo{font:25px Georgia,serif;letter-spacing:2px}.logo small{display:block;font:9px Arial;letter-spacing:4px;margin-top:5px;color:var(--gold)}
+.navlinks{display:flex;gap:22px;flex-wrap:wrap;font-size:11px;letter-spacing:1px}.navlinks a:hover{color:var(--gold)}
+.hero{background:linear-gradient(110deg,#211d19,#514438);color:white;padding:76px 7%;min-height:300px}
+.hero-inner{max-width:1300px;margin:auto}.eyebrow{color:#d6bd93;letter-spacing:4px;font-size:10px}
+.hero h1{font:clamp(38px,6vw,68px)/1.05 Georgia,serif;max-width:700px;margin:18px 0}.hero p{max-width:620px;line-height:1.8;color:#e4ddd3}
+.wrap{max-width:1450px;margin:auto;padding:0 4%}
+.category-area{padding:35px 0 12px}.section-title{text-align:center;margin:18px 0 28px}.section-title small{color:var(--gold);letter-spacing:3px;font-size:10px}.section-title h2{font:34px Georgia;margin:10px 0}.section-title p{color:var(--muted);font-size:13px}
+.category-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.cat{border:1px solid var(--line);background:var(--paper);padding:20px 14px;min-height:95px;cursor:pointer;text-align:left;transition:.2s}
+.cat:hover,.cat.active{background:#211d19;color:#fff;border-color:#211d19}.cat b{display:block;font:17px Georgia;margin-bottom:7px}.cat span{font-size:11px;color:var(--muted)}.cat.active span,.cat:hover span{color:#d9c8ac}
+.catalog{padding:32px 0 70px}.tools{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.search{width:min(360px,100%);padding:12px 14px;border:1px solid var(--line);background:#fff}.count{font-size:12px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.card{border:1px solid var(--line);background:#fff;min-width:0;transition:box-shadow .2s}.card:hover{box-shadow:0 8px 25px #211d1915}
+.card-img{display:block;width:100%;aspect-ratio:4/4.8;background:var(--paper);object-fit:contain}.placeholder{aspect-ratio:4/4.8;display:flex;align-items:center;justify-content:center;background:var(--paper);color:#a69a89;font:20px Georgia}
+.card-body{padding:14px}.sku{font-size:10px;color:var(--muted);letter-spacing:1px}.card h3{font:18px Georgia;margin:8px 0}.meta{font-size:11px;color:var(--muted);line-height:1.6;min-height:34px}
+.price{margin-top:10px;font-weight:bold}.price small{display:block;font-weight:normal;color:var(--muted);margin-top:4px}
+.btn{border:0;background:var(--gold);padding:12px 15px;display:inline-block;text-align:center;cursor:pointer;color:#211d19;font-size:10px;letter-spacing:1px;font-weight:bold}
+.card .btn{width:100%;margin-top:13px}.btn.dark{background:#211d19;color:white}.pagination{display:flex;justify-content:center;align-items:center;gap:7px;margin-top:30px;flex-wrap:wrap}.pagination button{border:1px solid var(--line);background:#fff;padding:9px 13px;cursor:pointer}.pagination button.active{background:#211d19;color:#fff}
+.empty{padding:40px;text-align:center;background:var(--paper);color:var(--muted);line-height:1.8}
+footer{background:#211d19;color:#ddd;text-align:center;padding:35px 15px}footer p{font-size:11px;color:#aaa;line-height:1.8}
+@media(max-width:950px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.category-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:650px){.nav{align-items:flex-start;flex-direction:column}.navlinks{gap:12px}.hero{padding:55px 6%}.category-grid{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.card-body{padding:10px}.card h3{font-size:16px}.card-img,.placeholder{aspect-ratio:1/1.2}.section-title h2{font-size:28px}}
 </style>
 </head>
 <body>
-<div class="topbar" data-en="INTERNATIONAL WHOLESALE & RETAIL · WORLDWIDE ENQUIRIES" data-ms="BORONG & RUNCIT ANTARABANGSA · PERTANYAAN SELURUH DUNIA">INTERNATIONAL WHOLESALE & RETAIL · WORLDWIDE ENQUIRIES</div>
-
-<header>
- <div class="nav">
-  <a class="logo" href="#home">MIA LINGERIE<small>WHOLESALE</small></a>
-  <nav class="links" id="navLinks">
-   <a href="#home" data-en="HOME" data-ms="UTAMA">HOME</a>
-   <a href="#categories" data-en="HOT SELLERS" data-ms="JUALAN LARIS">HOT SELLERS</a>
-   <a href="#products" data-en="PRODUCTS" data-ms="PRODUK">PRODUCTS</a>
-   <a href="#wholesale" data-en="WHOLESALE" data-ms="BORONG">WHOLESALE</a>
-   <a href="#contact" data-en="CONTACT" data-ms="HUBUNGI">CONTACT</a>
-  </nav>
-  <div class="controls">
-   <select id="language" aria-label="Language" onchange="setLanguage(this.value)">
-    <option value="en">EN</option><option value="ms">BM</option>
-   </select>
-   <button class="menu-btn" onclick="document.getElementById('navLinks').classList.toggle('open')" aria-label="Open menu">☰</button>
-  </div>
- </div>
-</header>
-
-<main id="home">
-  <div class="hero" id="hero">
-   <div class="slide active"><img src="images/01_HOT_SELLERS/083_01.jpg" alt="Signature Collection 083"></div>
-   <div class="slide"><img src="images/01_HOT_SELLERS/088_01.jpg" alt="Lace Collection 088"></div>
-   <div class="slide"><img src="images/01_HOT_SELLERS/089_01.jpg" alt="Classic Style 089"></div>
-   <div class="slide"><img src="images/01_HOT_SELLERS/0252_01.jpg" alt="Popular Set 0252"></div>
-  <div class="hero-copy">
-   <div class="eyebrow" data-en="HOT SELLERS · MIA LINGERIE" data-ms="JUALAN LARIS · MIA LINGERIE">HOT SELLERS · MIA LINGERIE</div>
-   <h1 data-en="Elegance in Every Detail" data-ms="Keanggunan Dalam Setiap Perincian">Elegance in Every Detail</h1>
-   <p data-en="Our best-selling lingerie collections for wholesale partners and retail customers. Contact us for prices, sizes and MOQ." data-ms="Koleksi pakaian dalam terlaris untuk rakan borong dan pelanggan runcit. Hubungi kami untuk harga, saiz dan MOQ.">Our best-selling lingerie collections for wholesale partners and retail customers. Contact us for prices, sizes and MOQ.</p>
-   <a class="btn" href="#products" data-en="VIEW HOT SELLERS" data-ms="LIHAT JUALAN LARIS">VIEW HOT SELLERS</a>
-  </div>
-  <button class="arrow prev" onclick="moveSlide(-1)" aria-label="Previous">‹</button>
-  <button class="arrow next" onclick="moveSlide(1)" aria-label="Next">›</button>
-     <div class="dots">
-    <button class="dot active" onclick="showSlide(0)"></button>
-    <button class="dot" onclick="showSlide(1)"></button>
-    <button class="dot" onclick="showSlide(2)"></button>
-    <button class="dot" onclick="showSlide(3)"></button>
-   </div>ale & Retail</span></div>
-  <div class="feature"><b>02</b><span data-en="Hot Selling Styles" data-ms="Gaya Terlaris">Hot Selling Styles</span></div>
-  <div class="feature"><b>03</b><span data-en="Fast Enquiry Reply" data-ms="Balasan Pantas">Fast Enquiry Reply</span></div>
-  <div class="feature"><b>04</b><span data-en="Worldwide Shipping" data-ms="Penghantaran Antarabangsa">Worldwide Shipping</span></div>
- </div>
-
- <section id="categories">
-  <div class="section-head">
-   <div class="kicker" data-en="BEST SELLING RANGE" data-ms="JULAT TERLARIS">BEST SELLING RANGE</div>
-   <h2 data-en="Shop Hot Sellers" data-ms="Beli Jualan Laris">Shop Hot Sellers</h2>
-   <p data-en="Most popular styles chosen by our wholesale partners." data-ms="Gaya paling popular dipilih oleh rakan borong kami.">Most popular styles chosen by our wholesale partners.</p>
-  </div>
-  <div class="category-grid">
-   <a class="category" href="#products"><img src="images/01_HOT_SELLERS/083_01.jpg" alt="Signature"><div><h3 data-en="Signature" data-ms="Signature">Signature</h3><p>HOT SELLER</p></div></a>
-   <a class="category" href="#products"><img src="images/01_HOT_SELLERS/088_01.jpg" alt="Lace"><div><h3 data-en="Lace Collection" data-ms="Koleksi Renda">Lace Collection</h3><p>HOT SELLER</p></div></a>
-   <a class="category" href="#products"><img src="images/01_HOT_SELLERS/0252_01.jpg" alt="New Hot"><div><h3 data-en="Popular Sets" data-ms="Set Popular">Popular Sets</h3><p>HOT SELLER</p></div></a>
-   <a class="category" href="#products"><img src="images/01_HOT_SELLERS/089_01.jpg" alt="Classic"><div><h3 data-en="Classic Styles" data-ms="Gaya Klasik">Classic Styles</h3><p>HOT SELLER</p></div></a>
-  </div>
- </section>
-
- <section id="products">
-  <div class="section-head">
-   <div class="kicker" data-en="HOT SELLERS" data-ms="JUALAN LARIS">HOT SELLERS</div>
-   <h2 data-en="Featured Hot Products" data-ms="Produk Terlaris">Featured Hot Products</h2>
-   <p data-en="Contact us for current prices, available sizes, colours and minimum order quantities." data-ms="Hubungi kami untuk harga terkini, saiz, warna dan kuantiti pesanan minimum.">Contact us for current prices, available sizes, colours and minimum order quantities.</p>
-  </div>
-  <div class="product-grid">
-   <article class="product">
-    <img src="images/01_HOT_SELLERS/083_01.jpg" alt="Product 083">
-    <div class="product-info"><div class="product-code">PRODUCT NO. 083</div><h3 data-en="Signature Collection" data-ms="Koleksi Signature">Signature Collection</h3><p data-en="Hot Seller · Wholesale & Retail" data-ms="Jualan Laris · Borong & Runcit">Hot Seller · Wholesale & Retail</p><button class="btn" onclick="askProduct('083')" data-en="ENQUIRE NOW" data-ms="TANYA SEKARANG">ENQUIRE NOW</button></div>
-   </article>
-   <article class="product">
-    <img src="images/01_HOT_SELLERS/088_01.jpg" alt="Product 088">
-    <div class="product-info"><div class="product-code">PRODUCT NO. 088</div><h3 data-en="Lace Collection" data-ms="Koleksi Renda">Lace Collection</h3><p data-en="Hot Seller · Wholesale & Retail" data-ms="Jualan Laris · Borong & Runcit">Hot Seller · Wholesale & Retail</p><button class="btn" onclick="askProduct('088')" data-en="ENQUIRE NOW" data-ms="TANYA SEKARANG">ENQUIRE NOW</button></div>
-   </article>
-   <article class="product">
-    <img src="images/01_HOT_SELLERS/089_01.jpg" alt="Product 089">
-    <div class="product-info"><div class="product-code">PRODUCT NO. 089</div><h3 data-en="Classic Style" data-ms="Gaya Klasik">Classic Style</h3><p data-en="Hot Seller · Wholesale & Retail" data-ms="Jualan Laris · Borong & Runcit">Hot Seller · Wholesale & Retail</p><button class="btn" onclick="askProduct('089')" data-en="ENQUIRE NOW" data-ms="TANYA SEKARANG">ENQUIRE NOW</button></div>
-   </article>
-   <article class="product">
-    <img src="images/01_HOT_SELLERS/0252_01.jpg" alt="Product 0252">
-    <div class="product-info"><div class="product-code">PRODUCT NO. 0252</div><h3 data-en="Popular Set" data-ms="Set Popular">Popular Set</h3><p data-en="Hot Seller · Wholesale & Retail" data-ms="Jualan Laris · Borong & Runcit">Hot Seller · Wholesale & Retail</p><button class="btn" onclick="askProduct('0252')" data-en="ENQUIRE NOW" data-ms="TANYA SEKARANG">ENQUIRE NOW</button></div>
-   </article>
-   <article class="product">
-    <img src="images/01_HOT_SELLERS/0208_04.jpg" alt="Product 0208">
-    <div class="product-info"><div class="product-code">PRODUCT NO. 0208</div><h3 data-en="Lingerie Set" data-ms="Set Pakaian Dalam">Lingerie Set</h3><p data-en="Hot Seller · Wholesale & Retail" data-ms="Jualan Laris · Borong & Runcit">Hot Seller · Wholesale & Retail</p><button class="btn" onclick="askProduct('0208')" data-en="ENQUIRE NOW" data-ms="TANYA SEKARANG">ENQUIRE NOW</button></div>
-   </article>
-   <article class="product">
-    <img src="images/01_HOT_SELLERS/0774_01.jpg" alt="Product 0774">
-    <div class="product-info"><div class="product-code">PRODUCT NO. 0774</div><h3 data-en="Best Seller" data-ms="Terlaris">Best Seller</h3><p data-en="Hot Seller · Wholesale & Retail" data-ms="Jualan Laris · Borong & Runcit">Hot Seller · Wholesale & Retail</p><button class="btn" onclick="askProduct('0774')" data-en="ENQUIRE NOW" data-ms="TANYA SEKARANG">ENQUIRE NOW</button></div>
-   </article>
-   <article class="product">
-    <img src="images/01_HOT_SELLERS/0510_01.jpg" alt="Product 0510">
-    <div class="product-info"><div class="product-code">PRODUCT NO. 0510</div><h3 data-en="Popular Style" data-ms="Gaya Popular">Popular Style</h3><p data-en="Hot Seller · Wholesale & Retail" data-ms="Jualan Laris · Borong & Runcit">Hot Seller · Wholesale & Retail</p><button class="btn" onclick="askProduct('0510')" data-en="ENQUIRE NOW" data-ms="TANYA SEKARANG">ENQUIRE NOW</button></div>
-   </article>
-   <article class="product">
-    <img src="images/01_HOT_SELLERS/1016_01.jpg" alt="Product 1016">
-    <div class="product-info"><div class="product-code">PRODUCT NO. 1016</div><h3 data-en="Hot Style" data-ms="Gaya Panas">Hot Style</h3><p data-en="Hot Seller · Wholesale & Retail" data-ms="Jualan Laris · Borong & Runcit">Hot Seller · Wholesale & Retail</p><button class="btn" onclick="askProduct('1016')" data-en="ENQUIRE NOW" data-ms="TANYA SEKARANG">ENQUIRE NOW</button></div>
-   </article>
-   <article class="product">
-    <img src="images/01_HOT_SELLERS/16001_set_01.jpg" alt="Product 16001">
-    <div class="product-info"><div class="product-code">PRODUCT NO. 16001</div><h3 data-en="Set Collection" data-ms="Koleksi Set">Set Collection</h3><p data-en="Hot Seller · Wholesale & Retail" data-ms="Jualan Laris · Borong & Runcit">Hot Seller · Wholesale & Retail</p><button class="btn" onclick="askProduct('16001')" data-en="ENQUIRE NOW" data-ms="TANYA SEKARANG">ENQUIRE NOW</button></div>
-   </article>
-   <article class="product">
-    <img src="images/01_HOT_SELLERS/15102B_set_01.jpg" alt="Product 15102B">
-    <div class="product-info"><div class="product-code">PRODUCT NO. 15102B</div><h3 data-en="Premium Set" data-ms="Set Premium">Premium Set</h3><p data-en="Hot Seller · Wholesale & Retail" data-ms="Jualan Laris · Borong & Runcit">Hot Seller · Wholesale & Retail</p><button class="btn" onclick="askProduct('15102B')" data-en="ENQUIRE NOW" data-ms="TANYA SEKARANG">ENQUIRE NOW</button></div>
-   </article>
-   <article class="product">
-    <img src="images/01_HOT_SELLERS/16705_01.jpg" alt="Product 16705">
-    <div class="product-info"><div class="product-code">PRODUCT NO. 16705</div><h3 data-en="Trending Style" data-ms="Gaya Trending">Trending Style</h3><p data-en="Hot Seller · Wholesale & Retail" data-ms="Jualan Laris · Borong & Runcit">Hot Seller · Wholesale & Retail</p><button class="btn" onclick="askProduct('16705')" data-en="ENQUIRE NOW" data-ms="TANYA SEKARANG">ENQUIRE NOW</button></div>
-   </article>
-   <article class="product">
-    <img src="images/01_HOT_SELLERS/16002_01.jpg" alt="Product 16002">
-    <div class="product-info"><div class="product-code">PRODUCT NO. 16002</div><h3 data-en="Hot Seller Set" data-ms="Set Terlaris">Hot Seller Set</h3><p data-en="Hot Seller · Wholesale & Retail" data-ms="Jualan Laris · Borong & Runcit">Hot Seller · Wholesale & Retail</p><button class="btn" onclick="askProduct('16002')" data-en="ENQUIRE NOW" data-ms="TANYA SEKARANG">ENQUIRE NOW</button></div>
-   </article>
-  </div>
- </section>
-
- <div class="business">
-  <div class="business-inner">
-   <img src="images/01_HOT_SELLERS/089_02.jpg" alt="Mia Lingerie">
-   <div>
-    <div class="kicker" data-en="FOR BUSINESS PARTNERS" data-ms="UNTUK RAKAN PERNIAGAAN">FOR BUSINESS PARTNERS</div>
-    <h2 data-en="Wholesale Opportunities" data-ms="Peluang Borong">Wholesale Opportunities</h2>
-    <p data-en="Looking for proven hot-selling lingerie for your store or online business? Contact us to discuss selections, quantities, pricing and shipping." data-ms="Mencari pakaian dalam terlaris untuk kedai atau perniagaan dalam talian anda? Hubungi kami untuk berbincang tentang pilihan, kuantiti, harga dan penghantaran.">Looking for proven hot-selling lingerie for your store or online business? Contact us to discuss selections, quantities, pricing and shipping.</p>
-    <a class="btn" href="#contact" data-en="REQUEST WHOLESALE DETAILS" data-ms="MINTA MAKLUMAT BORONG">REQUEST WHOLESALE DETAILS</a>
-   </div>
-  </div>
- </div>
-
- <div class="wholesale" id="wholesale">
-  <div class="kicker" data-en="LET'S WORK TOGETHER" data-ms="MARI BEKERJASAMA">LET'S WORK TOGETHER</div>
-  <h2 data-en="Wholesale or Retail — We're Here to Help" data-ms="Borong atau Runcit — Kami Sedia Membantu">Wholesale or Retail — We're Here to Help</h2>
-  <p data-en="Tell us what you need. Our team will help you check product details, pricing and delivery options." data-ms="Beritahu kami keperluan anda. Pasukan kami akan membantu menyemak produk, harga dan pilihan penghantaran.">Tell us what you need. Our team will help you check product details, pricing and delivery options.</p>
-  <a class="btn" href="#contact" data-en="SEND AN ENQUIRY" data-ms="HANTAR PERTANYAAN">SEND AN ENQUIRY</a>
- </div>
-
- <section class="contact" id="contact">
-  <div class="section-head">
-   <div class="kicker" data-en="GET IN TOUCH" data-ms="HUBUNGI KAMI">GET IN TOUCH</div>
-   <h2 data-en="Contact Mia Lingerie" data-ms="Hubungi Mia Lingerie">Contact Mia Lingerie</h2>
-   <p data-en="Send us your enquiry and continue the conversation on WhatsApp." data-ms="Hantar pertanyaan anda dan teruskan perbualan melalui WhatsApp.">Send us your enquiry and continue the conversation on WhatsApp.</p>
-  </div>
-  <div class="contact-form">
-   <input id="name" placeholder="Your name / Nama anda">
-   <input id="country" placeholder="Country / Negara">
-   <input id="contactWhatsApp" placeholder="Your WhatsApp number">
-   <input id="interest" placeholder="Product or product code / Produk">
-   <textarea id="message" placeholder="Your message / Mesej anda"></textarea>
-   <button class="btn" onclick="sendEnquiry()" data-en="SEND VIA WHATSAPP" data-ms="HANTAR MELALUI WHATSAPP">SEND VIA WHATSAPP</button>
-  </div>
- </section>
+<div class="top">MIA LINGERIE · PREMIUM WHOLESALE & RETAIL · WORLDWIDE ENQUIRIES</div>
+<header><div class="nav">
+<a class="logo" href="index.html">MIA LINGERIE<small>WHOLESALE · PRODUCT CATALOGUE</small></a>
+<nav class="navlinks"><a href="index.html">HOME</a><a href="#categories">COLLECTIONS</a><a href="#catalog">PRODUCTS</a><a href="catalog-manager.html">PRODUCT MANAGER</a></nav>
+</div></header>
+<section class="hero"><div class="hero-inner"><div class="eyebrow">MIA LINGERIE · 2026 COLLECTION</div><h1>Elegance in Every Detail</h1><p>Discover our lingerie collections, explore product photos, compare wholesale tiers and review available colours and sizes. Select a product to view its full details.</p><a class="btn" href="#catalog">EXPLORE PRODUCTS</a></div></section>
+<main class="wrap">
+<section class="category-area" id="categories"><div class="section-title"><small>FIVE PRODUCT COLLECTIONS</small><h2>Shop by Collection</h2><p>Choose a collection to browse its products and images.</p></div><div class="category-grid" id="categoriesGrid"></div></section>
+<section class="catalog" id="catalog"><div class="section-title"><small>PRODUCT CATALOGUE</small><h2 id="listTitle">All Products</h2><p>Product details, pricing, colours and sizes are available on each product page.</p></div>
+<div class="tools"><input class="search" id="search" type="search" placeholder="Search product code, name or collection"><span class="count" id="count">Loading catalogue…</span></div>
+<div class="grid" id="productGrid"></div><div class="pagination" id="pagination"></div></section>
 </main>
-
-<footer>
- <div class="logo">MIA LINGERIE<small>WHOLESALE</small></div>
- <p data-en="Wholesale & Retail Lingerie Enquiries" data-ms="Pertanyaan Borong & Runcit Pakaian Dalam">Wholesale & Retail Lingerie Enquiries</p>
- <p>© <span id="year"></span> Mia Lingerie Wholesale. All rights reserved.</p>
-</footer>
-
-<a class="wa" href="#contact">WhatsApp · Contact Us</a>
-
+<footer><div class="logo">MIA LINGERIE</div><p>Premium Lingerie Wholesale · Product Catalogue</p><p>Prices are indicative and subject to supplier confirmation. Availability and shipping are confirmed when you enquire.</p><p>© <span id="year"></span> Mia Lingerie. All rights reserved.</p></footer>
 <script>
-const WHATSAPP_NUMBER = "8615999779069";
-let lang="en",slideIndex=0,timer;
-
-function setLanguage(value){
- lang=value;
- document.documentElement.lang=value;
- document.querySelectorAll("[data-en]").forEach(el=>{
-  el.textContent=el.dataset[value];
- });
+const FOLDERS=[
+ {id:"01_HOT_SELLERS",title:"01 · HOT SELLERS",desc:"Best-selling styles"},
+ {id:"02_2026_NEW_COLLECTION",title:"02 · 2026 NEW COLLECTION",desc:"New collection styles"},
+ {id:"03_NEW_ARRIVALS",title:"03 · NEW ARRIVALS",desc:"Latest arrivals"},
+ {id:"04_Bodysuit",title:"04 · BODYSUIT",desc:"Bodysuit collection"},
+ {id:"05_Panties",title:"05 · PANTIES",desc:"Panties collection"}
+];
+const PAGE_SIZE=24;let products=[],imageIndex={},activeFolder="ALL",page=1;
+const $=id=>document.getElementById(id);
+function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+function folderFor(p){const m=imageIndex[p.id];if(m&&m.folder)return m.folder.replace(/^images\//,"");if(p.image){const x=p.image.match(/^images\/([^/]+)\//);if(x)return x[1];}return "";}
+function imagesFor(p){const m=imageIndex[p.id];let a=m&&Array.isArray(m.images)?m.images:[];if(!a.length&&Array.isArray(p.gallery))a=p.gallery;if(!a.length&&p.image)a=[p.image];return [...new Set(a)];}
+function money(n){return Number.isFinite(Number(n))?"$"+Number(n).toFixed(2):"—";}
+function categoryProducts(folder){return products.filter(p=>folderFor(p)===folder);}
+function renderCategories(){
+ $("categoriesGrid").innerHTML=FOLDERS.map(f=>{const n=categoryProducts(f.id).length;return '<button class="cat '+(activeFolder===f.id?'active':'')+'" data-folder="'+f.id+'"><b>'+esc(f.title)+'</b><span>'+n+' products · '+esc(f.desc)+'</span></button>';}).join("");
+ $("categoriesGrid").insertAdjacentHTML("afterbegin",'<button class="cat '+(activeFolder==="ALL"?'active':'')+'" data-folder="ALL"><b>ALL PRODUCTS</b><span>'+products.length+' products · Browse full catalogue</span></button>');
 }
-function showSlide(n){
- const slides=document.querySelectorAll(".slide");
- const dots=document.querySelectorAll(".dot");
- slideIndex=(n+slides.length)%slides.length;
- slides.forEach((s,i)=>s.classList.toggle("active",i===slideIndex));
- dots.forEach((d,i)=>d.classList.toggle("active",i===slideIndex));
+function filtered(){const q=$("search").value.trim().toLowerCase();return products.filter(p=>(activeFolder==="ALL"||folderFor(p)===activeFolder)&&(!q||[p.sku,p.collection,p.name&&p.name.en,p.productType].join(" ").toLowerCase().includes(q)));}
+function render(){
+ const list=filtered(),pages=Math.max(1,Math.ceil(list.length/PAGE_SIZE));page=Math.min(page,pages);
+ $("count").textContent=list.length+" products";
+ $("listTitle").textContent=activeFolder==="ALL"?"All Products":(FOLDERS.find(f=>f.id===activeFolder)?.title||"Products");
+ const slice=list.slice((page-1)*PAGE_SIZE,page*PAGE_SIZE);
+ if(!slice.length){$("productGrid").innerHTML='<div class="empty" style="grid-column:1/-1">'+(activeFolder==="03_NEW_ARRIVALS"?'No product photos have been uploaded to this folder yet. Upload the New Arrivals images and map their SKUs to display them here.':'No products match this search.')+'</div>';}
+ else $("productGrid").innerHTML=slice.map(p=>{
+  const imgs=imagesFor(p),src=imgs[0],tier=(p.wholesaleTiersUSD||[])[0],retail=p.retailPriceUSD;
+  const image=src?'<img class="card-img" loading="lazy" src="'+esc(src)+'" alt="'+esc(p.sku)+'" onerror="this.outerHTML=\'<div class=&quot;placeholder&quot;>MIA LINGERIE</div>\'">':'<div class="placeholder">MIA LINGERIE</div>';
+  return '<article class="card"><a href="product.html?id='+encodeURIComponent(p.id)+'">'+image+'</a><div class="card-body"><div class="sku">SKU · '+esc(p.sku)+'</div><h3>'+esc((p.name&&p.name.en)||p.sku)+'</h3><div class="meta">'+esc(p.collection||"")+' · '+esc(p.productType||p.unit||"")+'<br>'+imgs.length+' product image'+(imgs.length===1?'':'s')+'</div><div class="price">'+(tier?'Wholesale from '+money(tier.priceUSD):'Price on enquiry')+'<small>Retail reference: '+money(retail)+'</small></div><a class="btn dark" href="product.html?id='+encodeURIComponent(p.id)+'">VIEW DETAILS</a></div></article>';
+ }).join("");
+ $("pagination").innerHTML=pages>1?'<button data-page="prev" '+(page===1?'disabled':'')+'>PREVIOUS</button>'+Array.from({length:pages},(_,i)=>i+1).filter(n=>n===1||n===pages||Math.abs(n-page)<=1).map(n=>'<button data-page="'+n+'" class="'+(page===n?'active':'')+'">'+n+'</button>').join("")+'<button data-page="next" '+(page===pages?'disabled':'')+'>NEXT</button>':'';
+ renderCategories();
 }
-function moveSlide(n){showSlide(slideIndex+n);restartTimer();}
-function restartTimer(){
- clearInterval(timer);
- timer=setInterval(()=>showSlide(slideIndex+1),5000);
-}
-document.querySelectorAll(".dot").forEach((d,i)=>d.addEventListener("click",()=>{showSlide(i);restartTimer();}));
-restartTimer();
-
-function openWhatsApp(message){
- if(WHATSAPP_NUMBER.includes("X")){
-  alert("Please set your WhatsApp Business number in the website code first.");
-  return;
- }
- const url="https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(message);
- window.open(url,"_blank","noopener");
-}
-function askProduct(code){
- const message=lang==="en"
- ? "Hello Mia Lingerie Wholesale, I am interested in product "+code+". Please send me product details, available sizes, colours, retail price and wholesale MOQ."
- : "Hai Mia Lingerie Wholesale, saya berminat dengan produk "+code+". Sila hantarkan maklumat produk, saiz, warna, harga runcit dan MOQ borong.";
- openWhatsApp(message);
-}
-function sendEnquiry(){
- const name=document.getElementById("name").value.trim();
- const country=document.getElementById("country").value.trim();
- const phone=document.getElementById("contactWhatsApp").value.trim();
- const interest=document.getElementById("interest").value.trim();
- const message=document.getElementById("message").value.trim();
- if(!name||!country||!interest){
-  alert(lang==="en"?"Please enter your name, country and product interest.":"Sila isi nama, negara dan produk yang diminati.");
-  return;
- }
- const text="Hello Mia Lingerie Wholesale!\nName: "+name+"\nCountry: "+country+"\nCustomer WhatsApp: "+phone+"\nProduct: "+interest+"\nMessage: "+message;
- openWhatsApp(text);
-}
-document.getElementById("year").textContent=new Date().getFullYear();
+$("categoriesGrid").addEventListener("click",e=>{const b=e.target.closest("[data-folder]");if(!b)return;activeFolder=b.dataset.folder;page=1;render();$("catalog").scrollIntoView({behavior:"smooth"});});
+$("productGrid").addEventListener("error",e=>{if(e.target.tagName==="IMG"){const d=document.createElement("div");d.className="placeholder";d.textContent="MIA LINGERIE";e.target.replaceWith(d);}},true);
+$("pagination").addEventListener("click",e=>{const b=e.target.closest("[data-page]");if(!b)return;const max=Math.max(1,Math.ceil(filtered().length/PAGE_SIZE));page=b.dataset.page==="prev"?Math.max(1,page-1):b.dataset.page==="next"?Math.min(max,page+1):Number(b.dataset.page);render();$("catalog").scrollIntoView({behavior:"smooth"});});
+$("search").addEventListener("input",()=>{page=1;render();});
+async function init(){try{const [a,b]=await Promise.all([fetch("products.json"),fetch("image-index.json")]);if(!a.ok)throw Error("products.json could not be loaded");const db=await a.json();products=db.products||[];if(b.ok){const ix=await b.json();imageIndex=ix.products||{};}render();}catch(e){$("count").textContent="Catalogue could not load";$("productGrid").innerHTML='<div class="empty" style="grid-column:1/-1">Please refresh the page. '+esc(e.message)+'</div>';}}
+$("year").textContent=new Date().getFullYear();init();
 </script>
-</body>
-</html>
+</body></html>
