@@ -25,7 +25,7 @@ select{padding:8px;border:1px solid #ddd;background:white}
 .hero{position:relative;height:min(590px,68vw);min-height:350px;overflow:hidden;background:#ded5cc}
 .slide{position:absolute;inset:0;opacity:0;transition:opacity .9s}
 .slide.active{opacity:1}
-.slide img{width:100%;height:100%;object-fit:cover}
+.slide img{width:100%;height:100%;object-fit:contain;background:#f3eee8}
 .slide:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.42),transparent 75%)}
 .hero-copy{position:absolute;z-index:2;left:9%;top:50%;transform:translateY(-50%);max-width:470px;color:white}
 .eyebrow{font-size:11px;letter-spacing:4px;color:#ead7b4}
@@ -129,10 +129,11 @@ footer p{font-size:11px;color:#aaa;line-height:1.8}
 </header>
 
 <main id="home">
- <div class="hero" id="hero">
-  <div class="slide active"><img src="images/01_HOT_SELLERS/083_01.jpg" alt="Hot seller 083"></div>
-  <div class="slide"><img src="images/01_HOT_SELLERS/088_01.jpg" alt="Hot seller 088"></div>
-  <div class="slide"><img src="images/01_HOT_SELLERS/089_01.jpg" alt="Hot seller 089"></div>
+  <div class="hero" id="hero">
+   <div class="slide active"><img src="images/01_HOT_SELLERS/083_01.jpg" alt="Signature Collection 083"></div>
+   <div class="slide"><img src="images/01_HOT_SELLERS/088_01.jpg" alt="Lace Collection 088"></div>
+   <div class="slide"><img src="images/01_HOT_SELLERS/089_01.jpg" alt="Classic Style 089"></div>
+   <div class="slide"><img src="images/01_HOT_SELLERS/0252_01.jpg" alt="Popular Set 0252"></div>
   <div class="hero-copy">
    <div class="eyebrow" data-en="HOT SELLERS · MIA LINGERIE" data-ms="JUALAN LARIS · MIA LINGERIE">HOT SELLERS · MIA LINGERIE</div>
    <h1 data-en="Elegance in Every Detail" data-ms="Keanggunan Dalam Setiap Perincian">Elegance in Every Detail</h1>
@@ -141,11 +142,12 @@ footer p{font-size:11px;color:#aaa;line-height:1.8}
   </div>
   <button class="arrow prev" onclick="moveSlide(-1)" aria-label="Previous">‹</button>
   <button class="arrow next" onclick="moveSlide(1)" aria-label="Next">›</button>
-  <div class="dots"><button class="dot active" onclick="showSlide(0)"></button><button class="dot" onclick="showSlide(1)"></button><button class="dot" onclick="showSlide(2)"></button></div>
- </div>
-
- <div class="features">
-  <div class="feature"><b>01</b><span data-en="Wholesale & Retail" data-ms="Borong & Runcit">Wholesale & Retail</span></div>
+     <div class="dots">
+    <button class="dot active" onclick="showSlide(0)"></button>
+    <button class="dot" onclick="showSlide(1)"></button>
+    <button class="dot" onclick="showSlide(2)"></button>
+    <button class="dot" onclick="showSlide(3)"></button>
+   </div>ale & Retail</span></div>
   <div class="feature"><b>02</b><span data-en="Hot Selling Styles" data-ms="Gaya Terlaris">Hot Selling Styles</span></div>
   <div class="feature"><b>03</b><span data-en="Fast Enquiry Reply" data-ms="Balasan Pantas">Fast Enquiry Reply</span></div>
   <div class="feature"><b>04</b><span data-en="Worldwide Shipping" data-ms="Penghantaran Antarabangsa">Worldwide Shipping</span></div>
