@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedFrom": "products.json galleries plus GitHub image filename SKU matching (including set suffixes)",
+  "generatedFrom": "SKU-normalized image index from all five GitHub image folders and products.json",
   "folders": [
     {
       "id": "01_HOT_SELLERS",
@@ -2299,7 +2299,14 @@
       "sku": "U-Shape",
       "collection": "Best Sellers",
       "folder": "images/01_HOT_SELLERS",
-      "images": []
+      "images": [
+        "images/01_HOT_SELLERS/U型_01.jpg",
+        "images/01_HOT_SELLERS/U型_02.jpg",
+        "images/01_HOT_SELLERS/U型_03.jpg",
+        "images/01_HOT_SELLERS/U型_04.jpg",
+        "images/01_HOT_SELLERS/U型_05.jpg",
+        "images/01_HOT_SELLERS/U型_06.jpg"
+      ]
     },
     "w0247__collection-2023__p55__275": {
       "sku": "W0247",
@@ -4076,7 +4083,16 @@
       "sku": "W7215NK",
       "collection": "Panties",
       "folder": "images/05_Panties",
-      "images": []
+      "images": [
+        "images/05_Panties/W7215丁字NK_01.jpg",
+        "images/05_Panties/W7215丁字NK_02.jpg",
+        "images/05_Panties/W7215丁字NK_03.jpg",
+        "images/05_Panties/W7215丁字NK_04.jpg",
+        "images/05_Panties/W7215三角NK_01.jpg",
+        "images/05_Panties/W7215三角NK_02.jpg",
+        "images/05_Panties/W7215三角NK_03.jpg",
+        "images/05_Panties/W7215三角NK_04.jpg"
+      ]
     },
     "w7218__collection-2024__p48__246": {
       "sku": "W7218",
@@ -4162,7 +4178,17 @@
       "sku": "W7229NK",
       "collection": "Panties",
       "folder": "images/05_Panties",
-      "images": []
+      "images": [
+        "images/05_Panties/W7229丁字NK_01.jpg",
+        "images/05_Panties/W7229丁字NK_02.jpg",
+        "images/05_Panties/W7229丁字NK_03.jpg",
+        "images/05_Panties/W7229三角NK_01.jpg",
+        "images/05_Panties/W7229三角NK_02.jpg",
+        "images/05_Panties/W7229三角NK_03.jpg",
+        "images/05_Panties/W7229三角NK_04.jpg",
+        "images/05_Panties/W7229三角NK_05.jpg",
+        "images/05_Panties/W7229三角NK_06.jpg"
+      ]
     },
     "w7230__collection-2024__p49__249": {
       "sku": "W7230",
@@ -5501,7 +5527,16 @@
       "sku": "WL2236NK",
       "collection": "Panties",
       "folder": "images/05_Panties",
-      "images": []
+      "images": [
+        "images/05_Panties/WL2236T字NK_01.jpg",
+        "images/05_Panties/WL2236T字NK_02.jpg",
+        "images/05_Panties/WL2236T字NK_03.jpg",
+        "images/05_Panties/WL2236T字NK_04.jpg",
+        "images/05_Panties/WL2236T字NK_05.jpg",
+        "images/05_Panties/WL2236T字NK_06.jpg",
+        "images/05_Panties/WL2236T字NK_07.jpg",
+        "images/05_Panties/WL2236T字NK_08.jpg"
+      ]
     },
     "wlv159__best-sellers__p91__478": {
       "sku": "WLV159",
@@ -5675,7 +5710,17 @@
       "sku": "WY2006NK",
       "collection": "Panties",
       "folder": "images/05_Panties",
-      "images": []
+      "images": [
+        "images/05_Panties/WY2006丁字NK_01.jpg",
+        "images/05_Panties/WY2006丁字NK_02.jpg",
+        "images/05_Panties/WY2006丁字NK_03.jpg",
+        "images/05_Panties/WY2006丁字NK_04.jpg",
+        "images/05_Panties/WY2006三角NK_01.jpg",
+        "images/05_Panties/WY2006三角NK_02.jpg",
+        "images/05_Panties/WY2006三角NK_03.jpg",
+        "images/05_Panties/WY2006三角NK_04.jpg",
+        "images/05_Panties/WY2006三角NK_05.jpg"
+      ]
     },
     "wy2008__collection-2024__p33__154": {
       "sku": "WY2008",
@@ -5687,7 +5732,18 @@
       "sku": "WY2008NK",
       "collection": "Panties",
       "folder": "images/05_Panties",
-      "images": []
+      "images": [
+        "images/05_Panties/WY2008丁字NK_01.jpg",
+        "images/05_Panties/WY2008丁字NK_02.jpg",
+        "images/05_Panties/WY2008丁字NK_03.jpg",
+        "images/05_Panties/WY2008丁字NK_04.jpg",
+        "images/05_Panties/WY2008丁字NK_05.jpg",
+        "images/05_Panties/WY2008三角NK_01.jpg",
+        "images/05_Panties/WY2008三角NK_02.jpg",
+        "images/05_Panties/WY2008三角NK_03.jpg",
+        "images/05_Panties/WY2008三角NK_04.jpg",
+        "images/05_Panties/WY2008三角NK_05.jpg"
+      ]
     },
     "x8602__best-sellers__p80__410": {
       "sku": "X8602",
@@ -5984,7 +6040,26 @@
       "sku": "X8632NK",
       "collection": "Panties",
       "folder": "images/05_Panties",
-      "images": []
+      "images": [
+        "images/05_Panties/X8632T字NK_01.jpg",
+        "images/05_Panties/X8632T字NK_02.jpg",
+        "images/05_Panties/X8632T字NK_03.jpg",
+        "images/05_Panties/X8632T字NK_04.jpg",
+        "images/05_Panties/X8632T字NK_05.jpg",
+        "images/05_Panties/X8632T字NK_06.jpg",
+        "images/05_Panties/X8632T字NK_07.jpg",
+        "images/05_Panties/X8632T字NK_08.jpg",
+        "images/05_Panties/X8632T字NK_09.jpg",
+        "images/05_Panties/X8632三角NK_01.jpg",
+        "images/05_Panties/X8632三角NK_02.jpg",
+        "images/05_Panties/X8632三角NK_03.jpg",
+        "images/05_Panties/X8632三角NK_04.jpg",
+        "images/05_Panties/X8632三角NK_05.jpg",
+        "images/05_Panties/X8632三角NK_06.jpg",
+        "images/05_Panties/X8632三角NK_07.jpg",
+        "images/05_Panties/X8632三角NK_08.jpg",
+        "images/05_Panties/X8632三角NK_09.jpg"
+      ]
     },
     "x8633__best-sellers__p67__331": {
       "sku": "X8633",
@@ -6232,7 +6307,17 @@
       "sku": "X8667NK",
       "collection": "Panties",
       "folder": "images/05_Panties",
-      "images": []
+      "images": [
+        "images/05_Panties/X8667丁字NK_01.jpg",
+        "images/05_Panties/X8667丁字NK_02.jpg",
+        "images/05_Panties/X8667丁字NK_03.jpg",
+        "images/05_Panties/X8667丁字NK_04.jpg",
+        "images/05_Panties/X8667三角NK_01.jpg",
+        "images/05_Panties/X8667三角NK_02.jpg",
+        "images/05_Panties/X8667三角NK_03.jpg",
+        "images/05_Panties/X8667三角NK_04.jpg",
+        "images/05_Panties/X8667三角NK_05.jpg"
+      ]
     },
     "x8669__collection-2023__p55__273": {
       "sku": "X8669",
