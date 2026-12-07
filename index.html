@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Mia Lingerie Wholesale - lingerie collections, wholesale and retail enquiries.">
-<title>Mia Lingerie Wholesale</title>
+<meta name="description" content="Mia Lingerie Wholesale - Premium lingerie collections for wholesale and retail. Hot sellers available.">
+<title>Mia Lingerie Wholesale | Hot Sellers</title>
 <style>
 :root{--ink:#171512;--gold:#b49a70;--cream:#f5f1eb;--muted:#777}
 *{box-sizing:border-box}
@@ -107,199 +107,220 @@ footer p{font-size:11px;color:#aaa;line-height:1.8}
 </style>
 </head>
 <body>
-<div class="topbar">INTERNATIONAL WHOLESALE & RETAIL · WORLDWIDE ENQUIRIES</div>
+<div class="topbar" data-en="INTERNATIONAL WHOLESALE & RETAIL · WORLDWIDE ENQUIRIES" data-ms="BORONG & RUNCIT ANTARABANGSA · PERTANYAAN SELURUH DUNIA">INTERNATIONAL WHOLESALE & RETAIL · WORLDWIDE ENQUIRIES</div>
 
 <header>
  <div class="nav">
   <a class="logo" href="#home">MIA LINGERIE<small>WHOLESALE</small></a>
   <nav class="links" id="navLinks">
-   <a href="#home">HOME</a>
-   <a href="#categories">CATEGORIES</a>
-   <a href="#products">NEW ARRIVALS</a>
-   <a href="#wholesale">WHOLESALE</a>
-   <a href="#contact">CONTACT</a>
+   <a href="#home" data-en="HOME" data-ms="UTAMA">HOME</a>
+   <a href="#categories" data-en="HOT SELLERS" data-ms="JUALAN LARIS">HOT SELLERS</a>
+   <a href="#products" data-en="PRODUCTS" data-ms="PRODUK">PRODUCTS</a>
+   <a href="#wholesale" data-en="WHOLESALE" data-ms="BORONG">WHOLESALE</a>
+   <a href="#contact" data-en="CONTACT" data-ms="HUBUNGI">CONTACT</a>
   </nav>
   <div class="controls">
-   <select id="language" onchange="setLanguage(this.value)">
-    <option value="en">EN</option>
-    <option value="ms">BM</option>
+   <select id="language" aria-label="Language" onchange="setLanguage(this.value)">
+    <option value="en">EN</option><option value="ms">BM</option>
    </select>
-   <button class="menu-btn" onclick="document.getElementById('navLinks').classList.toggle('open')">☰</button>
+   <button class="menu-btn" onclick="document.getElementById('navLinks').classList.toggle('open')" aria-label="Open menu">☰</button>
   </div>
  </div>
 </header>
 
 <main id="home">
  <div class="hero" id="hero">
-  <div class="slide active"><img src="https://raw.githubusercontent.com/lile19981354-netizen/lile19981354-netizen.github.io/main/images/01_HOT_SELLERS/083_01.jpg" alt="Lingerie collection banner"></div>
-  <div class="slide"><img src="https://raw.githubusercontent.com/lile19981354-netizen/lile19981354-netizen.github.io/main/images/01_HOT_SELLERS/088_01.jpg" alt="New lingerie collection"></div>
-  <div class="slide"><img src="https://raw.githubusercontent.com/lile19981354-netizen/lile19981354-netizen.github.io/main/images/01_HOT_SELLERS/089_01.jpg" alt="Lingerie wholesale collection"></div>
+  <div class="slide active"><img src="images/01_HOT_SELLERS/083_01.jpg" alt="Hot seller 083"></div>
+  <div class="slide"><img src="images/01_HOT_SELLERS/088_01.jpg" alt="Hot seller 088"></div>
+  <div class="slide"><img src="images/01_HOT_SELLERS/089_01.jpg" alt="Hot seller 089"></div>
   <div class="hero-copy">
-   <div class="eyebrow">MIA LINGERIE WHOLESALE</div>
-   <h1>Elegance in Every Detail</h1>
-   <p>Discover lingerie collections for wholesale partners and individual customers. Explore our styles and contact us for product details.</p>
-   <a class="btn" href="#products">EXPLORE COLLECTION</a>
+   <div class="eyebrow" data-en="HOT SELLERS · MIA LINGERIE" data-ms="JUALAN LARIS · MIA LINGERIE">HOT SELLERS · MIA LINGERIE</div>
+   <h1 data-en="Elegance in Every Detail" data-ms="Keanggunan Dalam Setiap Perincian">Elegance in Every Detail</h1>
+   <p data-en="Our best-selling lingerie collections for wholesale partners and retail customers. Contact us for prices, sizes and MOQ." data-ms="Koleksi pakaian dalam terlaris untuk rakan borong dan pelanggan runcit. Hubungi kami untuk harga, saiz dan MOQ.">Our best-selling lingerie collections for wholesale partners and retail customers. Contact us for prices, sizes and MOQ.</p>
+   <a class="btn" href="#products" data-en="VIEW HOT SELLERS" data-ms="LIHAT JUALAN LARIS">VIEW HOT SELLERS</a>
   </div>
-  <button class="arrow prev" onclick="moveSlide(-1)">‹</button>
-  <button class="arrow next" onclick="moveSlide(1)">›</button>
-  <div class="dots">
-   <button class="dot active" onclick="showSlide(0)"></button>
-   <button class="dot" onclick="showSlide(1)"></button>
-   <button class="dot" onclick="showSlide(2)"></button>
-  </div>
+  <button class="arrow prev" onclick="moveSlide(-1)" aria-label="Previous">‹</button>
+  <button class="arrow next" onclick="moveSlide(1)" aria-label="Next">›</button>
+  <div class="dots"><button class="dot active" onclick="showSlide(0)"></button><button class="dot" onclick="showSlide(1)"></button><button class="dot" onclick="showSlide(2)"></button></div>
  </div>
 
  <div class="features">
-  <div class="feature"><b>01</b><span>Wholesale & Retail</span></div>
-  <div class="feature"><b>02</b><span>Multiple Collections</span></div>
-  <div class="feature"><b>03</b><span>Product Enquiries</span></div>
-  <div class="feature"><b>04</b><span>Worldwide Shipping Enquiries</span></div>
+  <div class="feature"><b>01</b><span data-en="Wholesale & Retail" data-ms="Borong & Runcit">Wholesale & Retail</span></div>
+  <div class="feature"><b>02</b><span data-en="Hot Selling Styles" data-ms="Gaya Terlaris">Hot Selling Styles</span></div>
+  <div class="feature"><b>03</b><span data-en="Fast Enquiry Reply" data-ms="Balasan Pantas">Fast Enquiry Reply</span></div>
+  <div class="feature"><b>04</b><span data-en="Worldwide Shipping" data-ms="Penghantaran Antarabangsa">Worldwide Shipping</span></div>
  </div>
 
  <section id="categories">
   <div class="section-head">
-   <div class="kicker">DISCOVER OUR RANGE</div>
-   <h2>Shop by Collection</h2>
-   <p>Explore styles for every preference.</p>
+   <div class="kicker" data-en="BEST SELLING RANGE" data-ms="JULAT TERLARIS">BEST SELLING RANGE</div>
+   <h2 data-en="Shop Hot Sellers" data-ms="Beli Jualan Laris">Shop Hot Sellers</h2>
+   <p data-en="Most popular styles chosen by our wholesale partners." data-ms="Gaya paling popular dipilih oleh rakan borong kami.">Most popular styles chosen by our wholesale partners.</p>
   </div>
   <div class="category-grid">
-   <a class="category" href="#products">
-    <img src="https://raw.githubusercontent.com/lile19981354-netizen/lile19981354-netizen.github.io/main/images/01_HOT_SELLERS/0208_04.jpg" alt="Lingerie sets">
-    <div><h3>Lingerie Sets</h3><p>EXPLORE COLLECTION</p></div>
-   </a>
-   <a class="category" href="#products">
-    <img src="https://raw.githubusercontent.com/lile19981354-netizen/lile19981354-netizen.github.io/main/images/01_HOT_SELLERS/0252_01.jpg" alt="New collection">
-    <div><h3>New Collection</h3><p>NEW ARRIVALS</p></div>
-   </a>
-   <a class="category" href="#products">
-    <img src="https://raw.githubusercontent.com/lile19981354-netizen/lile19981354-netizen.github.io/main/images/01_HOT_SELLERS/088_02.jpg" alt="Underwear">
-    <div><h3>Underwear</h3><p>VIEW STYLES</p></div>
-   </a>
-   <a class="category" href="#products">
-    <img src="https://raw.githubusercontent.com/lile19981354-netizen/lile19981354-netizen.github.io/main/images/01_HOT_SELLERS/089_02.jpg" alt="Bodysuits">
-    <div><h3>Bodysuits</h3><p>VIEW COLLECTION</p></div>
-   </a>
+   <a class="category" href="#products"><img src="images/01_HOT_SELLERS/083_01.jpg" alt="Signature"><div><h3 data-en="Signature" data-ms="Signature">Signature</h3><p>HOT SELLER</p></div></a>
+   <a class="category" href="#products"><img src="images/01_HOT_SELLERS/088_01.jpg" alt="Lace"><div><h3 data-en="Lace Collection" data-ms="Koleksi Renda">Lace Collection</h3><p>HOT SELLER</p></div></a>
+   <a class="category" href="#products"><img src="images/01_HOT_SELLERS/0252_01.jpg" alt="New Hot"><div><h3 data-en="Popular Sets" data-ms="Set Popular">Popular Sets</h3><p>HOT SELLER</p></div></a>
+   <a class="category" href="#products"><img src="images/01_HOT_SELLERS/089_01.jpg" alt="Classic"><div><h3 data-en="Classic Styles" data-ms="Gaya Klasik">Classic Styles</h3><p>HOT SELLER</p></div></a>
   </div>
  </section>
 
  <section id="products">
   <div class="section-head">
-   <div class="kicker">SELECTED FOR YOU</div>
-   <h2>Featured Products</h2>
-   <p>Contact us for current prices, available sizes, colours and minimum order quantities.</p>
+   <div class="kicker" data-en="HOT SELLERS" data-ms="JUALAN LARIS">HOT SELLERS</div>
+   <h2 data-en="Featured Hot Products" data-ms="Produk Terlaris">Featured Hot Products</h2>
+   <p data-en="Contact us for current prices, available sizes, colours and minimum order quantities." data-ms="Hubungi kami untuk harga terkini, saiz, warna dan kuantiti pesanan minimum.">Contact us for current prices, available sizes, colours and minimum order quantities.</p>
   </div>
   <div class="product-grid">
    <article class="product">
-    <img src="https://raw.githubusercontent.com/lile19981354-netizen/lile19981354-netizen.github.io/main/images/01_HOT_SELLERS/0208_04.jpg" alt="Product 0208">
-    <div class="product-info">
-     <div class="product-code">PRODUCT NO. 0208</div>
-     <h3>Lingerie Collection</h3>
-     <p>Wholesale & retail enquiries</p>
-     <button class="btn" onclick="askProduct('0208')">ENQUIRE NOW</button>
-    </div>
+    <img src="images/01_HOT_SELLERS/083_01.jpg" alt="Product 083">
+    <div class="product-info"><div class="product-code">PRODUCT NO. 083</div><h3 data-en="Signature Collection" data-ms="Koleksi Signature">Signature Collection</h3><p data-en="Hot Seller · Wholesale & Retail" data-ms="Jualan Laris · Borong & Runcit">Hot Seller · Wholesale & Retail</p><button class="btn" onclick="askProduct('083')" data-en="ENQUIRE NOW" data-ms="TANYA SEKARANG">ENQUIRE NOW</button></div>
    </article>
    <article class="product">
-    <img src="https://raw.githubusercontent.com/lile19981354-netizen/lile19981354-netizen.github.io/main/images/01_HOT_SELLERS/0252_01.jpg" alt="Product 0252">
-    <div class="product-info">
-     <div class="product-code">PRODUCT NO. 0252</div>
-     <h3>New Collection</h3>
-     <p>Wholesale & retail enquiries</p>
-     <button class="btn" onclick="askProduct('0252')">ENQUIRE NOW</button>
-    </div>
+    <img src="images/01_HOT_SELLERS/088_01.jpg" alt="Product 088">
+    <div class="product-info"><div class="product-code">PRODUCT NO. 088</div><h3 data-en="Lace Collection" data-ms="Koleksi Renda">Lace Collection</h3><p data-en="Hot Seller · Wholesale & Retail" data-ms="Jualan Laris · Borong & Runcit">Hot Seller · Wholesale & Retail</p><button class="btn" onclick="askProduct('088')" data-en="ENQUIRE NOW" data-ms="TANYA SEKARANG">ENQUIRE NOW</button></div>
    </article>
    <article class="product">
-    <img src="https://raw.githubusercontent.com/lile19981354-netizen/lile19981354-netizen.github.io/main/images/01_HOT_SELLERS/083_02.jpg" alt="Product 083">
-    <div class="product-info">
-     <div class="product-code">PRODUCT NO. 083</div>
-     <h3>Signature Collection</h3>
-     <p>Wholesale & retail enquiries</p>
-     <button class="btn" onclick="askProduct('083')">ENQUIRE NOW</button>
-    </div>
+    <img src="images/01_HOT_SELLERS/089_01.jpg" alt="Product 089">
+    <div class="product-info"><div class="product-code">PRODUCT NO. 089</div><h3 data-en="Classic Style" data-ms="Gaya Klasik">Classic Style</h3><p data-en="Hot Seller · Wholesale & Retail" data-ms="Jualan Laris · Borong & Runcit">Hot Seller · Wholesale & Retail</p><button class="btn" onclick="askProduct('089')" data-en="ENQUIRE NOW" data-ms="TANYA SEKARANG">ENQUIRE NOW</button></div>
    </article>
    <article class="product">
-    <img src="https://raw.githubusercontent.com/lile19981354-netizen/lile19981354-netizen.github.io/main/images/01_HOT_SELLERS/088_01.jpg" alt="Product 088">
-    <div class="product-info">
-     <div class="product-code">PRODUCT NO. 088</div>
-     <h3>Lace Collection</h3>
-     <p>Wholesale & retail enquiries</p>
-     <button class="btn" onclick="askProduct('088')">ENQUIRE NOW</button>
-    </div>
+    <img src="images/01_HOT_SELLERS/0252_01.jpg" alt="Product 0252">
+    <div class="product-info"><div class="product-code">PRODUCT NO. 0252</div><h3 data-en="Popular Set" data-ms="Set Popular">Popular Set</h3><p data-en="Hot Seller · Wholesale & Retail" data-ms="Jualan Laris · Borong & Runcit">Hot Seller · Wholesale & Retail</p><button class="btn" onclick="askProduct('0252')" data-en="ENQUIRE NOW" data-ms="TANYA SEKARANG">ENQUIRE NOW</button></div>
+   </article>
+   <article class="product">
+    <img src="images/01_HOT_SELLERS/0208_04.jpg" alt="Product 0208">
+    <div class="product-info"><div class="product-code">PRODUCT NO. 0208</div><h3 data-en="Lingerie Set" data-ms="Set Pakaian Dalam">Lingerie Set</h3><p data-en="Hot Seller · Wholesale & Retail" data-ms="Jualan Laris · Borong & Runcit">Hot Seller · Wholesale & Retail</p><button class="btn" onclick="askProduct('0208')" data-en="ENQUIRE NOW" data-ms="TANYA SEKARANG">ENQUIRE NOW</button></div>
+   </article>
+   <article class="product">
+    <img src="images/01_HOT_SELLERS/0774_01.jpg" alt="Product 0774">
+    <div class="product-info"><div class="product-code">PRODUCT NO. 0774</div><h3 data-en="Best Seller" data-ms="Terlaris">Best Seller</h3><p data-en="Hot Seller · Wholesale & Retail" data-ms="Jualan Laris · Borong & Runcit">Hot Seller · Wholesale & Retail</p><button class="btn" onclick="askProduct('0774')" data-en="ENQUIRE NOW" data-ms="TANYA SEKARANG">ENQUIRE NOW</button></div>
+   </article>
+   <article class="product">
+    <img src="images/01_HOT_SELLERS/0510_01.jpg" alt="Product 0510">
+    <div class="product-info"><div class="product-code">PRODUCT NO. 0510</div><h3 data-en="Popular Style" data-ms="Gaya Popular">Popular Style</h3><p data-en="Hot Seller · Wholesale & Retail" data-ms="Jualan Laris · Borong & Runcit">Hot Seller · Wholesale & Retail</p><button class="btn" onclick="askProduct('0510')" data-en="ENQUIRE NOW" data-ms="TANYA SEKARANG">ENQUIRE NOW</button></div>
+   </article>
+   <article class="product">
+    <img src="images/01_HOT_SELLERS/1016_01.jpg" alt="Product 1016">
+    <div class="product-info"><div class="product-code">PRODUCT NO. 1016</div><h3 data-en="Hot Style" data-ms="Gaya Panas">Hot Style</h3><p data-en="Hot Seller · Wholesale & Retail" data-ms="Jualan Laris · Borong & Runcit">Hot Seller · Wholesale & Retail</p><button class="btn" onclick="askProduct('1016')" data-en="ENQUIRE NOW" data-ms="TANYA SEKARANG">ENQUIRE NOW</button></div>
+   </article>
+   <article class="product">
+    <img src="images/01_HOT_SELLERS/16001_set_01.jpg" alt="Product 16001">
+    <div class="product-info"><div class="product-code">PRODUCT NO. 16001</div><h3 data-en="Set Collection" data-ms="Koleksi Set">Set Collection</h3><p data-en="Hot Seller · Wholesale & Retail" data-ms="Jualan Laris · Borong & Runcit">Hot Seller · Wholesale & Retail</p><button class="btn" onclick="askProduct('16001')" data-en="ENQUIRE NOW" data-ms="TANYA SEKARANG">ENQUIRE NOW</button></div>
+   </article>
+   <article class="product">
+    <img src="images/01_HOT_SELLERS/15102B_set_01.jpg" alt="Product 15102B">
+    <div class="product-info"><div class="product-code">PRODUCT NO. 15102B</div><h3 data-en="Premium Set" data-ms="Set Premium">Premium Set</h3><p data-en="Hot Seller · Wholesale & Retail" data-ms="Jualan Laris · Borong & Runcit">Hot Seller · Wholesale & Retail</p><button class="btn" onclick="askProduct('15102B')" data-en="ENQUIRE NOW" data-ms="TANYA SEKARANG">ENQUIRE NOW</button></div>
+   </article>
+   <article class="product">
+    <img src="images/01_HOT_SELLERS/16705_01.jpg" alt="Product 16705">
+    <div class="product-info"><div class="product-code">PRODUCT NO. 16705</div><h3 data-en="Trending Style" data-ms="Gaya Trending">Trending Style</h3><p data-en="Hot Seller · Wholesale & Retail" data-ms="Jualan Laris · Borong & Runcit">Hot Seller · Wholesale & Retail</p><button class="btn" onclick="askProduct('16705')" data-en="ENQUIRE NOW" data-ms="TANYA SEKARANG">ENQUIRE NOW</button></div>
+   </article>
+   <article class="product">
+    <img src="images/01_HOT_SELLERS/16002_01.jpg" alt="Product 16002">
+    <div class="product-info"><div class="product-code">PRODUCT NO. 16002</div><h3 data-en="Hot Seller Set" data-ms="Set Terlaris">Hot Seller Set</h3><p data-en="Hot Seller · Wholesale & Retail" data-ms="Jualan Laris · Borong & Runcit">Hot Seller · Wholesale & Retail</p><button class="btn" onclick="askProduct('16002')" data-en="ENQUIRE NOW" data-ms="TANYA SEKARANG">ENQUIRE NOW</button></div>
    </article>
   </div>
  </section>
 
  <div class="business">
   <div class="business-inner">
-   <img src="https://raw.githubusercontent.com/lile19981354-netizen/lile19981354-netizen.github.io/main/images/01_HOT_SELLERS/089_01.jpg" alt="Mia Lingerie">
+   <img src="images/01_HOT_SELLERS/089_02.jpg" alt="Mia Lingerie">
    <div>
-    <div class="kicker">FOR BUSINESS PARTNERS</div>
-    <h2>Wholesale Opportunities</h2>
-    <p>Looking for lingerie products for your store or online business? Contact Mia Lingerie Wholesale to discuss product selections, quantities, pricing and shipping arrangements.</p>
-    <a class="btn" href="#contact">REQUEST WHOLESALE DETAILS</a>
+    <div class="kicker" data-en="FOR BUSINESS PARTNERS" data-ms="UNTUK RAKAN PERNIAGAAN">FOR BUSINESS PARTNERS</div>
+    <h2 data-en="Wholesale Opportunities" data-ms="Peluang Borong">Wholesale Opportunities</h2>
+    <p data-en="Looking for proven hot-selling lingerie for your store or online business? Contact us to discuss selections, quantities, pricing and shipping." data-ms="Mencari pakaian dalam terlaris untuk kedai atau perniagaan dalam talian anda? Hubungi kami untuk berbincang tentang pilihan, kuantiti, harga dan penghantaran.">Looking for proven hot-selling lingerie for your store or online business? Contact us to discuss selections, quantities, pricing and shipping.</p>
+    <a class="btn" href="#contact" data-en="REQUEST WHOLESALE DETAILS" data-ms="MINTA MAKLUMAT BORONG">REQUEST WHOLESALE DETAILS</a>
    </div>
   </div>
  </div>
 
  <div class="wholesale" id="wholesale">
-  <h2>Wholesale or Retail — We're Here to Help</h2>
-  <p>Tell us what you need. Our team will help you check product details, pricing and delivery options.</p>
-  <a class="btn" href="#contact">SEND AN ENQUIRY</a>
+  <div class="kicker" data-en="LET'S WORK TOGETHER" data-ms="MARI BEKERJASAMA">LET'S WORK TOGETHER</div>
+  <h2 data-en="Wholesale or Retail — We're Here to Help" data-ms="Borong atau Runcit — Kami Sedia Membantu">Wholesale or Retail — We're Here to Help</h2>
+  <p data-en="Tell us what you need. Our team will help you check product details, pricing and delivery options." data-ms="Beritahu kami keperluan anda. Pasukan kami akan membantu menyemak produk, harga dan pilihan penghantaran.">Tell us what you need. Our team will help you check product details, pricing and delivery options.</p>
+  <a class="btn" href="#contact" data-en="SEND AN ENQUIRY" data-ms="HANTAR PERTANYAAN">SEND AN ENQUIRY</a>
  </div>
 
  <section class="contact" id="contact">
   <div class="section-head">
-   <div class="kicker">GET IN TOUCH</div>
-   <h2>Contact Mia Lingerie</h2>
-   <p>Send us your enquiry and continue the conversation on WhatsApp.</p>
+   <div class="kicker" data-en="GET IN TOUCH" data-ms="HUBUNGI KAMI">GET IN TOUCH</div>
+   <h2 data-en="Contact Mia Lingerie" data-ms="Hubungi Mia Lingerie">Contact Mia Lingerie</h2>
+   <p data-en="Send us your enquiry and continue the conversation on WhatsApp." data-ms="Hantar pertanyaan anda dan teruskan perbualan melalui WhatsApp.">Send us your enquiry and continue the conversation on WhatsApp.</p>
   </div>
-  <form class="contact-form" onsubmit="sendWhatsApp(event)">
-   <input type="text" id="name" placeholder="Your Name" required>
-   <input type="email" id="email" placeholder="Email">
-   <input type="text" id="product" placeholder="Product No. (optional)">
-   <input type="text" id="qty" placeholder="Quantity (optional)">
-   <textarea id="message" placeholder="Your message / requirements" required></textarea>
-   <button type="submit" class="btn">SEND VIA WHATSAPP</button>
-  </form>
+  <div class="contact-form">
+   <input id="name" placeholder="Your name / Nama anda">
+   <input id="country" placeholder="Country / Negara">
+   <input id="contactWhatsApp" placeholder="Your WhatsApp number">
+   <input id="interest" placeholder="Product or product code / Produk">
+   <textarea id="message" placeholder="Your message / Mesej anda"></textarea>
+   <button class="btn" onclick="sendEnquiry()" data-en="SEND VIA WHATSAPP" data-ms="HANTAR MELALUI WHATSAPP">SEND VIA WHATSAPP</button>
+  </div>
  </section>
 </main>
 
 <footer>
  <div class="logo">MIA LINGERIE<small>WHOLESALE</small></div>
- <p>Premium International Lingerie · Wholesale & Retail<br>Worldwide Enquiries Welcome</p>
+ <p data-en="Wholesale & Retail Lingerie Enquiries" data-ms="Pertanyaan Borong & Runcit Pakaian Dalam">Wholesale & Retail Lingerie Enquiries</p>
+ <p>© <span id="year"></span> Mia Lingerie Wholesale. All rights reserved.</p>
 </footer>
 
-<a class="wa" href="https://wa.me/60123456789" target="_blank">WhatsApp · Contact Us</a>
+<a class="wa" href="#contact">WhatsApp · Contact Us</a>
 
 <script>
-let current = 0;
-const slides = document.querySelectorAll('.slide');
-const dots = document.querySelectorAll('.dot');
-function showSlide(n){
- current = (n + slides.length) % slides.length;
- slides.forEach((s,i)=>s.classList.toggle('active',i===current));
- dots.forEach((d,i)=>d.classList.toggle('active',i===current));
-}
-function moveSlide(dir){showSlide(current+dir)}
-setInterval(()=>moveSlide(1),5000);
+const WHATSAPP_NUMBER = "8615999779069";
+let lang="en",slideIndex=0,timer;
 
+function setLanguage(value){
+ lang=value;
+ document.documentElement.lang=value;
+ document.querySelectorAll("[data-en]").forEach(el=>{
+  el.textContent=el.dataset[value];
+ });
+}
+function showSlide(n){
+ const slides=document.querySelectorAll(".slide");
+ const dots=document.querySelectorAll(".dot");
+ slideIndex=(n+slides.length)%slides.length;
+ slides.forEach((s,i)=>s.classList.toggle("active",i===slideIndex));
+ dots.forEach((d,i)=>d.classList.toggle("active",i===slideIndex));
+}
+function moveSlide(n){showSlide(slideIndex+n);restartTimer();}
+function restartTimer(){
+ clearInterval(timer);
+ timer=setInterval(()=>showSlide(slideIndex+1),5000);
+}
+document.querySelectorAll(".dot").forEach((d,i)=>d.addEventListener("click",()=>{showSlide(i);restartTimer();}));
+restartTimer();
+
+function openWhatsApp(message){
+ if(WHATSAPP_NUMBER.includes("X")){
+  alert("Please set your WhatsApp Business number in the website code first.");
+  return;
+ }
+ const url="https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(message);
+ window.open(url,"_blank","noopener");
+}
 function askProduct(code){
- const msg = encodeURIComponent(`Hi, I am interested in Product No. ${code}. Please send me details, price and MOQ.`);
- window.open(`https://wa.me/60123456789?text=${msg}`,'_blank');
+ const message=lang==="en"
+ ? "Hello Mia Lingerie Wholesale, I am interested in product "+code+". Please send me product details, available sizes, colours, retail price and wholesale MOQ."
+ : "Hai Mia Lingerie Wholesale, saya berminat dengan produk "+code+". Sila hantarkan maklumat produk, saiz, warna, harga runcit dan MOQ borong.";
+ openWhatsApp(message);
 }
-function sendWhatsApp(e){
- e.preventDefault();
- const name = document.getElementById('name').value;
- const email = document.getElementById('email').value;
- const product = document.getElementById('product').value;
- const qty = document.getElementById('qty').value;
- const message = document.getElementById('message').value;
- let text = `Hello Mia Lingerie,\nName: ${name}\n`;
- if(email) text += `Email: ${email}\n`;
- if(product) text += `Product: ${product}\n`;
- if(qty) text += `Qty: ${qty}\n`;
- text += `Message: ${message}`;
- window.open(`https://wa.me/60123456789?text=${encodeURIComponent(text)}`,'_blank');
+function sendEnquiry(){
+ const name=document.getElementById("name").value.trim();
+ const country=document.getElementById("country").value.trim();
+ const phone=document.getElementById("contactWhatsApp").value.trim();
+ const interest=document.getElementById("interest").value.trim();
+ const message=document.getElementById("message").value.trim();
+ if(!name||!country||!interest){
+  alert(lang==="en"?"Please enter your name, country and product interest.":"Sila isi nama, negara dan produk yang diminati.");
+  return;
+ }
+ const text="Hello Mia Lingerie Wholesale!\nName: "+name+"\nCountry: "+country+"\nCustomer WhatsApp: "+phone+"\nProduct: "+interest+"\nMessage: "+message;
+ openWhatsApp(text);
 }
+document.getElementById("year").textContent=new Date().getFullYear();
 </script>
 </body>
 </html>
