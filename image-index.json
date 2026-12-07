@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedFrom": "products.json galleries plus GitHub image filename SKU matching",
+  "generatedFrom": "products.json galleries plus GitHub image filename SKU matching (including set suffixes)",
   "folders": [
     {
       "id": "01_HOT_SELLERS",
@@ -1698,7 +1698,11 @@
       "sku": "9178",
       "collection": "Best Sellers",
       "folder": "images/01_HOT_SELLERS",
-      "images": []
+      "images": [
+        "images/01_HOT_SELLERS/9178set_01.jpg",
+        "images/01_HOT_SELLERS/9178set_02.jpg",
+        "images/01_HOT_SELLERS/9178set_03.jpg"
+      ]
     },
     "9186__best-sellers__p72__364": {
       "sku": "9186",
@@ -1745,7 +1749,12 @@
       "sku": "9192",
       "collection": "Best Sellers",
       "folder": "images/01_HOT_SELLERS",
-      "images": []
+      "images": [
+        "images/01_HOT_SELLERS/9192set_01.jpg",
+        "images/01_HOT_SELLERS/9192set_02.jpg",
+        "images/01_HOT_SELLERS/9192set_03.jpg",
+        "images/01_HOT_SELLERS/9192set_04.jpg"
+      ]
     },
     "9193__best-sellers__p68__338": {
       "sku": "9193",
@@ -1847,7 +1856,12 @@
       "sku": "9213",
       "collection": "Best Sellers",
       "folder": "images/01_HOT_SELLERS",
-      "images": []
+      "images": [
+        "images/01_HOT_SELLERS/9213set_01.jpg",
+        "images/01_HOT_SELLERS/9213set_02.jpg",
+        "images/01_HOT_SELLERS/9213set_03.jpg",
+        "images/01_HOT_SELLERS/9213set_04.jpg"
+      ]
     },
     "9216__best-sellers__p79__405": {
       "sku": "9216",
@@ -1894,19 +1908,36 @@
       "sku": "9228",
       "collection": "Best Sellers",
       "folder": "images/01_HOT_SELLERS",
-      "images": []
+      "images": [
+        "images/01_HOT_SELLERS/9228set_01.jpg",
+        "images/01_HOT_SELLERS/9228set_02.jpg",
+        "images/01_HOT_SELLERS/9228set_03.jpg",
+        "images/01_HOT_SELLERS/9228set_04.jpg",
+        "images/01_HOT_SELLERS/9228set_05.jpg",
+        "images/01_HOT_SELLERS/9228set_06.jpg"
+      ]
     },
     "9232__best-sellers__p88__457": {
       "sku": "9232",
       "collection": "Best Sellers",
       "folder": "images/01_HOT_SELLERS",
-      "images": []
+      "images": [
+        "images/01_HOT_SELLERS/9232set_01.jpg",
+        "images/01_HOT_SELLERS/9232set_02.jpg",
+        "images/01_HOT_SELLERS/9232set_03.jpg"
+      ]
     },
     "9236__best-sellers__p85__439": {
       "sku": "9236",
       "collection": "Best Sellers",
       "folder": "images/01_HOT_SELLERS",
-      "images": []
+      "images": [
+        "images/01_HOT_SELLERS/9236set_01.jpg",
+        "images/01_HOT_SELLERS/9236set_02.jpg",
+        "images/01_HOT_SELLERS/9236set_03.jpg",
+        "images/01_HOT_SELLERS/9236set_04.jpg",
+        "images/01_HOT_SELLERS/9236set_05.jpg"
+      ]
     },
     "9238nk__panties__p112__588": {
       "sku": "9238NK",
@@ -1995,13 +2026,23 @@
       "sku": "9256",
       "collection": "Best Sellers",
       "folder": "images/01_HOT_SELLERS",
-      "images": []
+      "images": [
+        "images/01_HOT_SELLERS/9256set_01.jpg",
+        "images/01_HOT_SELLERS/9256set_02.jpg",
+        "images/01_HOT_SELLERS/9256set_03.jpg",
+        "images/01_HOT_SELLERS/9256set_04.jpg"
+      ]
     },
     "9257__best-sellers__p73__370": {
       "sku": "9257",
       "collection": "Best Sellers",
       "folder": "images/01_HOT_SELLERS",
-      "images": []
+      "images": [
+        "images/01_HOT_SELLERS/9257set_01.jpg",
+        "images/01_HOT_SELLERS/9257set_02.jpg",
+        "images/01_HOT_SELLERS/9257set_03.jpg",
+        "images/01_HOT_SELLERS/9257set_04.jpg"
+      ]
     },
     "9258__best-sellers__p78__397": {
       "sku": "9258",
@@ -2009,7 +2050,8 @@
       "folder": "images/01_HOT_SELLERS",
       "images": [
         "images/01_HOT_SELLERS/9258_set_02.jpg",
-        "images/01_HOT_SELLERS/9258_set_03.jpg"
+        "images/01_HOT_SELLERS/9258_set_03.jpg",
+        "images/01_HOT_SELLERS/9258set_01.jpg"
       ]
     },
     "9261__best-sellers__p76__386": {
