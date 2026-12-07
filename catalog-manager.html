@@ -27,7 +27,7 @@ function recalc(){const first=Number($('p1').value||0),r=Number($('rate').value|
 ['p1','rate'].forEach(id=>$(id).addEventListener('input',recalc));
 function normalize(){if(!db)db={schemaVersion:1,store:'Mia Lingerie Wholesale',sourcePriceCurrency:'CNY',displayCurrency:'USD',exchangeRate:{rate:DEFAULT_RATE,from:'CNY',to:'USD'},retailPricing:{markupMultiplier:2.5},products:[]};db.products=db.products||[];db.exchangeRate=db.exchangeRate||{rate:DEFAULT_RATE};db.retailPricing={method:'first-wholesale-tier-multiplier',markupMultiplier:2.5};}
 function tierUsd(p){return (Number(p)*Number(db.exchangeRate.rate||DEFAULT_RATE)).toFixed(2)}
-function render(){normalize();const q=$('search').value.toLowerCase();const list=db.products.filter(p=>(p.sku+' '+p.collection).toLowerCase().includes(q));$('count').textContent=db.products.length;$('images').textContent=db.products.filter(p=>p.image).length;$('rows').innerHTML=list.map(p=>{const t=p.wholesaleTiersCNY||[];return '<tr><td><b>'+esc(p.sku)+'</b><br><small>'+esc(p.name?.en||'')+'</small></td><td>'+esc(p.collection||'')+'</td><td>'+t.map(x=>money(Number(x.priceCNY)*db.exchangeRate.rate)).join('<br>')+'</td><td class="price">'+money(p.retailPriceUSD||Number(t[0]?.priceCNY||0)*db.exchangeRate.rate*2.5)+'</td><td><small>'+(p.image?esc(p.image):'Not mapped')+'</small></td><td><button class="btn light" onclick="editProduct(\''+esc(p.sku)+'\')">Edit</button> <button class="btn danger" onclick="deleteProduct(\''+esc(p.sku)+'\')">Delete</button></td></tr>'}).join('');localStorage.setItem('miaCatalogDraft',JSON.stringify(db))}
+function render(){normalize();const q=$('search').value.toLowerCase();const list=db.products.filter(p=>(p.sku+' '+p.collection).toLowerCase().includes(q));$('count').textContent=db.products.length;$('images').textContent=db.products.filter(p=>p.image).length;$('rows').innerHTML=list.map(p=>{const t=p.wholesaleTiersCNY||[];return '<tr><td><b>'+esc(p.sku)+'</b><br><small>'+esc(p.name?.en||'')+'</small></td><td>'+esc(p.collection||'')+'</td><td>'+t.map(x=>money(Number(x.priceCNY)*db.exchangeRate.rate)).join('<br>')+'</td><td class="price">'+money(p.retailPriceUSD||Number(t[0]?.priceCNY||0)*db.exchangeRate.rate*2.5)+'</td><td><small>'+(p.image?esc(p.image):'Not mapped')+'</small></td><td><button class="btn light" data-edit="'+esc(p.sku)+'" type="button">Edit</button> <button class="btn danger" data-delete="'+esc(p.sku)+'" type="button">Delete</button></td></tr>'}).join('');localStorage.setItem('miaCatalogDraft',JSON.stringify(db))}
 function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function clearForm(){editing=null;['sku','image','nameEn','nameMs','colors','sizes','p1','p2','p3'].forEach(id=>$(id).value='');$('rate').value=db.exchangeRate.rate||DEFAULT_RATE;$('formTitle').textContent='Add / edit product';$('feedback').textContent='';recalc()}
 
@@ -65,6 +65,18 @@ function editProduct(id) {
 }
 
 window.editProduct = editProduct;
+$('rows').addEventListener('click', function(e) {
+  const editButton = e.target.closest('[data-edit]');
+  if (editButton) {
+    editProduct(editButton.getAttribute('data-edit'));
+    return;
+  }
+  const deleteButton = e.target.closest('[data-delete]');
+  if (deleteButton) {
+    window.deleteProduct(deleteButton.getAttribute('data-delete'));
+  }
+});
+
 window.deleteProduct=id=>{const p=db.products.find(x=>(x.id||x.sku)===id);if(p&&confirm('Delete '+p.sku+' from this browser draft?')){db.products=db.products.filter(x=>(x.id||x.sku)!==id);render()}}
 $('saveBtn').onclick=()=>{const sku=$('sku').value.trim().toUpperCase();if(!sku){alert('Enter a SKU.');return}const tiers=[['Up to 60 units',$('p1').value],['Over 120 units',$('p2').value],['Over 300 units',$('p3').value]].filter(x=>x[1]!=='' ).map(x=>({label:x[0],priceCNY:Number(x[1])}));if(!tiers.length){alert('Enter at least the first wholesale tier.');return}const rate=Number($('rate').value||DEFAULT_RATE);db.exchangeRate.rate=rate;const p={id:editing||sku,sku,name:{en:$('nameEn').value.trim()||sku,ms:$('nameMs').value.trim()||sku},collection:$('collection').value,unit:$('unit').value,colors:$('colors').value.split(',').map(x=>x.trim()).filter(Boolean),sizes:$('sizes').value.split(',').map(x=>x.trim()).filter(Boolean),wholesaleTiersCNY:tiers,wholesaleTiersUSD:tiers.map(x=>({label:x.label,priceUSD:Number((x.priceCNY*rate).toFixed(2))})),retailPriceUSD:Number((tiers[0].priceCNY*rate*2.5).toFixed(2)),image:$('image').value.trim()||null,imageStatus:$('image').value.trim()?'mapped':'needs-image-mapping',status:$('status').value,availability:'confirm-with-supplier'};if(editing){const i=db.products.findIndex(x=>(x.id||x.sku)===editing);if(i>=0)db.products[i]=p;else db.products.push(p)}else{const i=db.products.findIndex(x=>x.sku===sku);if(i>=0)db.products[i]=p;else db.products.push(p)}db.products.sort((a,b)=>a.sku.localeCompare(b.sku));render();$('feedback').textContent='Saved to this browser draft. Export JSON to back it up.';clearForm()};
 $('addBtn').onclick=clearForm;$('clearBtn').onclick=clearForm;$('search').oninput=render;
