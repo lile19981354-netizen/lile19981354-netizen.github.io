@@ -57,11 +57,22 @@ const FOLDERS=[
  {id:"04_Bodysuit",title:"04 · BODYSUIT",desc:"Bodysuit collection"},
  {id:"05_Panties",title:"05 · PANTIES",desc:"Panties collection"}
 ];
-const PAGE_SIZE=24;let products=[],imageIndex={},activeFolder="ALL",page=1;
+const PAGE_SIZE=24;let products=[],allProducts=[],imageIndex={},activeFolder="ALL",page=1;
 const $=id=>document.getElementById(id);
 function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
-function folderFor(p){const m=imageIndex[p.id];if(m&&m.folder)return m.folder.replace(/^images\//,"");if(p.image){const x=p.image.match(/^images\/([^/]+)\//);if(x)return x[1];}return "";}
-function imagesFor(p){const m=imageIndex[p.id];let a=m&&Array.isArray(m.images)?m.images:[];if(!a.length&&Array.isArray(p.gallery))a=p.gallery;if(!a.length&&p.image)a=[p.image];return [...new Set(a)];}
+function dedupeCatalog(list){
+ const groups=new Map();
+ list.forEach(p=>{const key=String(p.sku||p.id).trim().toUpperCase();if(!groups.has(key))groups.set(key,[]);groups.get(key).push(p);});
+ return [...groups.values()].map(group=>{
+  const chosen=group.find(p=>String(p.collection||"").trim().toLowerCase()==="best sellers")||group[0];
+  const merged=group.flatMap(item=>[...(imageIndex[item.id]?.images||[]),...(Array.isArray(item.gallery)?item.gallery:[]),item.image].filter(Boolean));
+  chosen._catalogImages=[...new Set(merged)];
+  chosen._catalogFolder=chosen._catalogImages[0]?.match(/^images\/([^/]+)\//)?.[1]||imageIndex[chosen.id]?.folder?.replace(/^images\//,"")||"";
+  return chosen;
+ });
+}
+function folderFor(p){if(p._catalogFolder)return p._catalogFolder;const m=imageIndex[p.id];if(m&&m.folder)return m.folder.replace(/^images\//,"");if(p.image){const x=p.image.match(/^images\/([^/]+)\//);if(x)return x[1];}return "";}
+function imagesFor(p){if(Array.isArray(p._catalogImages)&&p._catalogImages.length)return p._catalogImages;const m=imageIndex[p.id];let a=m&&Array.isArray(m.images)?m.images:[];if(!a.length&&Array.isArray(p.gallery))a=p.gallery;if(!a.length&&p.image)a=[p.image];return [...new Set(a)];}
 function money(n){return Number.isFinite(Number(n))?"$"+Number(n).toFixed(2):"—";}
 function categoryProducts(folder){return products.filter(p=>folderFor(p)===folder);}
 function renderCategories(){
@@ -87,7 +98,7 @@ $("categoriesGrid").addEventListener("click",e=>{const b=e.target.closest("[data
 $("productGrid").addEventListener("error",e=>{if(e.target.tagName==="IMG"){const d=document.createElement("div");d.className="placeholder";d.textContent="MIA LINGERIE";e.target.replaceWith(d);}},true);
 $("pagination").addEventListener("click",e=>{const b=e.target.closest("[data-page]");if(!b)return;const max=Math.max(1,Math.ceil(filtered().length/PAGE_SIZE));page=b.dataset.page==="prev"?Math.max(1,page-1):b.dataset.page==="next"?Math.min(max,page+1):Number(b.dataset.page);render();$("catalog").scrollIntoView({behavior:"smooth"});});
 $("search").addEventListener("input",()=>{page=1;render();});
-async function init(){try{const [a,b]=await Promise.all([fetch("products.json"),fetch("image-index.json")]);if(!a.ok)throw Error("products.json could not be loaded");const db=await a.json();products=db.products||[];if(b.ok){const ix=await b.json();imageIndex=ix.products||{};}render();}catch(e){$("count").textContent="Catalogue could not load";$("productGrid").innerHTML='<div class="empty" style="grid-column:1/-1">Please refresh the page. '+esc(e.message)+'</div>';}}
+async function init(){try{const [a,b]=await Promise.all([fetch("products.json"),fetch("image-index.json")]);if(!a.ok)throw Error("products.json could not be loaded");const db=await a.json();allProducts=db.products||[];if(b.ok){const ix=await b.json();imageIndex=ix.products||{};}products=dedupeCatalog(allProducts);render();}catch(e){$("count").textContent="Catalogue could not load";$("productGrid").innerHTML='<div class="empty" style="grid-column:1/-1">Please refresh the page. '+esc(e.message)+'</div>';}}
 $("year").textContent=new Date().getFullYear();init();
 </script>
 </body></html>
