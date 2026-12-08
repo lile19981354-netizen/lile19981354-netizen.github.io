@@ -2232,18 +2232,15 @@
       "wholesaleTiersCNY": [
         {
           "label": "Up to 60",
-          "priceCNY": 88,
-          "unit": "set"
+          "priceCNY": 88
         },
         {
           "label": "Over 120",
-          "priceCNY": 86,
-          "unit": "set"
+          "priceCNY": 86
         },
         {
           "label": "Over 300",
-          "priceCNY": 84,
-          "unit": "set"
+          "priceCNY": 84
         }
       ],
       "wholesaleTiersUSD": [
@@ -2264,9 +2261,13 @@
         }
       ],
       "retailPriceUSD": 32.99,
-      "image": null,
-      "gallery": [],
-      "imageStatus": "needs-image-mapping",
+      "image": "images/02_2026_NEW_COLLECTION/11015set_01.jpg",
+      "gallery": [
+        "images/02_2026_NEW_COLLECTION/11015set_01.jpg",
+        "images/02_2026_NEW_COLLECTION/11015set_02.jpg",
+        "images/02_2026_NEW_COLLECTION/11015set_03.jpg"
+      ],
+      "imageStatus": "mapped",
       "status": "draft",
       "availability": "confirm-with-supplier",
       "sourcePage": 53,
@@ -2330,18 +2331,15 @@
       "wholesaleTiersCNY": [
         {
           "label": "Up to 60",
-          "priceCNY": 78,
-          "unit": "set"
+          "priceCNY": 78
         },
         {
           "label": "Over 120",
-          "priceCNY": 76,
-          "unit": "set"
+          "priceCNY": 76
         },
         {
           "label": "Over 300",
-          "priceCNY": 74,
-          "unit": "set"
+          "priceCNY": 74
         }
       ],
       "wholesaleTiersUSD": [
@@ -2362,9 +2360,13 @@
         }
       ],
       "retailPriceUSD": 29.24,
-      "image": null,
-      "gallery": [],
-      "imageStatus": "needs-image-mapping",
+      "image": "images/02_2026_NEW_COLLECTION/1125set_01.jpg",
+      "gallery": [
+        "images/02_2026_NEW_COLLECTION/1125set_01.jpg",
+        "images/02_2026_NEW_COLLECTION/1125set_02.jpg",
+        "images/02_2026_NEW_COLLECTION/1125set_03.jpg"
+      ],
+      "imageStatus": "mapped",
       "status": "draft",
       "availability": "confirm-with-supplier",
       "sourcePage": 54,
@@ -5018,18 +5020,15 @@
       "wholesaleTiersCNY": [
         {
           "label": "Up to 60",
-          "priceCNY": 86,
-          "unit": "set"
+          "priceCNY": 86
         },
         {
           "label": "Over 120",
-          "priceCNY": 84,
-          "unit": "set"
+          "priceCNY": 84
         },
         {
           "label": "Over 300",
-          "priceCNY": 82,
-          "unit": "set"
+          "priceCNY": 82
         }
       ],
       "wholesaleTiersUSD": [
@@ -5050,9 +5049,14 @@
         }
       ],
       "retailPriceUSD": 32.24,
-      "image": null,
-      "gallery": [],
-      "imageStatus": "needs-image-mapping",
+      "image": "images/02_2026_NEW_COLLECTION/2399set_01.jpg",
+      "gallery": [
+        "images/02_2026_NEW_COLLECTION/2399set_01.jpg",
+        "images/02_2026_NEW_COLLECTION/2399set_02.jpg",
+        "images/02_2026_NEW_COLLECTION/2399set_03.jpg",
+        "images/02_2026_NEW_COLLECTION/2399set_04.jpg"
+      ],
+      "imageStatus": "mapped",
       "status": "draft",
       "availability": "confirm-with-supplier",
       "sourcePage": 54,
