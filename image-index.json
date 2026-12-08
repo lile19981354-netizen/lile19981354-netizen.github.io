@@ -265,13 +265,21 @@
       "sku": "11015",
       "collection": "Collection 2023",
       "folder": "images/02_2026_NEW_COLLECTION",
-      "images": []
+      "images": [
+        "images/02_2026_NEW_COLLECTION/11015set_01.jpg",
+        "images/02_2026_NEW_COLLECTION/11015set_02.jpg",
+        "images/02_2026_NEW_COLLECTION/11015set_03.jpg"
+      ]
     },
     "1125__collection-2023__p54__265": {
       "sku": "1125",
       "collection": "Collection 2023",
       "folder": "images/02_2026_NEW_COLLECTION",
-      "images": []
+      "images": [
+        "images/02_2026_NEW_COLLECTION/1125set_01.jpg",
+        "images/02_2026_NEW_COLLECTION/1125set_02.jpg",
+        "images/02_2026_NEW_COLLECTION/1125set_03.jpg"
+      ]
     },
     "137nk__panties__p122__648": {
       "sku": "137NK",
@@ -561,7 +569,12 @@
       "sku": "2399",
       "collection": "Collection 2023",
       "folder": "images/02_2026_NEW_COLLECTION",
-      "images": []
+      "images": [
+        "images/02_2026_NEW_COLLECTION/2399set_01.jpg",
+        "images/02_2026_NEW_COLLECTION/2399set_02.jpg",
+        "images/02_2026_NEW_COLLECTION/2399set_03.jpg",
+        "images/02_2026_NEW_COLLECTION/2399set_04.jpg"
+      ]
     },
     "2511__new-arrivals-2026__p6__7": {
       "sku": "2511",
@@ -2674,8 +2687,12 @@
     "w2513__collection-2025__p29__138": {
       "sku": "W2513",
       "collection": "Collection 2025",
-      "folder": "images/02_2026_NEW_COLLECTION",
-      "images": []
+      "folder": "images/05_Panties",
+      "images": [
+        "images/05_Panties/W2513NK_01.jpg",
+        "images/05_Panties/W2513NK_02.jpg",
+        "images/05_Panties/W2513NK_03.jpg"
+      ]
     },
     "w2513nk__panties__p127__674": {
       "sku": "W2513NK",
@@ -3670,8 +3687,14 @@
     "w6002__collection-2025__p17__66": {
       "sku": "W6002",
       "collection": "Collection 2025",
-      "folder": "images/02_2026_NEW_COLLECTION",
-      "images": []
+      "folder": "images/05_Panties",
+      "images": [
+        "images/05_Panties/W6002NK_01.jpg",
+        "images/05_Panties/W6002NK_02.jpg",
+        "images/05_Panties/W6002NK_03.jpg",
+        "images/05_Panties/W6002NK_04.jpg",
+        "images/05_Panties/W6002NK_05.jpg"
+      ]
     },
     "w6002nk__panties__p121__643": {
       "sku": "W6002NK",
@@ -3688,8 +3711,14 @@
     "w6005__collection-2025__p17__65": {
       "sku": "W6005",
       "collection": "Collection 2025",
-      "folder": "images/02_2026_NEW_COLLECTION",
-      "images": []
+      "folder": "images/05_Panties",
+      "images": [
+        "images/05_Panties/W6005NK_01.jpg",
+        "images/05_Panties/W6005NK_02.jpg",
+        "images/05_Panties/W6005NK_03.jpg",
+        "images/05_Panties/W6005NK_04.jpg",
+        "images/05_Panties/W6005NK_05.jpg"
+      ]
     },
     "w6005nk__panties__p116__610": {
       "sku": "W6005NK",
@@ -3736,8 +3765,12 @@
     "w6015__collection-2025__p19__76": {
       "sku": "W6015",
       "collection": "Collection 2025",
-      "folder": "images/02_2026_NEW_COLLECTION",
-      "images": []
+      "folder": "images/05_Panties",
+      "images": [
+        "images/05_Panties/W6015NK_01.jpg",
+        "images/05_Panties/W6015NK_02.jpg",
+        "images/05_Panties/W6015NK_03.jpg"
+      ]
     },
     "w6015nk__panties__p116__609": {
       "sku": "W6015NK",
@@ -4006,8 +4039,15 @@
     "w7201__collection-2024__p37__178": {
       "sku": "W7201",
       "collection": "Collection 2024",
-      "folder": "images/02_2026_NEW_COLLECTION",
-      "images": []
+      "folder": "images/05_Panties",
+      "images": [
+        "images/05_Panties/W7201NK_01.jpg",
+        "images/05_Panties/W7201NK_02.jpg",
+        "images/05_Panties/W7201NK_03.jpg",
+        "images/05_Panties/W7201NK_04.jpg",
+        "images/05_Panties/W7201NK_05.jpg",
+        "images/05_Panties/W7201NK_06.jpg"
+      ]
     },
     "w7201nk__panties__p121__642": {
       "sku": "W7201NK",
@@ -4037,8 +4077,12 @@
     "w7206__collection-2024__p41__204": {
       "sku": "W7206",
       "collection": "Collection 2024",
-      "folder": "images/02_2026_NEW_COLLECTION",
-      "images": []
+      "folder": "images/05_Panties",
+      "images": [
+        "images/05_Panties/W7206NK_01.jpg",
+        "images/05_Panties/W7206NK_02.jpg",
+        "images/05_Panties/W7206NK_03.jpg"
+      ]
     },
     "w7206nk__panties__p118__622": {
       "sku": "W7206NK",
@@ -4053,8 +4097,13 @@
     "w7210__collection-2024__p49__250": {
       "sku": "W7210",
       "collection": "Collection 2024",
-      "folder": "images/02_2026_NEW_COLLECTION",
-      "images": []
+      "folder": "images/05_Panties",
+      "images": [
+        "images/05_Panties/W7210NK_01.jpg",
+        "images/05_Panties/W7210NK_02.jpg",
+        "images/05_Panties/W7210NK_03.jpg",
+        "images/05_Panties/W7210NK_04.jpg"
+      ]
     },
     "w7210nk__panties__p118__621": {
       "sku": "W7210NK",
@@ -4076,8 +4125,17 @@
     "w7215__collection-2024__p50__256": {
       "sku": "W7215",
       "collection": "Collection 2024",
-      "folder": "images/02_2026_NEW_COLLECTION",
-      "images": []
+      "folder": "images/05_Panties",
+      "images": [
+        "images/05_Panties/W7215丁字NK_01.jpg",
+        "images/05_Panties/W7215丁字NK_02.jpg",
+        "images/05_Panties/W7215丁字NK_03.jpg",
+        "images/05_Panties/W7215丁字NK_04.jpg",
+        "images/05_Panties/W7215三角NK_01.jpg",
+        "images/05_Panties/W7215三角NK_02.jpg",
+        "images/05_Panties/W7215三角NK_03.jpg",
+        "images/05_Panties/W7215三角NK_04.jpg"
+      ]
     },
     "w7215nk__panties__p117__616": {
       "sku": "W7215NK",
@@ -4109,8 +4167,13 @@
     "w7225__collection-2024__p50__253": {
       "sku": "W7225",
       "collection": "Collection 2024",
-      "folder": "images/02_2026_NEW_COLLECTION",
-      "images": []
+      "folder": "images/05_Panties",
+      "images": [
+        "images/05_Panties/W7225NK_01.jpg",
+        "images/05_Panties/W7225NK_02.jpg",
+        "images/05_Panties/W7225NK_03.jpg",
+        "images/05_Panties/W7225NK_04.jpg"
+      ]
     },
     "w7225nk__panties__p117__619": {
       "sku": "W7225NK",
@@ -4126,8 +4189,13 @@
     "w7226__collection-2024__p47__237": {
       "sku": "W7226",
       "collection": "Collection 2024",
-      "folder": "images/02_2026_NEW_COLLECTION",
-      "images": []
+      "folder": "images/05_Panties",
+      "images": [
+        "images/05_Panties/W7226NK_01.jpg",
+        "images/05_Panties/W7226NK_02.jpg",
+        "images/05_Panties/W7226NK_03.jpg",
+        "images/05_Panties/W7226NK_04.jpg"
+      ]
     },
     "w7226nk__panties__p118__620": {
       "sku": "W7226NK",
@@ -4143,8 +4211,13 @@
     "w7227__collection-2024__p46__234": {
       "sku": "W7227",
       "collection": "Collection 2024",
-      "folder": "images/02_2026_NEW_COLLECTION",
-      "images": []
+      "folder": "images/05_Panties",
+      "images": [
+        "images/05_Panties/W7227NK_01.jpg",
+        "images/05_Panties/W7227NK_02.jpg",
+        "images/05_Panties/W7227NK_03.jpg",
+        "images/05_Panties/W7227NK_04.jpg"
+      ]
     },
     "w7227nk__panties__p118__623": {
       "sku": "W7227NK",
@@ -4160,8 +4233,13 @@
     "w7228__collection-2024__p47__238": {
       "sku": "W7228",
       "collection": "Collection 2024",
-      "folder": "images/02_2026_NEW_COLLECTION",
-      "images": []
+      "folder": "images/05_Panties",
+      "images": [
+        "images/05_Panties/W7228NK_01.jpg",
+        "images/05_Panties/W7228NK_02.jpg",
+        "images/05_Panties/W7228NK_03.jpg",
+        "images/05_Panties/W7228NK_04.jpg"
+      ]
     },
     "w7228nk__panties__p121__640": {
       "sku": "W7228NK",
@@ -4443,8 +4521,16 @@
     "w8310__collection-2024__p33__155": {
       "sku": "W8310",
       "collection": "Collection 2024",
-      "folder": "images/02_2026_NEW_COLLECTION",
-      "images": []
+      "folder": "images/05_Panties",
+      "images": [
+        "images/05_Panties/W8310NK_01.jpg",
+        "images/05_Panties/W8310NK_02.jpg",
+        "images/05_Panties/W8310NK_03.jpg",
+        "images/05_Panties/W8310NK_04.jpg",
+        "images/05_Panties/W8310NK_05.jpg",
+        "images/05_Panties/W8310NK_06.jpg",
+        "images/05_Panties/W8310NK_07.jpg"
+      ]
     },
     "w8310nk__panties__p120__636": {
       "sku": "W8310NK",
@@ -4463,8 +4549,12 @@
     "w8312__collection-2025__p19__77": {
       "sku": "W8312",
       "collection": "Collection 2025",
-      "folder": "images/02_2026_NEW_COLLECTION",
-      "images": []
+      "folder": "images/05_Panties",
+      "images": [
+        "images/05_Panties/W8312NK_01.jpg",
+        "images/05_Panties/W8312NK_02.jpg",
+        "images/05_Panties/W8312NK_03.jpg"
+      ]
     },
     "w8312nk__panties__p123__650": {
       "sku": "W8312NK",
@@ -4638,8 +4728,12 @@
     "w8820__collection-2024__p41__203": {
       "sku": "W8820",
       "collection": "Collection 2024",
-      "folder": "images/02_2026_NEW_COLLECTION",
-      "images": []
+      "folder": "images/05_Panties",
+      "images": [
+        "images/05_Panties/W8820NK_01.jpg",
+        "images/05_Panties/W8820NK_02.jpg",
+        "images/05_Panties/W8820NK_03.jpg"
+      ]
     },
     "w8820nk__panties__p119__630": {
       "sku": "W8820NK",
@@ -4654,8 +4748,14 @@
     "w8825__collection-2025__p18__75": {
       "sku": "W8825",
       "collection": "Collection 2025",
-      "folder": "images/02_2026_NEW_COLLECTION",
-      "images": []
+      "folder": "images/05_Panties",
+      "images": [
+        "images/05_Panties/W8825NK_01.jpg",
+        "images/05_Panties/W8825NK_02.jpg",
+        "images/05_Panties/W8825NK_03.jpg",
+        "images/05_Panties/W8825NK_04.jpg",
+        "images/05_Panties/W8825NK_05.jpg"
+      ]
     },
     "w8825nk__panties__p116__612": {
       "sku": "W8825NK",
@@ -4672,8 +4772,14 @@
     "w8826__collection-2025__p17__67": {
       "sku": "W8826",
       "collection": "Collection 2025",
-      "folder": "images/02_2026_NEW_COLLECTION",
-      "images": []
+      "folder": "images/05_Panties",
+      "images": [
+        "images/05_Panties/W8826NK_01.jpg",
+        "images/05_Panties/W8826NK_02.jpg",
+        "images/05_Panties/W8826NK_03.jpg",
+        "images/05_Panties/W8826NK_04.jpg",
+        "images/05_Panties/W8826NK_05.jpg"
+      ]
     },
     "w8826nk__panties__p116__611": {
       "sku": "W8826NK",
@@ -4696,8 +4802,13 @@
     "w8830__collection-2024__p46__232": {
       "sku": "W8830",
       "collection": "Collection 2024",
-      "folder": "images/02_2026_NEW_COLLECTION",
-      "images": []
+      "folder": "images/05_Panties",
+      "images": [
+        "images/05_Panties/W8830NK_01.jpg",
+        "images/05_Panties/W8830NK_02.jpg",
+        "images/05_Panties/W8830NK_03.jpg",
+        "images/05_Panties/W8830NK_04.jpg"
+      ]
     },
     "w8830nk__panties__p116__613": {
       "sku": "W8830NK",
@@ -4923,8 +5034,13 @@
     "w92318__collection-2025__p27__124": {
       "sku": "W92318",
       "collection": "Collection 2025",
-      "folder": "images/02_2026_NEW_COLLECTION",
-      "images": []
+      "folder": "images/05_Panties",
+      "images": [
+        "images/05_Panties/W92318NK_01.jpg",
+        "images/05_Panties/W92318NK_02.jpg",
+        "images/05_Panties/W92318NK_03.jpg",
+        "images/05_Panties/W92318NK_04.jpg"
+      ]
     },
     "w92318nk__panties__p122__649": {
       "sku": "W92318NK",
@@ -5024,8 +5140,15 @@
     "w9311__collection-2024__p39__188": {
       "sku": "W9311",
       "collection": "Collection 2024",
-      "folder": "images/02_2026_NEW_COLLECTION",
-      "images": []
+      "folder": "images/05_Panties",
+      "images": [
+        "images/05_Panties/W9311NK_01.jpg",
+        "images/05_Panties/W9311NK_02.jpg",
+        "images/05_Panties/W9311NK_03.jpg",
+        "images/05_Panties/W9311NK_04.jpg",
+        "images/05_Panties/W9311NK_05.jpg",
+        "images/05_Panties/W9311NK_06.jpg"
+      ]
     },
     "w9311nk__panties__p118__625": {
       "sku": "W9311NK",
@@ -5043,8 +5166,14 @@
     "w9312__collection-2024__p39__190": {
       "sku": "W9312",
       "collection": "Collection 2024",
-      "folder": "images/02_2026_NEW_COLLECTION",
-      "images": []
+      "folder": "images/05_Panties",
+      "images": [
+        "images/05_Panties/W9312NK_01.jpg",
+        "images/05_Panties/W9312NK_02.jpg",
+        "images/05_Panties/W9312NK_03.jpg",
+        "images/05_Panties/W9312NK_04.jpg",
+        "images/05_Panties/W9312NK_05.jpg"
+      ]
     },
     "w9312nk__panties__p119__626": {
       "sku": "W9312NK",
@@ -5162,8 +5291,19 @@
     "w9503__collection-2024__p38__183": {
       "sku": "W9503",
       "collection": "Collection 2024",
-      "folder": "images/02_2026_NEW_COLLECTION",
-      "images": []
+      "folder": "images/05_Panties",
+      "images": [
+        "images/05_Panties/W9503NK_01.jpg",
+        "images/05_Panties/W9503NK_02.jpg",
+        "images/05_Panties/W9503NK_03.jpg",
+        "images/05_Panties/W9503NK_04.jpg",
+        "images/05_Panties/W9503NK_05.jpg",
+        "images/05_Panties/W9503NK_06.jpg",
+        "images/05_Panties/W9503NK_07.jpg",
+        "images/05_Panties/W9503NK_08.jpg",
+        "images/05_Panties/W9503NK_09.jpg",
+        "images/05_Panties/W9503NK_10.jpg"
+      ]
     },
     "w9503-thong-set__collection-2024__p38__186": {
       "sku": "W9503 (Thong Set)",
@@ -5197,8 +5337,15 @@
     "w9506__collection-2024__p48__245": {
       "sku": "W9506",
       "collection": "Collection 2024",
-      "folder": "images/02_2026_NEW_COLLECTION",
-      "images": []
+      "folder": "images/05_Panties",
+      "images": [
+        "images/05_Panties/W9506NK_01.jpg",
+        "images/05_Panties/W9506NK_02.jpg",
+        "images/05_Panties/W9506NK_03.jpg",
+        "images/05_Panties/W9506NK_04.jpg",
+        "images/05_Panties/W9506NK_05.jpg",
+        "images/05_Panties/W9506NK_06.jpg"
+      ]
     },
     "w9506nk__panties__p117__618": {
       "sku": "W9506NK",
@@ -5703,8 +5850,18 @@
     "wy2006__collection-2024__p34__160": {
       "sku": "WY2006",
       "collection": "Collection 2024",
-      "folder": "images/02_2026_NEW_COLLECTION",
-      "images": []
+      "folder": "images/05_Panties",
+      "images": [
+        "images/05_Panties/WY2006丁字NK_01.jpg",
+        "images/05_Panties/WY2006丁字NK_02.jpg",
+        "images/05_Panties/WY2006丁字NK_03.jpg",
+        "images/05_Panties/WY2006丁字NK_04.jpg",
+        "images/05_Panties/WY2006三角NK_01.jpg",
+        "images/05_Panties/WY2006三角NK_02.jpg",
+        "images/05_Panties/WY2006三角NK_03.jpg",
+        "images/05_Panties/WY2006三角NK_04.jpg",
+        "images/05_Panties/WY2006三角NK_05.jpg"
+      ]
     },
     "wy2006nk__panties__p120__633": {
       "sku": "WY2006NK",
@@ -5725,8 +5882,19 @@
     "wy2008__collection-2024__p33__154": {
       "sku": "WY2008",
       "collection": "Collection 2024",
-      "folder": "images/02_2026_NEW_COLLECTION",
-      "images": []
+      "folder": "images/05_Panties",
+      "images": [
+        "images/05_Panties/WY2008丁字NK_01.jpg",
+        "images/05_Panties/WY2008丁字NK_02.jpg",
+        "images/05_Panties/WY2008丁字NK_03.jpg",
+        "images/05_Panties/WY2008丁字NK_04.jpg",
+        "images/05_Panties/WY2008丁字NK_05.jpg",
+        "images/05_Panties/WY2008三角NK_01.jpg",
+        "images/05_Panties/WY2008三角NK_02.jpg",
+        "images/05_Panties/WY2008三角NK_03.jpg",
+        "images/05_Panties/WY2008三角NK_04.jpg",
+        "images/05_Panties/WY2008三角NK_05.jpg"
+      ]
     },
     "wy2008nk__panties__p120__635": {
       "sku": "WY2008NK",
@@ -6492,5 +6660,11 @@
       "folder": "images/05_Panties",
       "images": []
     }
+  },
+  "catalogDisplayRules": {
+    "duplicateSkuDisplay": "one-card-per-sku",
+    "duplicateSkuPricePriority": "Best Sellers record first; otherwise retain first source record",
+    "sourceProductRecordsPreserved": true,
+    "imageIndexUpdated": "2026-12-08"
   }
 }
