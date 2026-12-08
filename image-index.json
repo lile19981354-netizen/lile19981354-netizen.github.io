@@ -2688,11 +2688,9 @@
       "sku": "W2513",
       "collection": "Collection 2025",
       "folder": "images/05_Panties",
-      "images": [
-        "images/05_Panties/W2513NK_01.jpg",
-        "images/05_Panties/W2513NK_02.jpg",
-        "images/05_Panties/W2513NK_03.jpg"
-      ]
+      "images": [],
+      "imageStatus": "needs-correct-set-images",
+      "note": "Removed incorrect W2513NK panties images; awaiting genuine W2513 set photos."
     },
     "w2513nk__panties__p127__674": {
       "sku": "W2513NK",
