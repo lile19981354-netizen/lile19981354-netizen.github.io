@@ -35,6 +35,27 @@ footer{background:#211d19;color:#ddd;text-align:center;padding:35px 15px}footer 
 @media(max-width:950px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.category-grid{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:650px){.nav{align-items:flex-start;flex-direction:column}.navlinks{gap:12px}.hero{padding:55px 6%}.category-grid{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.card-body{padding:10px}.card h3{font-size:16px}.card-img,.placeholder{aspect-ratio:1/1.1}.section-title h2{font-size:28px}}
 .sku,.price,.meta{font-variant-numeric:tabular-nums}
+
+
+.mia-fab{position:fixed;right:18px;bottom:18px;width:56px;height:56px;border-radius:50%;background:#211d19;color:#e8d6b7;border:0;cursor:pointer;z-index:60;box-shadow:0 6px 22px #00000040;display:flex;align-items:center;justify-content:center;padding:0}
+.mia-fab:hover{background:#514438}
+.mia-panel{position:fixed;right:18px;bottom:86px;width:330px;max-width:calc(100vw - 36px);height:440px;max-height:calc(100vh - 110px);background:#fff;border:1px solid var(--line);box-shadow:0 14px 40px #00000026;z-index:60;display:none;flex-direction:column}
+.mia-panel.open{display:flex}
+.mia-panel-h{background:#211d19;color:#e8d6b7;padding:13px 15px;display:flex;align-items:center;justify-content:space-between;gap:10px;flex:0 0 auto}
+.mia-panel-h b{font:14px "LiningNum",Georgia,serif;letter-spacing:2px;font-weight:normal}
+.mia-panel-x{background:none;border:0;color:#e8d6b7;cursor:pointer;font-size:20px;line-height:1;padding:0 2px}
+.mia-log{flex:1 1 auto;overflow-y:auto;padding:14px;background:#fdfcf9;display:flex;flex-direction:column;gap:10px}
+.mia-msg{max-width:88%;padding:9px 11px;font-size:12px;line-height:1.6;white-space:pre-wrap;word-break:break-word}
+.mia-msg.bot{background:#fff;border:1px solid var(--line);align-self:flex-start}
+.mia-msg.user{background:#211d19;color:#e8d6b7;align-self:flex-end}
+.mia-quick{display:flex;flex-wrap:wrap;gap:6px;padding:0 14px 10px;flex:0 0 auto}
+.mia-quick button{border:1px solid var(--line);background:#fff;color:var(--ink);font-size:10px;padding:6px 9px;cursor:pointer}
+.mia-quick button:hover{background:var(--paper)}
+.mia-form{display:flex;border-top:1px solid var(--line);flex:0 0 auto}
+.mia-form input{flex:1;border:0;padding:12px;font-size:12px;outline:none;min-width:0}
+.mia-form button{border:0;background:var(--gold);color:#211d19;font-size:10px;font-weight:bold;letter-spacing:1px;padding:0 14px;cursor:pointer}
+.mia-wa{display:inline-block;margin-top:8px;font-size:11px;color:#8a6d3b;text-decoration:underline}
+
 </style>
 </head>
 <body>
@@ -102,5 +123,74 @@ $("pagination").addEventListener("click",e=>{const b=e.target.closest("[data-pag
 $("search").addEventListener("input",()=>{page=1;render();});
 async function init(){try{const cacheTag="20261209-card-align";const [a,b]=await Promise.all([fetch("products.json?v="+cacheTag,{cache:"no-store"}),fetch("image-index.json?v="+cacheTag,{cache:"no-store"})]);if(!a.ok)throw Error("products.json could not be loaded");const db=await a.json();allProducts=(db.products||[]).filter(p=>String(p.status||"published").toLowerCase()!=="draft");if(b.ok){const ix=await b.json();imageIndex=ix.products||{};}products=dedupeCatalog(allProducts);render();}catch(e){$("count").textContent="Catalogue could not load";$("productGrid").innerHTML='<div class="empty" style="grid-column:1/-1">Please refresh the page. '+esc(e.message)+'</div>';}}
 $("year").textContent=new Date().getFullYear();init();
+/* ===== 机器人配置 =====
+   关键词不区分大小写；中英文关键词都列在 keys 里。命中任一关键词即回复对应话术。
+   回复按顺序匹配，越具体的放前面。 */
+const MIA_BOT={
+ waNumber:"8615999779069",   /* 转人工 WhatsApp，纯数字 */
+ rules:[
+  {keys:["sample","samples","样品","版","样衣","拿样"],
+   answer:"Samples are available. Please tell us the SKU and colour you need, and we will confirm the sample cost and shipping.\n样品可以提供。请告知需要的款号（SKU）和颜色，我们确认样品费用与寄送方式。"},
+  {keys:["moq","minimum","min order","起订","最小订","最少","一件代发","dropship"],
+   answer:"Minimum order quantity depends on the style. Most styles start from 1 piece for wholesale tiers, and better pricing begins at 60 pieces. Please tell us the SKU and we will confirm the exact MOQ.\n起订量因款式而异。多数款式批发 1 件起，60 件以上价格更优。请告知款号，我们确认具体起订量。"},
+  {keys:["shipping","delivery","freight","ship","发货","运费","物流","快递","多久","交期","到货"],
+   answer:"Shipping cost and delivery time depend on your destination and order quantity. Please send us your country and the SKUs, and we will quote the best option.\n运费和时效取决于目的地与订量。请提供收件国家和款号，我们为您报价最合适的运输方案。"},
+  {keys:["payment","pay","payment terms","付款","支付","转账","信用证","银行"],
+   answer:"Payment terms are confirmed with your account manager when you place the order. Prices shown on this site are indicative and subject to final confirmation.\n付款方式在下单时由业务经理与您确认。网站价格为参考价，最终以确认报价为准。"},
+  {keys:["size","sizes","尺码","尺寸","码数","s m l","xl"],
+   answer:"Available sizes are listed on each product page. If you need a size chart or a specific size, please tell us the SKU and we will confirm.\n各产品的可选尺码已在详情页列出。如需尺码表或指定尺码，请告知款号，我们为您确认。"},
+  {keys:["colour","color","colours","colors","颜色","色"],
+   answer:"Available colours are shown on each product page. For additional colours or custom options, please send us the SKU and we will check with the supplier.\n各产品可选颜色已在详情页列出。如需其他颜色或定制，请告知款号，我们向供应商确认。"},
+  {keys:["price","pricing","wholesale","cost","how much","多少钱","价格","报价","批发价"," cheap","便宜"],
+   answer:"Wholesale prices are shown on every product card and in the price tiers on the detail page. Prices are indicative in USD and subject to supplier confirmation. Tell us the SKU and quantity for a final quote.\n批发价已在产品卡片和详情页阶梯价中列出，美元价格为参考价，最终以供应商确认为准。告知款号和数量即可获得正式报价。"},
+  {keys:["catalog","catalogue","list","product","产品","目录","款式","款号","sku","有没有"],
+   answer:"You can browse all available products in the catalogue above. Use the search box to filter by SKU, collection or product type. If you cannot find an item, send us the style code.\n您可以在上方目录中浏览全部产品，搜索框支持按款号、系列或类型筛选。如找不到某款，请把款号发给我们。"},
+  {keys:["contact","whatsapp","human","agent","person","人工","客服","联系人","电话","微信"],
+   answer:"You can continue with our WhatsApp team by clicking the button below. Please include the SKU so we can help faster.\n点击下方按钮可转接 WhatsApp 人工客服，请附上款号以便更快为您服务。"},
+  {keys:["hello","hi","hey","good morning","good afternoon","你好","您好","嗨","在吗","早"],
+   answer:"Hello! Welcome to Mia Lingerie. I can help with wholesale prices, MOQ, sizes, colours, samples and shipping. Just type your question.\n您好！欢迎来到 Mia Lingerie。我可以解答批发价、起订量、尺码、颜色、样品和发货等问题，请直接提问。"},
+  {keys:["thank","thanks","bye","goodbye","谢谢","感谢","再见","好的"],
+   answer:"You are welcome! If you need anything else, just type your question here.\n不客气！如还有其他问题，随时在这里输入即可。"}
+ ],
+ fallback:"I'm afraid I can't fully answer that question. To help us serve you better, please leave your name, WhatsApp or email, and a brief description of your enquiry. Our sales team will contact you as soon as possible.\n抱歉，这个问题我暂时无法完整解答。为了更好地为您服务，请留下您的称呼、WhatsApp 或邮箱，以及简短的咨询内容，我们的业务团队会尽快与您联系。"
+};
+function miaReply(text){
+ const t=String(text||"").toLowerCase();
+ for(const r of MIA_BOT.rules){if(r.keys.some(k=>t.includes(String(k).toLowerCase())))return r.answer;}
+ return MIA_BOT.fallback;
+}
+
+function miaBot(){
+ const st=document.createElement("style");st.textContent="\n.mia-fab{position:fixed;right:18px;bottom:18px;width:56px;height:56px;border-radius:50%;background:#211d19;color:#e8d6b7;border:0;cursor:pointer;z-index:60;box-shadow:0 6px 22px #00000040;display:flex;align-items:center;justify-content:center;padding:0}\n.mia-fab:hover{background:#514438}\n.mia-panel{position:fixed;right:18px;bottom:86px;width:330px;max-width:calc(100vw - 36px);height:440px;max-height:calc(100vh - 110px);background:#fff;border:1px solid var(--line);box-shadow:0 14px 40px #00000026;z-index:60;display:none;flex-direction:column}\n.mia-panel.open{display:flex}\n.mia-panel-h{background:#211d19;color:#e8d6b7;padding:13px 15px;display:flex;align-items:center;justify-content:space-between;gap:10px;flex:0 0 auto}\n.mia-panel-h b{font:14px \"LiningNum\",Georgia,serif;letter-spacing:2px;font-weight:normal}\n.mia-panel-x{background:none;border:0;color:#e8d6b7;cursor:pointer;font-size:20px;line-height:1;padding:0 2px}\n.mia-log{flex:1 1 auto;overflow-y:auto;padding:14px;background:#fdfcf9;display:flex;flex-direction:column;gap:10px}\n.mia-msg{max-width:88%;padding:9px 11px;font-size:12px;line-height:1.6;white-space:pre-wrap;word-break:break-word}\n.mia-msg.bot{background:#fff;border:1px solid var(--line);align-self:flex-start}\n.mia-msg.user{background:#211d19;color:#e8d6b7;align-self:flex-end}\n.mia-quick{display:flex;flex-wrap:wrap;gap:6px;padding:0 14px 10px;flex:0 0 auto}\n.mia-quick button{border:1px solid var(--line);background:#fff;color:var(--ink);font-size:10px;padding:6px 9px;cursor:pointer}\n.mia-quick button:hover{background:var(--paper)}\n.mia-form{display:flex;border-top:1px solid var(--line);flex:0 0 auto}\n.mia-form input{flex:1;border:0;padding:12px;font-size:12px;outline:none;min-width:0}\n.mia-form button{border:0;background:var(--gold);color:#211d19;font-size:10px;font-weight:bold;letter-spacing:1px;padding:0 14px;cursor:pointer}\n.mia-wa{display:inline-block;margin-top:8px;font-size:11px;color:#8a6d3b;text-decoration:underline}\n";document.head.appendChild(st);
+ const fab=document.createElement("button");fab.className="mia-fab";fab.type="button";fab.setAttribute("aria-label","Chat with us");
+ fab.innerHTML='<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20.5l1.8-5.2A8.4 8.4 0 1 1 21 11.5z"/></svg>';
+ const panel=document.createElement("div");panel.className="mia-panel";
+ panel.innerHTML='<div class="mia-panel-h"><b>MIA LINGERIE</b><button class="mia-panel-x" type="button" aria-label="Close">&times;</button></div>'
+  +'<div class="mia-log" id="miaLog"></div>'
+  +'<div class="mia-quick"><button type="button" data-q="wholesale price">Wholesale price</button><button type="button" data-q="MOQ">MOQ</button><button type="button" data-q="shipping">Shipping</button><button type="button" data-q="sample">Sample</button></div>'
+  +'<form class="mia-form"><input type="text" placeholder="Type your question..." aria-label="Message"><button type="submit">SEND</button></form>';
+ document.body.appendChild(panel);document.body.appendChild(fab);
+ const log=panel.querySelector("#miaLog"),form=panel.querySelector(".mia-form"),input=form.querySelector("input");
+ function add(who,text,wa){
+  const d=document.createElement("div");d.className="mia-msg "+who;d.textContent=text;
+  if(wa){const a=document.createElement("a");a.className="mia-wa";a.href="https://wa.me/"+MIA_BOT.waNumber;a.target="_blank";a.rel="noopener";a.textContent="Continue on WhatsApp ->";d.appendChild(a);}
+  log.appendChild(d);log.scrollTop=log.scrollHeight;
+ }
+ function reply(q){
+  add("user",q);
+  setTimeout(function(){add("bot",miaReply(q),/whatsapp|human|agent|person|人工|客服|contact|联系/.test(q.toLowerCase()));},350);
+ }
+ function show(v){panel.classList.toggle("open",v);if(v){input.focus();try{localStorage.setItem("mia_greet_ts",String(Date.now()));}catch(e){}}}
+ fab.addEventListener("click",function(){show(!panel.classList.contains("open"));});
+ panel.querySelector(".mia-panel-x").addEventListener("click",function(){show(false);});
+ form.addEventListener("submit",function(e){e.preventDefault();const q=input.value.trim();if(!q)return;input.value="";reply(q);});
+ panel.querySelectorAll("[data-q]").forEach(function(b){b.addEventListener("click",function(){reply(b.dataset.q);});});
+ let seen=false;
+ try{const t=parseInt(localStorage.getItem("mia_greet_ts")||"0",10);seen=Date.now()-t<86400000;}catch(e){}
+ if(!seen)setTimeout(function(){show(true);},4000);
+ add("bot","Hello! Welcome to Mia Lingerie. I can help with wholesale prices, MOQ, sizes, colours, samples and shipping.\n您好！欢迎来到 Mia Lingerie。我可以解答批发价、起订量、尺码、颜色、样品和发货问题。");
+}
+
+miaBot();
 </script>
 </body></html>
