@@ -23,16 +23,16 @@ header{position:sticky;top:0;background:#fff;z-index:10;border-bottom:1px solid 
 .catalog{padding:32px 0 70px}.tools{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:18px}
 .search{width:min(360px,100%);padding:12px 14px;border:1px solid var(--line);background:#fff}.count{font-size:12px;color:var(--muted)}
 .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
-.card{border:1px solid var(--line);background:#fff;min-width:0;transition:box-shadow .2s}.card:hover{box-shadow:0 8px 25px #211d1915}
-.card-img{display:block;width:100%;aspect-ratio:4/4.8;background:var(--paper);object-fit:contain}.placeholder{aspect-ratio:4/4.8;display:flex;align-items:center;justify-content:center;background:var(--paper);color:#a69a89;font:20px Georgia}
-.card-body{padding:14px}.sku{font-size:10px;color:var(--muted);letter-spacing:1px}.card h3{font:18px Georgia;margin:8px 0}.meta{font-size:11px;color:var(--muted);line-height:1.6;min-height:34px}
-.price{margin-top:10px;font-weight:bold}.price small{display:block;font-weight:normal;color:var(--muted);margin-top:4px}
+.card{border:1px solid var(--line);background:#fff;min-width:0;transition:box-shadow .2s;display:flex;flex-direction:column}.card:hover{box-shadow:0 8px 25px #211d1915}
+.card-img{display:block;width:100%;aspect-ratio:1/1.1;background:var(--paper);object-fit:contain;object-position:center}.placeholder{aspect-ratio:1/1.1;display:flex;align-items:center;justify-content:center;background:var(--paper);color:#a69a89;font:20px Georgia}
+.card-body{padding:14px;display:flex;flex-direction:column;flex:1}.sku{font-size:10px;color:var(--muted);letter-spacing:1px}.card h3{font:18px Georgia;margin:8px 0}.meta{font-size:11px;color:var(--muted);line-height:1.6;min-height:36px}
+.price{margin-top:auto;padding-top:10px;font-weight:bold}.price small{display:block;font-weight:normal;color:var(--muted);margin-top:4px}
 .btn{border:0;background:var(--gold);padding:12px 15px;display:inline-block;text-align:center;cursor:pointer;color:#211d19;font-size:10px;letter-spacing:1px;font-weight:bold}
 .card .btn{width:100%;margin-top:13px}.btn.dark{background:#211d19;color:white}.pagination{display:flex;justify-content:center;align-items:center;gap:7px;margin-top:30px;flex-wrap:wrap}.pagination button{border:1px solid var(--line);background:#fff;padding:9px 13px;cursor:pointer}.pagination button.active{background:#211d19;color:#fff}
 .empty{padding:40px;text-align:center;background:var(--paper);color:var(--muted);line-height:1.8}
 footer{background:#211d19;color:#ddd;text-align:center;padding:35px 15px}footer p{font-size:11px;color:#aaa;line-height:1.8}
 @media(max-width:950px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.category-grid{grid-template-columns:repeat(3,1fr)}}
-@media(max-width:650px){.nav{align-items:flex-start;flex-direction:column}.navlinks{gap:12px}.hero{padding:55px 6%}.category-grid{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.card-body{padding:10px}.card h3{font-size:16px}.card-img,.placeholder{aspect-ratio:1/1.2}.section-title h2{font-size:28px}}
+@media(max-width:650px){.nav{align-items:flex-start;flex-direction:column}.navlinks{gap:12px}.hero{padding:55px 6%}.category-grid{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.card-body{padding:10px}.card h3{font-size:16px}.card-img,.placeholder{aspect-ratio:1/1.1}.section-title h2{font-size:28px}}
 </style>
 </head>
 <body>
@@ -89,7 +89,7 @@ function render(){
  else $("productGrid").innerHTML=slice.map(p=>{
   const imgs=imagesFor(p),src=imgs[0],tier=(p.wholesaleTiersUSD||[])[0],retail=p.retailPriceUSD;
   const image=src?'<img class="card-img" loading="lazy" src="'+esc(src)+'" alt="'+esc(p.sku)+'">':'<div class="placeholder">MIA LINGERIE</div>';
-  return '<article class="card"><a href="product.html?id='+encodeURIComponent(p.id)+'">'+image+'</a><div class="card-body"><div class="sku">SKU · '+esc(p.sku)+'</div><h3>'+esc((p.name&&p.name.en)||p.sku)+'</h3><div class="meta">'+esc(p.collection||"")+' · '+esc(p.productType||p.unit||"")+'<br>'+imgs.length+' product image'+(imgs.length===1?'':'s')+'</div><div class="price">'+(tier?'Wholesale from '+money(tier.priceUSD):'Price on enquiry')+'<small>Retail reference: '+money(retail)+'</small></div><a class="btn dark" href="product.html?id='+encodeURIComponent(p.id)+'">VIEW DETAILS</a></div></article>';
+  return '<article class="card"><a href="product.html?id='+encodeURIComponent(p.id)+'">'+image+'</a><div class="card-body"><div class="sku">SKU · '+esc(p.sku)+'</div><h3>'+esc((p.name&&p.name.en)||p.sku)+'</h3><div class="meta">'+esc(p.collection||"")+' · '+esc(p.productType||p.unit||"")+'</div><div class="price">'+(tier?'Wholesale from '+money(tier.priceUSD):'Price on enquiry')+'<small>Retail reference: '+money(retail)+'</small></div><a class="btn dark" href="product.html?id='+encodeURIComponent(p.id)+'">VIEW DETAILS</a></div></article>';
  }).join("");
  $("pagination").innerHTML=pages>1?'<button data-page="prev" '+(page===1?'disabled':'')+'>PREVIOUS</button>'+Array.from({length:pages},(_,i)=>i+1).filter(n=>n===1||n===pages||Math.abs(n-page)<=1).map(n=>'<button data-page="'+n+'" class="'+(page===n?'active':'')+'">'+n+'</button>').join("")+'<button data-page="next" '+(page===pages?'disabled':'')+'>NEXT</button>':'';
  renderCategories();
@@ -98,7 +98,7 @@ $("categoriesGrid").addEventListener("click",e=>{const b=e.target.closest("[data
 $("productGrid").addEventListener("error",e=>{if(e.target.tagName==="IMG"){const d=document.createElement("div");d.className="placeholder";d.textContent="MIA LINGERIE";e.target.replaceWith(d);}},true);
 $("pagination").addEventListener("click",e=>{const b=e.target.closest("[data-page]");if(!b)return;const max=Math.max(1,Math.ceil(filtered().length/PAGE_SIZE));page=b.dataset.page==="prev"?Math.max(1,page-1):b.dataset.page==="next"?Math.min(max,page+1):Number(b.dataset.page);render();$("catalog").scrollIntoView({behavior:"smooth"});});
 $("search").addEventListener("input",()=>{page=1;render();});
-async function init(){try{const cacheTag="20261209-hide-draft";const [a,b]=await Promise.all([fetch("products.json?v="+cacheTag,{cache:"no-store"}),fetch("image-index.json?v="+cacheTag,{cache:"no-store"})]);if(!a.ok)throw Error("products.json could not be loaded");const db=await a.json();allProducts=(db.products||[]).filter(p=>String(p.status||"published").toLowerCase()!=="draft");if(b.ok){const ix=await b.json();imageIndex=ix.products||{};}products=dedupeCatalog(allProducts);render();}catch(e){$("count").textContent="Catalogue could not load";$("productGrid").innerHTML='<div class="empty" style="grid-column:1/-1">Please refresh the page. '+esc(e.message)+'</div>';}}
+async function init(){try{const cacheTag="20261209-card-align";const [a,b]=await Promise.all([fetch("products.json?v="+cacheTag,{cache:"no-store"}),fetch("image-index.json?v="+cacheTag,{cache:"no-store"})]);if(!a.ok)throw Error("products.json could not be loaded");const db=await a.json();allProducts=(db.products||[]).filter(p=>String(p.status||"published").toLowerCase()!=="draft");if(b.ok){const ix=await b.json();imageIndex=ix.products||{};}products=dedupeCatalog(allProducts);render();}catch(e){$("count").textContent="Catalogue could not load";$("productGrid").innerHTML='<div class="empty" style="grid-column:1/-1">Please refresh the page. '+esc(e.message)+'</div>';}}
 $("year").textContent=new Date().getFullYear();init();
 </script>
 </body></html>
