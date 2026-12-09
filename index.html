@@ -5,27 +5,28 @@
 <meta name="description" content="Mia Lingerie premium lingerie wholesale and retail product catalogue.">
 <title>MIA LINGERIE | Product Catalogue</title>
 <style>
+@font-face{font-family:"LiningNum";src:local("Arial"),local("Helvetica Neue"),local("Helvetica"),local("Liberation Sans"),local("Nimbus Sans");unicode-range:U+0030-0039}
 :root{--ink:#201b17;--gold:#b69a70;--paper:#f8f5f0;--line:#e8e0d6;--muted:#81786e}
 *{box-sizing:border-box}body{margin:0;color:var(--ink);font:14px Arial,sans-serif;background:#fff}a{color:inherit;text-decoration:none}button,input,select{font:inherit}
 .top{background:#211d19;color:#e8d6b7;text-align:center;padding:10px;font-size:10px;letter-spacing:2px}
 header{position:sticky;top:0;background:#fff;z-index:10;border-bottom:1px solid var(--line)}
 .nav{max-width:1450px;margin:auto;padding:17px 4%;display:flex;align-items:center;justify-content:space-between;gap:18px}
-.logo{font:25px Georgia,serif;letter-spacing:2px}.logo small{display:block;font:9px Arial;letter-spacing:4px;margin-top:5px;color:var(--gold)}
+.logo{font:25px "LiningNum",Georgia,serif;letter-spacing:2px}.logo small{display:block;font:9px Arial;letter-spacing:4px;margin-top:5px;color:var(--gold)}
 .navlinks{display:flex;gap:22px;flex-wrap:wrap;font-size:11px;letter-spacing:1px}.navlinks a:hover{color:var(--gold)}
 .hero{background:linear-gradient(110deg,#211d19,#514438);color:white;padding:76px 7%;min-height:300px}
 .hero-inner{max-width:1300px;margin:auto}.eyebrow{color:#d6bd93;letter-spacing:4px;font-size:10px}
-.hero h1{font:clamp(38px,6vw,68px)/1.05 Georgia,serif;max-width:700px;margin:18px 0}.hero p{max-width:620px;line-height:1.8;color:#e4ddd3}
+.hero h1{font:clamp(38px,6vw,68px)/1.05 "LiningNum",Georgia,serif;max-width:700px;margin:18px 0}.hero p{max-width:620px;line-height:1.8;color:#e4ddd3}
 .wrap{max-width:1450px;margin:auto;padding:0 4%}
-.category-area{padding:35px 0 12px}.section-title{text-align:center;margin:18px 0 28px}.section-title small{color:var(--gold);letter-spacing:3px;font-size:10px}.section-title h2{font:34px Georgia;margin:10px 0}.section-title p{color:var(--muted);font-size:13px}
+.category-area{padding:35px 0 12px}.section-title{text-align:center;margin:18px 0 28px}.section-title small{color:var(--gold);letter-spacing:3px;font-size:10px}.section-title h2{font:34px "LiningNum",Georgia,serif;margin:10px 0}.section-title p{color:var(--muted);font-size:13px}
 .category-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
 .cat{border:1px solid var(--line);background:var(--paper);padding:20px 14px;min-height:95px;cursor:pointer;text-align:left;transition:.2s}
-.cat:hover,.cat.active{background:#211d19;color:#fff;border-color:#211d19}.cat b{display:block;font:17px Georgia;margin-bottom:7px}.cat span{font-size:11px;color:var(--muted)}.cat.active span,.cat:hover span{color:#d9c8ac}
+.cat:hover,.cat.active{background:#211d19;color:#fff;border-color:#211d19}.cat b{display:block;font:17px "LiningNum",Georgia,serif;margin-bottom:7px}.cat span{font-size:11px;color:var(--muted)}.cat.active span,.cat:hover span{color:#d9c8ac}
 .catalog{padding:32px 0 70px}.tools{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:18px}
 .search{width:min(360px,100%);padding:12px 14px;border:1px solid var(--line);background:#fff}.count{font-size:12px;color:var(--muted)}
 .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
 .card{border:1px solid var(--line);background:#fff;min-width:0;transition:box-shadow .2s;display:flex;flex-direction:column}.card:hover{box-shadow:0 8px 25px #211d1915}
-.card-img{display:block;width:100%;aspect-ratio:1/1.1;background:var(--paper);object-fit:contain;object-position:center}.placeholder{aspect-ratio:1/1.1;display:flex;align-items:center;justify-content:center;background:var(--paper);color:#a69a89;font:20px Georgia}
-.card-body{padding:14px;display:flex;flex-direction:column;flex:1}.sku{font-size:10px;color:var(--muted);letter-spacing:1px}.card h3{font:18px Georgia;margin:8px 0}.meta{font-size:11px;color:var(--muted);line-height:1.6;min-height:36px}
+.card-img{display:block;width:100%;aspect-ratio:1/1.1;background:var(--paper);object-fit:contain;object-position:center}.placeholder{aspect-ratio:1/1.1;display:flex;align-items:center;justify-content:center;background:var(--paper);color:#a69a89;font:20px "LiningNum",Georgia,serif}
+.card-body{padding:14px;display:flex;flex-direction:column;flex:1}.sku{font-size:10px;color:var(--muted);letter-spacing:1px}.card h3{font:18px "LiningNum",Georgia,serif;margin:8px 0}.meta{font-size:11px;color:var(--muted);line-height:1.6;min-height:36px}
 .price{margin-top:auto;padding-top:10px;font-weight:bold}.price small{display:block;font-weight:normal;color:var(--muted);margin-top:4px}
 .btn{border:0;background:var(--gold);padding:12px 15px;display:inline-block;text-align:center;cursor:pointer;color:#211d19;font-size:10px;letter-spacing:1px;font-weight:bold}
 .card .btn{width:100%;margin-top:13px}.btn.dark{background:#211d19;color:white}.pagination{display:flex;justify-content:center;align-items:center;gap:7px;margin-top:30px;flex-wrap:wrap}.pagination button{border:1px solid var(--line);background:#fff;padding:9px 13px;cursor:pointer}.pagination button.active{background:#211d19;color:#fff}
@@ -33,6 +34,7 @@ header{position:sticky;top:0;background:#fff;z-index:10;border-bottom:1px solid 
 footer{background:#211d19;color:#ddd;text-align:center;padding:35px 15px}footer p{font-size:11px;color:#aaa;line-height:1.8}
 @media(max-width:950px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.category-grid{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:650px){.nav{align-items:flex-start;flex-direction:column}.navlinks{gap:12px}.hero{padding:55px 6%}.category-grid{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.card-body{padding:10px}.card h3{font-size:16px}.card-img,.placeholder{aspect-ratio:1/1.1}.section-title h2{font-size:28px}}
+.sku,.price,.meta{font-variant-numeric:tabular-nums}
 </style>
 </head>
 <body>
