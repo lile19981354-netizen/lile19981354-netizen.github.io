@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Disallow: /catalog-manager.html
+
+Sitemap: https://mia-lingerie.github.io/sitemap.xml
